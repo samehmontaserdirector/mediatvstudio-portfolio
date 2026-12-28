@@ -1,0 +1,15 @@
+{
+  "name": "Media TV Studio — Sameh Montaser",
+  "short_name": "Media TV Studio",
+  "start_url": "/mediatvstudio-portfolio/",
+  "scope": "/mediatvstudio-portfolio/",
+  "display": "standalone",
+  "background_color": "#080808",
+  "theme_color": "#080808",
+  "lang": "ar",
+  "dir": "rtl",
+  "icons": [
+    { "src": "icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
+    { "src": "icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" }
+  ]
+}
