@@ -1,0 +1,10 @@
+/* Brand fonts (Google Fonts, OFL): Alexandria, IBM Plex Sans Arabic, Cinzel, Montserrat. */
+@font-face { font-family: 'Alexandria'; font-style: normal; font-weight: 700; font-display: swap; src: url('./fonts/alexandria-700-arabic.woff2') format('woff2'); }
+@font-face { font-family: 'Alexandria'; font-style: normal; font-weight: 700; font-display: swap; src: url('./fonts/alexandria-700-latin.woff2') format('woff2'); }
+@font-face { font-family: 'IBM Plex Sans Arabic'; font-style: normal; font-weight: 400; font-display: swap; src: url('./fonts/plexarabic-400-arabic.woff2') format('woff2'); }
+@font-face { font-family: 'IBM Plex Sans Arabic'; font-style: normal; font-weight: 400; font-display: swap; src: url('./fonts/plexarabic-400-latin.woff2') format('woff2'); }
+@font-face { font-family: 'IBM Plex Sans Arabic'; font-style: normal; font-weight: 500; font-display: swap; src: url('./fonts/plexarabic-500-arabic.woff2') format('woff2'); }
+@font-face { font-family: 'IBM Plex Sans Arabic'; font-style: normal; font-weight: 500; font-display: swap; src: url('./fonts/plexarabic-500-latin.woff2') format('woff2'); }
+@font-face { font-family: 'Cinzel'; font-style: normal; font-weight: 700; font-display: swap; src: url('./fonts/cinzel-700-latin.woff2') format('woff2'); }
+@font-face { font-family: 'Montserrat'; font-style: normal; font-weight: 500; font-display: swap; src: url('./fonts/montserrat-500-latin.woff2') format('woff2'); }
+@font-face { font-family: 'Montserrat'; font-style: normal; font-weight: 600; font-display: swap; src: url('./fonts/montserrat-600-latin.woff2') format('woff2'); }
