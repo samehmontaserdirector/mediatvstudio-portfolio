@@ -389,6 +389,218 @@ import p0Px1xZ1_nWY from './photos/0Px1xZ1_nWY.jpg';
 import phC3YifEGL5s from './photos/hC3YifEGL5s.jpg';
 import puhhTwuBryq0 from './photos/uhhTwuBryq0.jpg';
 import pmyIVs9fZeMk from './photos/myIVs9fZeMk.jpg';
+import p9ARjlwdvZW4 from './photos/9ARjlwdvZW4.jpg';
+import p7cSu9kLIRo8 from './photos/7cSu9kLIRo8.jpg';
+import p7HwkNVXbw_w from './photos/7HwkNVXbw_w.jpg';
+import pp7ByVK1JlNY from './photos/p7ByVK1JlNY.jpg';
+import p_f6xxW5DXwo from './photos/_f6xxW5DXwo.jpg';
+import p_aA0iNZ7tXA from './photos/_aA0iNZ7tXA.jpg';
+import pWD_94W_KCrk from './photos/WD-94W-KCrk.jpg';
+import pIu_s354ruNc from './photos/Iu-s354ruNc.jpg';
+import p3rrgl2G05H0 from './photos/3rrgl2G05H0.jpg';
+import plPtMTK4yl0c from './photos/lPtMTK4yl0c.jpg';
+import pgp_u3zZzE24 from './photos/gp-u3zZzE24.jpg';
+import pRJEAlfpRH0I from './photos/RJEAlfpRH0I.jpg';
+import p_BwN6AGIOSk from './photos/-BwN6AGIOSk.jpg';
+import pzpg3gm8TDl8 from './photos/zpg3gm8TDl8.jpg';
+import ptx9nlN4Wvsw from './photos/tx9nlN4Wvsw.jpg';
+import pkQjaOhUg_Xo from './photos/kQjaOhUg-Xo.jpg';
+import pg729q9Cqvjk from './photos/g729q9Cqvjk.jpg';
+import pMmuYguIy3mM from './photos/MmuYguIy3mM.jpg';
+import pLa5ZugyJteo from './photos/La5ZugyJteo.jpg';
+import pzGu9pFqLxsY from './photos/zGu9pFqLxsY.jpg';
+import pxMil_O0pHLg from './photos/xMil_O0pHLg.jpg';
+import pqTCFPHq6FbM from './photos/qTCFPHq6FbM.jpg';
+import pjVvN1LmpAVY from './photos/jVvN1LmpAVY.jpg';
+import pd4YgiZFSC6c from './photos/d4YgiZFSC6c.jpg';
+import pAtEVIZfa_J0 from './photos/AtEVIZfa-J0.jpg';
+import pur5h7AONWyo from './photos/ur5h7AONWyo.jpg';
+import psgnHFio6IGA from './photos/sgnHFio6IGA.jpg';
+import pdlVmoOoGUow from './photos/dlVmoOoGUow.jpg';
+import pyVZYLO2fva0 from './photos/yVZYLO2fva0.jpg';
+import p3kVFF9OuQOc from './photos/3kVFF9OuQOc.jpg';
+import pKnG4tfIvwZM from './photos/KnG4tfIvwZM.jpg';
+import pxniFTDTmDTw from './photos/xniFTDTmDTw.jpg';
+import pmqvM_7e5Cds from './photos/mqvM_7e5Cds.jpg';
+import pklZSSKH0Hg0 from './photos/klZSSKH0Hg0.jpg';
+import pdjJJ6lsotvM from './photos/djJJ6lsotvM.jpg';
+import pcc4V_txjY_0 from './photos/cc4V_txjY-0.jpg';
+import pnxCgCKrI1X8 from './photos/nxCgCKrI1X8.jpg';
+import pn8hxiPtTAho from './photos/n8hxiPtTAho.jpg';
+import pcAD0WrE5bck from './photos/cAD0WrE5bck.jpg';
+import pbFshdr52JSw from './photos/bFshdr52JSw.jpg';
+import pVY_cRNLkdXw from './photos/VY_cRNLkdXw.jpg';
+import p9YQW3fMxZKk from './photos/9YQW3fMxZKk.jpg';
+import p1XgMCRGomqU from './photos/1XgMCRGomqU.jpg';
+import pYmRyiyXIKb0 from './photos/YmRyiyXIKb0.jpg';
+import pOdJF5fxZa9w from './photos/OdJF5fxZa9w.jpg';
+import pEPQS17iZbpo from './photos/EPQS17iZbpo.jpg';
+import p9EcoJ83VsqU from './photos/9EcoJ83VsqU.jpg';
+import pepEIdDwpPWE from './photos/epEIdDwpPWE.jpg';
+import pV4gvl_Hows8 from './photos/V4gvl-Hows8.jpg';
+import pHEbNA52kAY4 from './photos/HEbNA52kAY4.jpg';
+import pmQJ5Gj9F0fk from './photos/mQJ5Gj9F0fk.jpg';
+import p9VCPM4db2O8 from './photos/9VCPM4db2O8.jpg';
+import p4QP7E1Jxb3I from './photos/4QP7E1Jxb3I.jpg';
+import pV1C7wUxz964 from './photos/V1C7wUxz964.jpg';
+import pMxqMW8e0GW8 from './photos/MxqMW8e0GW8.jpg';
+import p1VxYyVnb8YU from './photos/1VxYyVnb8YU.jpg';
+import poH2AoNpR_Fg from './photos/oH2AoNpR-Fg.jpg';
+import pP63BNtFNdsA from './photos/P63BNtFNdsA.jpg';
+import p4QN_rxYoGss from './photos/4QN-rxYoGss.jpg';
+import pzmlTcaUCqC8 from './photos/zmlTcaUCqC8.jpg';
+import pyHH6mSKnWYI from './photos/yHH6mSKnWYI.jpg';
+import pMcQ2TXlnoz8 from './photos/McQ2TXlnoz8.jpg';
+import pDWvCJuvo56Y from './photos/DWvCJuvo56Y.jpg';
+import p5aA7zzlP3ug from './photos/5aA7zzlP3ug.jpg';
+import prva_9XHsJl4 from './photos/rva_9XHsJl4.jpg';
+import pVnEC81hKU_A from './photos/VnEC81hKU_A.jpg';
+import pvBWW5TSI3J4 from './photos/vBWW5TSI3J4.jpg';
+import pFfON3FaDOrw from './photos/FfON3FaDOrw.jpg';
+import pIQ1pxhnXoZU from './photos/IQ1pxhnXoZU.jpg';
+import ptzYrm5wIXDs from './photos/tzYrm5wIXDs.jpg';
+import p8d_5Eetg5to from './photos/8d-5Eetg5to.jpg';
+import p0gA8o_xkS14 from './photos/0gA8o_xkS14.jpg';
+import pymGU_GdcCq0 from './photos/ymGU_GdcCq0.jpg';
+import pxuRUH03g2ZE from './photos/xuRUH03g2ZE.jpg';
+import pdjNt5tHOtk8 from './photos/djNt5tHOtk8.jpg';
+import p4ouPAWLlMs8 from './photos/4ouPAWLlMs8.jpg';
+import pziocVcnQ9zc from './photos/ziocVcnQ9zc.jpg';
+import psI4Hf2a41lI from './photos/sI4Hf2a41lI.jpg';
+import pjTA9UdZaGpc from './photos/jTA9UdZaGpc.jpg';
+import pYlkFFPlrexo from './photos/YlkFFPlrexo.jpg';
+import pYaXMcJvEAbo from './photos/YaXMcJvEAbo.jpg';
+import pEVCkOylAayY from './photos/EVCkOylAayY.jpg';
+import p2Jng3cnCDnk from './photos/2Jng3cnCDnk.jpg';
+import pxB_Uz7jXOSo from './photos/xB_Uz7jXOSo.jpg';
+import pkE0OfN7kUJo from './photos/kE0OfN7kUJo.jpg';
+import pM7Luklfs5bw from './photos/M7Luklfs5bw.jpg';
+import pbY4E7OJT4Vo from './photos/bY4E7OJT4Vo.jpg';
+import p7rhqYcOAvQ8 from './photos/7rhqYcOAvQ8.jpg';
+import pyJnqrDDpghI from './photos/yJnqrDDpghI.jpg';
+import puXqmME63yL0 from './photos/uXqmME63yL0.jpg';
+import pTD4CQs_A_Qc from './photos/TD4CQs-A-Qc.jpg';
+import p0DnZQJ1Mkoo from './photos/0DnZQJ1Mkoo.jpg';
+import pwHxDR7RSUy4 from './photos/wHxDR7RSUy4.jpg';
+import pFIHLw9A_UMY from './photos/FIHLw9A_UMY.jpg';
+import pn12VS068tBQ from './photos/n12VS068tBQ.jpg';
+import pcRTIWcKAKec from './photos/cRTIWcKAKec.jpg';
+import pVXCOsc6KtlE from './photos/VXCOsc6KtlE.jpg';
+import p_oco4GXs1CE from './photos/-oco4GXs1CE.jpg';
+import pQJvcu_30riI from './photos/QJvcu_30riI.jpg';
+import pzxLshiUimLU from './photos/zxLshiUimLU.jpg';
+import pJeHRHxx1o3g from './photos/JeHRHxx1o3g.jpg';
+import p1fHnanaUH4g from './photos/1fHnanaUH4g.jpg';
+import pK0RKrwYj8eA from './photos/K0RKrwYj8eA.jpg';
+import pwExiyCedQXU from './photos/wExiyCedQXU.jpg';
+import pWuadl2GEXEc from './photos/Wuadl2GEXEc.jpg';
+import pJA4Sdq8Wt9c from './photos/JA4Sdq8Wt9c.jpg';
+import pFXsxmPCP9sg from './photos/FXsxmPCP9sg.jpg';
+import p8pLrKzx4qaU from './photos/8pLrKzx4qaU.jpg';
+import p5XY4hgSX9mo from './photos/5XY4hgSX9mo.jpg';
+import p3WQlkfUmcCY from './photos/3WQlkfUmcCY.jpg';
+import pIt_cC2ZRzyM from './photos/It_cC2ZRzyM.jpg';
+import pe1Gt9MfBK4Q from './photos/e1Gt9MfBK4Q.jpg';
+import p_iFoo_XRWto from './photos/-iFoo_XRWto.jpg';
+import pQJi__pTqOW8 from './photos/QJi-_pTqOW8.jpg';
+import p9M2qYRaIzgc from './photos/9M2qYRaIzgc.jpg';
+import p5WB1AzETNaI from './photos/5WB1AzETNaI.jpg';
+import pR3U_VUnvVNw from './photos/R3U_VUnvVNw.jpg';
+import plNRoTTW22hk from './photos/lNRoTTW22hk.jpg';
+import pAmqgThLbugA from './photos/AmqgThLbugA.jpg';
+import pBY9cBEpNQGw from './photos/BY9cBEpNQGw.jpg';
+import p0wNBrm9fCOo from './photos/0wNBrm9fCOo.jpg';
+import pSJVJ2L3wFLU from './photos/SJVJ2L3wFLU.jpg';
+import puZbXj1fCRR0 from './photos/uZbXj1fCRR0.jpg';
+import pwGLHNfL_KTQ from './photos/wGLHNfL-KTQ.jpg';
+import phs4lvmnW0ys from './photos/hs4lvmnW0ys.jpg';
+import p7IQK6oMlxO4 from './photos/7IQK6oMlxO4.jpg';
+import p193FrScYOs8 from './photos/193FrScYOs8.jpg';
+import pv_XvbkDCfnk from './photos/v_XvbkDCfnk.jpg';
+import povUKOPGC3vA from './photos/ovUKOPGC3vA.jpg';
+import phuhAFH7BiNA from './photos/huhAFH7BiNA.jpg';
+import pSRu0ZVifukw from './photos/SRu0ZVifukw.jpg';
+import pJtCAyJ1cWkE from './photos/JtCAyJ1cWkE.jpg';
+import pIW6dO_PW6Mw from './photos/IW6dO-PW6Mw.jpg';
+import pPpKi1nZEWEU from './photos/PpKi1nZEWEU.jpg';
+import p9Qcq_tfSU3w from './photos/9Qcq_tfSU3w.jpg';
+import prDoUtoYMbQw from './photos/rDoUtoYMbQw.jpg';
+import p4aYc8kGHpjQ from './photos/4aYc8kGHpjQ.jpg';
+import pkklzBH6gDec from './photos/kklzBH6gDec.jpg';
+import pzocWmEjXV04 from './photos/zocWmEjXV04.jpg';
+import prSZGLSibeIU from './photos/rSZGLSibeIU.jpg';
+import phqBzBrT0yPo from './photos/hqBzBrT0yPo.jpg';
+import pPg2Q6_dmc7U from './photos/Pg2Q6_dmc7U.jpg';
+import p130B2_wGYx0 from './photos/130B2_wGYx0.jpg';
+import pocVO6cYq730 from './photos/ocVO6cYq730.jpg';
+import paPb2dWxCu_4 from './photos/aPb2dWxCu-4.jpg';
+import pU3JlkTr8FBo from './photos/U3JlkTr8FBo.jpg';
+import pF1GYi_B6JYk from './photos/F1GYi-B6JYk.jpg';
+import pko1s3G2Hehc from './photos/ko1s3G2Hehc.jpg';
+import pS3rYazfcCA4 from './photos/S3rYazfcCA4.jpg';
+import peeKESXu1B8w from './photos/eeKESXu1B8w.jpg';
+import pD5bAznYAo1U from './photos/D5bAznYAo1U.jpg';
+import p_KfsTZyQE4w from './photos/-KfsTZyQE4w.jpg';
+import pHNYfsm6umAY from './photos/HNYfsm6umAY.jpg';
+import pmq1jkoI7_eU from './photos/mq1jkoI7-eU.jpg';
+import p1hY1KqZplWg from './photos/1hY1KqZplWg.jpg';
+import p8MyNqz8PS54 from './photos/8MyNqz8PS54.jpg';
+import pz5jMmu5YyZo from './photos/z5jMmu5YyZo.jpg';
+import pMtB7KOJYNjk from './photos/MtB7KOJYNjk.jpg';
+import prgQ7TabE0po from './photos/rgQ7TabE0po.jpg';
+import plrv2TNNbwDQ from './photos/lrv2TNNbwDQ.jpg';
+import pkzHc_tMh5Cc from './photos/kzHc-tMh5Cc.jpg';
+import p_y6fNGIPI2A from './photos/_y6fNGIPI2A.jpg';
+import pS_e4u1MCAHE from './photos/S_e4u1MCAHE.jpg';
+import pxpBYgQF49ZU from './photos/xpBYgQF49ZU.jpg';
+import pnnEiru48dzk from './photos/nnEiru48dzk.jpg';
+import phYdMG_xKWTE from './photos/hYdMG_xKWTE.jpg';
+import pUP9EaZleb2w from './photos/UP9EaZleb2w.jpg';
+import pTN9QQ05g4Ic from './photos/TN9QQ05g4Ic.jpg';
+import p1mMYh5e8suw from './photos/1mMYh5e8suw.jpg';
+import p0JOkJkV7DRc from './photos/0JOkJkV7DRc.jpg';
+import p_l65tpYnjdo from './photos/-l65tpYnjdo.jpg';
+import pPxeJzBdlpNI from './photos/PxeJzBdlpNI.jpg';
+import patXwEa5wtwM from './photos/atXwEa5wtwM.jpg';
+import pD7rnq8NNHAM from './photos/D7rnq8NNHAM.jpg';
+import p3TVeQ8nd2_g from './photos/3TVeQ8nd2-g.jpg';
+import p29jCaZvodeM from './photos/29jCaZvodeM.jpg';
+import pRv9g3fd2NOA from './photos/Rv9g3fd2NOA.jpg';
+import pbA3BjhVbmCY from './photos/bA3BjhVbmCY.jpg';
+import pApwPopgIlRM from './photos/ApwPopgIlRM.jpg';
+import pjhE7bZm_PI0 from './photos/jhE7bZm_PI0.jpg';
+import pJ5PQqmke0xw from './photos/J5PQqmke0xw.jpg';
+import pj73GQfkNA9Y from './photos/j73GQfkNA9Y.jpg';
+import pjJI6MB6OeTE from './photos/jJI6MB6OeTE.jpg';
+import pquhMtmmJ_rQ from './photos/quhMtmmJ_rQ.jpg';
+import pY67QJLUAjIo from './photos/Y67QJLUAjIo.jpg';
+import pcG5KAvuGIdU from './photos/cG5KAvuGIdU.jpg';
+import pU1UYgKQNe_U from './photos/U1UYgKQNe_U.jpg';
+import pXUTx4FI49Cw from './photos/XUTx4FI49Cw.jpg';
+import pNYaFLYCyZzI from './photos/NYaFLYCyZzI.jpg';
+import p2WxM5_PkKyQ from './photos/2WxM5_PkKyQ.jpg';
+import pDxdjDuhJ_WE from './photos/DxdjDuhJ-WE.jpg';
+import p6ClWVoetOAQ from './photos/6ClWVoetOAQ.jpg';
+import pTNKxGXOpWaU from './photos/TNKxGXOpWaU.jpg';
+import ps3t5Y34Fl_Q from './photos/s3t5Y34Fl_Q.jpg';
+import p6FLsKvZ4pHA from './photos/6FLsKvZ4pHA.jpg';
+import pMMnAVL93kTU from './photos/MMnAVL93kTU.jpg';
+import p5_t1QDhre9w from './photos/5_t1QDhre9w.jpg';
+import ptIx1zUlLEVQ from './photos/tIx1zUlLEVQ.jpg';
+import pJbhDmvGdl0U from './photos/JbhDmvGdl0U.jpg';
+import pH1bKghsBcQ4 from './photos/H1bKghsBcQ4.jpg';
+import p4vOCz4GE4e8 from './photos/4vOCz4GE4e8.jpg';
+import pKaTJYfB3xf4 from './photos/KaTJYfB3xf4.jpg';
+import pPuigD1T4qoQ from './photos/PuigD1T4qoQ.jpg';
+import pg3hUhA7ZHxI from './photos/g3hUhA7ZHxI.jpg';
+import pIz2xbtQ2BR8 from './photos/Iz2xbtQ2BR8.jpg';
+import pZGH6K3aMyu0 from './photos/ZGH6K3aMyu0.jpg';
+import pO_DpjtzgKnE from './photos/O-DpjtzgKnE.jpg';
+import pCcWHj9TkJ3Q from './photos/CcWHj9TkJ3Q.jpg';
+import pV9Nmo63EV_Q from './photos/V9Nmo63EV-Q.jpg';
+import pd4AB3s__T6E from './photos/d4AB3s_-T6E.jpg';
+import pjiKgWKoq0S4 from './photos/jiKgWKoq0S4.jpg';
+import pMBjKrTO8QDA from './photos/MBjKrTO8QDA.jpg';
 
 export type Category = 'ads' | 'aware' | 'clips' | 'shoot' | 'motion' | 'other';
 
@@ -749,6 +961,218 @@ export const works: Work[] = [
     { id: 'wjHdCkaiHEU', title: "سورة البقرة كاملة بصوت سعود الشريم تلاوة خاشعة ومؤثرة للقلب", display: "سورة البقرة كاملة بصوت سعود الشريم تلاوة خاشعة ومؤثرة للقلب", channel: 'sameh', category: 'other', date: "2026-04-06", ratio: 1.7757, photo: pwjHdCkaiHEU },
     { id: 'ymiFfzxMIrw', title: "تصوير تايم لابس (Time Lapse) مذهل لام الدنيا | طبيعة مصر بعدستي", display: "تصوير تايم لابس (Time Lapse) مذهل لام الدنيا | طبيعة مصر بعدستي", channel: 'sameh', category: 'shoot', date: "2026-03-24", ratio: 1.8009, photo: pymiFfzxMIrw },
     { id: 'gBG59j0waDI', title: "عطر الفخامة والغموض | إبراق دومينيكان توباكو - IBRAQ Dominican Tobacco", display: "عطر الفخامة والغموض | إبراق دومينيكان توباكو - IBRAQ Dominican Tobacco", channel: 'sameh', category: 'ads', date: "2026-03-24", ratio: 1.7757, photo: pgBG59j0waDI },
+    { id: '9ARjlwdvZW4', title: "سنة جديدة يعنى حياه جديده سنه2026 HappyNewYear وداعا 2025 2026 new2026 تحفيزي تحفيز الذات", display: "سنة جديدة يعنى حياه جديده سنه2026 HappyNewYear وداعا 2025 2026 new2026 تحفيزي تحفيز الذات", channel: 'sameh', category: 'clips', date: "2025-12-31", ratio: 1.7778, photo: p9ARjlwdvZW4 },
+    { id: '7cSu9kLIRo8', title: "لو تطلبي مني عينيّ من اول دقيقة اليسا إليسا elissa سعد لمجرد اغاني مصرية elissa", display: "لو تطلبي مني عينيّ من اول دقيقة اليسا إليسا elissa سعد لمجرد اغاني مصرية elissa", channel: 'sameh', category: 'clips', date: "2025-12-31", ratio: 1.7778, photo: p7cSu9kLIRo8 },
+    { id: '7HwkNVXbw_w', title: "اللهم إنا نسألك فى عامنا الجديد خير الحياه وخير الاشخاص سنة جديدة 2026 دعاء مستجاب", display: "اللهم إنا نسألك فى عامنا الجديد خير الحياه وخير الاشخاص سنة جديدة 2026 دعاء مستجاب", channel: 'sameh', category: 'other', date: "2025-12-31", ratio: 1.7778, photo: p7HwkNVXbw_w },
+    { id: 'p7ByVK1JlNY', title: "مش محتاجين نقول كلام كتير توليت حبيبى دى أنجلينا جولي AngelinaJolie تصميم فيديوهات", display: "مش محتاجين نقول كلام كتير توليت حبيبى دى أنجلينا جولي AngelinaJolie تصميم فيديوهات", channel: 'sameh', category: 'clips', date: "2025-12-30", ratio: 1.7778, photo: pp7ByVK1JlNY },
+    { id: '_f6xxW5DXwo', title: "صغير البيت الملقب بالكتكوت صغير البكاء عنيد تيم اطفال أنا الكتكوت childhood childrensongs طفل", display: "صغير البيت الملقب بالكتكوت صغير البكاء عنيد تيم اطفال أنا الكتكوت childhood childrensongs طفل", channel: 'sameh', category: 'clips', date: "2025-12-29", ratio: 1.7778, photo: p_f6xxW5DXwo },
+    { id: '_aA0iNZ7tXA', title: "أول ما يخش الحته بيضربلوا تعظيم سلام ابو المارد حضر ده ولا نجوم الافلام اعلانات فوادفون اورتيجا", display: "أول ما يخش الحته بيضربلوا تعظيم سلام ابو المارد حضر ده ولا نجوم الافلام اعلانات فوادفون اورتيجا", channel: 'sameh', category: 'ads', date: "2025-12-29", ratio: 1.7778, photo: p_aA0iNZ7tXA },
+    { id: 'WD-94W-KCrk', title: "ياااه انغام انغامي music موسيقى anagami Angham AnghamSong", display: "ياااه انغام انغامي music موسيقى anagami Angham AnghamSong", channel: 'sameh', category: 'clips', date: "2025-12-29", ratio: 1.7778, photo: pWD_94W_KCrk },
+    { id: 'Iu-s354ruNc', title: "Craziest Goalkeeper Saves Soccer football Soccer كرة القدم goal", display: "Craziest Goalkeeper Saves Soccer football Soccer كرة القدم goal", channel: 'sameh', category: 'clips', date: "2025-12-29", ratio: 1.7778, photo: pIu_s354ruNc },
+    { id: '3rrgl2G05H0', title: "Most Humiliating Goals Ever Soccer football Soccer football", display: "Most Humiliating Goals Ever Soccer football Soccer football", channel: 'sameh', category: 'clips', date: "2025-12-29", ratio: 1.7778, photo: p3rrgl2G05H0 },
+    { id: 'lPtMTK4yl0c', title: "أنتوا مش عارفين إحنا مين أبطالها منتخب مصر حسام حسن مو صلاح AFCON2025 football شجع مصر", display: "أنتوا مش عارفين إحنا مين أبطالها منتخب مصر حسام حسن مو صلاح AFCON2025 football شجع مصر", channel: 'sameh', category: 'clips', date: "2025-12-26", ratio: 1.7778, photo: plPtMTK4yl0c },
+    { id: 'gp-u3zZzE24', title: "Sending Egypt to the Round of 16. منتخب الفراعنه football منتخب مصر AFCON2025 مو صلاح", display: "Sending Egypt to the Round of 16. منتخب الفراعنه football منتخب مصر AFCON2025 مو صلاح", channel: 'sameh', category: 'clips', date: "2025-12-26", ratio: 1.7778, photo: pgp_u3zZzE24 },
+    { id: 'RJEAlfpRH0I', title: "دى هتبقى سواد عل الكل المنتخب يتألق بالفوز ويتأهل الى الدور ال16 منتخب مصر AFCON2025 مو صلاح", display: "دى هتبقى سواد عل الكل المنتخب يتألق بالفوز ويتأهل الى الدور ال16 منتخب مصر AFCON2025 مو صلاح", channel: 'sameh', category: 'clips', date: "2025-12-26", ratio: 1.7778, photo: pRJEAlfpRH0I },
+    { id: '-BwN6AGIOSk', title: "هدف محمد صلاح منتخب مصر فى جنوب إفريقيا AFCON2025 المنتخب المصري منتخب الفراعنه مو صلاح", display: "هدف محمد صلاح منتخب مصر فى جنوب إفريقيا AFCON2025 المنتخب المصري منتخب الفراعنه مو صلاح", channel: 'sameh', category: 'clips', date: "2025-12-26", ratio: 1.7778, photo: p_BwN6AGIOSk },
+    { id: 'zpg3gm8TDl8', title: "السويس مدينه الجمال مدينه مصريه محافظه السويس مدينة السويس suez suezcanal", display: "السويس مدينه الجمال مدينه مصريه محافظه السويس مدينة السويس suez suezcanal", channel: 'sameh', category: 'clips', date: "2025-12-25", ratio: 1.7778, photo: pzpg3gm8TDl8 },
+    { id: 'tx9nlN4Wvsw', title: "كواليس إعلان مشروب تويست كواليس كواليس تصوير behindthescenes photography", display: "كواليس إعلان مشروب تويست كواليس كواليس تصوير behindthescenes photography", channel: 'sameh', category: 'ads', date: "2025-12-25", ratio: 1.7778, photo: ptx9nlN4Wvsw },
+    { id: 'kQjaOhUg-Xo', title: "how to edit cinematic photo CinematicShot photography PhotoEditing photo تحرير الصور", display: "how to edit cinematic photo CinematicShot photography PhotoEditing photo تحرير الصور", channel: 'sameh', category: 'clips', date: "2025-12-25", ratio: 1.7778, photo: pkQjaOhUg_Xo },
+    { id: 'g729q9Cqvjk', title: "الحمدلله دائماً وابداً الحمدلله يارب لك الحمد الحمدلله رب العالمين دعاء الله اكبر", display: "الحمدلله دائماً وابداً الحمدلله يارب لك الحمد الحمدلله رب العالمين دعاء الله اكبر", channel: 'sameh', category: 'other', date: "2025-12-25", ratio: 1.7778, photo: pg729q9Cqvjk },
+    { id: 'MmuYguIy3mM', title: "منتخب مصر أهو منتخب مصر حسام حسن مو صلاح AFCON2025 football شجع مصر شجع مصر afcon", display: "منتخب مصر أهو منتخب مصر حسام حسن مو صلاح AFCON2025 football شجع مصر شجع مصر afcon", channel: 'sameh', category: 'clips', date: "2025-12-22", ratio: 1.7778, photo: pMmuYguIy3mM },
+    { id: 'La5ZugyJteo', title: "شجع مصر منتخب مصر حسام حسن مو صلاح AFCON2025 شجع مصر كاس افريقيا كأس الأمم الافريقية", display: "شجع مصر منتخب مصر حسام حسن مو صلاح AFCON2025 شجع مصر كاس افريقيا كأس الأمم الافريقية", channel: 'sameh', category: 'clips', date: "2025-12-22", ratio: 1.7778, photo: pLa5ZugyJteo },
+    { id: 'zGu9pFqLxsY', title: "Two historical buildings in the journey of Islam diorama مكه المدينة المنورة mekah madinah", display: "Two historical buildings in the journey of Islam diorama مكه المدينة المنورة mekah madinah", channel: 'sameh', category: 'clips', date: "2025-12-21", ratio: 1.7778, photo: pzGu9pFqLxsY },
+    { id: 'xMil_O0pHLg', title: "أصغر مخرج اكشن صور دور قور اكشن تصويري اكشن action كلاكيت Director funny", display: "أصغر مخرج اكشن صور دور قور اكشن تصويري اكشن action كلاكيت Director funny", channel: 'sameh', category: 'shoot', date: "2025-12-21", ratio: 1.7778, photo: pxMil_O0pHLg },
+    { id: 'qTCFPHq6FbM', title: "آه والعمر إيه ما العمر ليلةلو مش معاك يا حبيبي بلا خيبة توليت محمد خفاجى tetul8 والحب جانى", display: "آه والعمر إيه ما العمر ليلةلو مش معاك يا حبيبي بلا خيبة توليت محمد خفاجى tetul8 والحب جانى", channel: 'sameh', category: 'clips', date: "2025-12-21", ratio: 1.7778, photo: pqTCFPHq6FbM },
+    { id: 'jVvN1LmpAVY', title: "بطل التايكندو معاذ تايكوندو تايكوندو للجميع مهارات التايكوندو التايكوندو Taekwondo", display: "بطل التايكندو معاذ تايكوندو تايكوندو للجميع مهارات التايكوندو التايكوندو Taekwondo", channel: 'sameh', category: 'clips', date: "2025-12-21", ratio: 1.7778, photo: pjVvN1LmpAVY },
+    { id: 'd4YgiZFSC6c', title: "كيف كانت كيف صارت كيف كانت كيف صارت قبل بعد قبل وبعد", display: "كيف كانت كيف صارت كيف كانت كيف صارت قبل بعد قبل وبعد", channel: 'sameh', category: 'clips', date: "2025-12-21", ratio: 1.7778, photo: pd4YgiZFSC6c },
+    { id: 'AtEVIZfa-J0', title: "my name is pound جيمس بوند JamesBond 007 BondJamesBond BondMovie", display: "my name is pound جيمس بوند JamesBond 007 BondJamesBond BondMovie", channel: 'sameh', category: 'clips', date: "2025-12-21", ratio: 1.7778, photo: pAtEVIZfa_J0 },
+    { id: 'ur5h7AONWyo', title: "اللهم بارك لنا فى رجب وشعبان وبلغنا رمضان شهر الفرحة شهر رجب شهر ديسمبر اسلاميات", display: "اللهم بارك لنا فى رجب وشعبان وبلغنا رمضان شهر الفرحة شهر رجب شهر ديسمبر اسلاميات", channel: 'sameh', category: 'other', date: "2025-12-20", ratio: 1.7778, photo: pur5h7AONWyo },
+    { id: 'sgnHFio6IGA', title: "شخصيتى فى عام 2026 تحفيز الذات الصلاة النجاح فيديو تحفيزي تحديات تغيير", display: "شخصيتى فى عام 2026 تحفيز الذات الصلاة النجاح فيديو تحفيزي تحديات تغيير", channel: 'sameh', category: 'clips', date: "2025-12-20", ratio: 1.7778, photo: psgnHFio6IGA },
+    { id: 'dlVmoOoGUow', title: "الليل وسماه ونجومه وقمره ام كلثوم اغاني مصرية فيلم الست سهرة فنية اغاني زمان", display: "الليل وسماه ونجومه وقمره ام كلثوم اغاني مصرية فيلم الست سهرة فنية اغاني زمان", channel: 'sameh', category: 'clips', date: "2025-12-20", ratio: 1.7778, photo: pdlVmoOoGUow },
+    { id: 'yVZYLO2fva0', title: "انا بابا يلا مسلم بوسي انا مين انا بابا تصميم فيديوهات clips videoproduction", display: "انا بابا يلا مسلم بوسي انا مين انا بابا تصميم فيديوهات clips videoproduction", channel: 'sameh', category: 'clips', date: "2025-12-19", ratio: 1.7778, photo: pyVZYLO2fva0 },
+    { id: '3kVFF9OuQOc', title: "يعنى إيه CreativeDirector Creative Director كواليس كواليس التصوير shortvideo", display: "يعنى إيه CreativeDirector Creative Director كواليس كواليس التصوير shortvideo", channel: 'sameh', category: 'shoot', date: "2025-12-17", ratio: 1.7778, photo: p3kVFF9OuQOc },
+    { id: 'KnG4tfIvwZM', title: "اذاعه القرآن الكريم من القاهرة قران كريم quran quranquotes قرآن الصباح تلاوة هادئة", display: "اذاعه القرآن الكريم من القاهرة قران كريم quran quranquotes قرآن الصباح تلاوة هادئة", channel: 'sameh', category: 'other', date: "2025-12-15", ratio: 1.7778, photo: pKnG4tfIvwZM },
+    { id: 'xniFTDTmDTw', title: "السويس بورتوفيق تعالى السويس محافظه السويس Suez suezcanal مدينة السويس", display: "السويس بورتوفيق تعالى السويس محافظه السويس Suez suezcanal مدينة السويس", channel: 'sameh', category: 'clips', date: "2025-12-14", ratio: 1.7778, photo: pxniFTDTmDTw },
+    { id: 'mqvM_7e5Cds', title: "\"Your life is your story, and every day is a new chapter. Make it count. YourLifeYourStory", display: "\"Your life is your story, and every day is a new chapter. Make it count. YourLifeYourStory", channel: 'sameh', category: 'clips', date: "2025-12-14", ratio: 1.7778, photo: pmqvM_7e5Cds },
+    { id: 'klZSSKH0Hg0', title: "سكوت سكوت سكوت جت الملوك جت الملوك ثقة في الله نجاح احمد سعد عنبة", display: "سكوت سكوت سكوت جت الملوك جت الملوك ثقة في الله نجاح احمد سعد عنبة", channel: 'sameh', category: 'clips', date: "2025-12-14", ratio: 1.7778, photo: pklZSSKH0Hg0 },
+    { id: 'djJJ6lsotvM', title: "ولا متجيش براحتك هو آنتى هتزلينى عمرو مصطفى زياد ظاظا redbull بعتينى ليه", display: "ولا متجيش براحتك هو آنتى هتزلينى عمرو مصطفى زياد ظاظا redbull بعتينى ليه", channel: 'sameh', category: 'clips', date: "2025-12-14", ratio: 1.7778, photo: pdjJJ6lsotvM },
+    { id: 'cc4V_txjY-0', title: "عالمي ثقة في الله نجاح هنفضل ابطالها لحد مانبطلها", display: "عالمي ثقة في الله نجاح هنفضل ابطالها لحد مانبطلها", channel: 'sameh', category: 'clips', date: "2025-12-14", ratio: 1.7778, photo: pcc4V_txjY_0 },
+    { id: 'nxCgCKrI1X8', title: "كلام فرسان ويجز منير محمد منير wegz تصميم فيديوهات فيديوهات قصيرة", display: "كلام فرسان ويجز منير محمد منير wegz تصميم فيديوهات فيديوهات قصيرة", channel: 'sameh', category: 'clips', date: "2025-12-13", ratio: 1.7778, photo: pnxCgCKrI1X8 },
+    { id: 'n8hxiPtTAho', title: "محمد صلاح Mohamed Salah KingOfEngland ArabianFootballLegend مو صلاح ليفربول منتخب مصر", display: "محمد صلاح Mohamed Salah KingOfEngland ArabianFootballLegend مو صلاح ليفربول منتخب مصر", channel: 'sameh', category: 'clips', date: "2025-12-13", ratio: 1.7778, photo: pn8hxiPtTAho },
+    { id: 'cAD0WrE5bck', title: "أنا مبنساش دفا حضنك من فيلم ولنا فى الخيال حب بهاء سلطان أحمد السعدني كلييات الافلام جديد", display: "أنا مبنساش دفا حضنك من فيلم ولنا فى الخيال حب بهاء سلطان أحمد السعدني كلييات الافلام جديد", channel: 'sameh', category: 'clips', date: "2025-12-13", ratio: 1.7778, photo: pcAD0WrE5bck },
+    { id: 'bFshdr52JSw', title: "انا جدع كلام فرسان منير ويجز كليبات clips VideoProduction", display: "انا جدع كلام فرسان منير ويجز كليبات clips VideoProduction", channel: 'sameh', category: 'clips', date: "2025-12-13", ratio: 1.7778, photo: pbFshdr52JSw },
+    { id: 'VY_cRNLkdXw', title: "من فيلم ولنا فى الحب خيال بهاء سلطان افلام عربية أحمد السعدني تصميم فيديوهات", display: "من فيلم ولنا فى الحب خيال بهاء سلطان افلام عربية أحمد السعدني تصميم فيديوهات", channel: 'sameh', category: 'clips', date: "2025-12-13", ratio: 1.7778, photo: pVY_cRNLkdXw },
+    { id: '9YQW3fMxZKk', title: "احمد سعد ليك هيبه كليبات", display: "احمد سعد ليك هيبه كليبات", channel: 'sameh', category: 'clips', date: "2025-12-13", ratio: 1.7778, photo: p9YQW3fMxZKk },
+    { id: '1XgMCRGomqU', title: "ولنا فى الخيال حب بهاء سلطان كليبات", display: "ولنا فى الخيال حب بهاء سلطان كليبات", channel: 'sameh', category: 'clips', date: "2025-12-13", ratio: 1.7778, photo: p1XgMCRGomqU },
+    { id: 'YmRyiyXIKb0', title: "الحمدلله دائماً وابداً اسلاميات فيديوهات قصيرة دينية clips الحمدلله quran", display: "الحمدلله دائماً وابداً اسلاميات فيديوهات قصيرة دينية clips الحمدلله quran", channel: 'sameh', category: 'other', date: "2025-11-20", ratio: 1.7778, photo: pYmRyiyXIKb0 },
+    { id: 'OdJF5fxZa9w', title: "معاك أنت الحياه تتعاش اصاله اصالة نصري روحى وخدانى كليبات أصالة نصري AssalaNasri Assala", display: "معاك أنت الحياه تتعاش اصاله اصالة نصري روحى وخدانى كليبات أصالة نصري AssalaNasri Assala", channel: 'sameh', category: 'clips', date: "2025-11-20", ratio: 1.7778, photo: pOdJF5fxZa9w },
+    { id: 'EPQS17iZbpo', title: "Moana DisneyMoana قصة موآنا شخصيات ديزني مغامرات موآنا موآنا والجزيرة الأميرة موآنا موآنا", display: "Moana DisneyMoana قصة موآنا شخصيات ديزني مغامرات موآنا موآنا والجزيرة الأميرة موآنا موآنا", channel: 'sameh', category: 'clips', date: "2025-11-20", ratio: 1.7778, photo: pEPQS17iZbpo },
+    { id: '9EcoJ83VsqU', title: "ياه على الفرحه دى أللى أنا فيها اليسا Elissa أغاني إليسا ElissaMusic ElissaFans ElissaOfficial", display: "ياه على الفرحه دى أللى أنا فيها اليسا Elissa أغاني إليسا ElissaMusic ElissaFans ElissaOfficial", channel: 'sameh', category: 'clips', date: "2025-11-20", ratio: 1.7778, photo: p9EcoJ83VsqU },
+    { id: 'epEIdDwpPWE', title: "بداية القصة مغامرة بحر اعلانات سوشيال ميديا adshoot شاطيء", display: "بداية القصة مغامرة بحر اعلانات سوشيال ميديا adshoot شاطيء", channel: 'sameh', category: 'ads', date: "2025-11-19", ratio: 1.7778, photo: pepEIdDwpPWE },
+    { id: 'V4gvl-Hows8', title: "اعلان جديد خمرة عطرك", display: "اعلان جديد خمرة عطرك", channel: 'sameh', category: 'ads', date: "2025-11-15", ratio: 1.7778, photo: pV4gvl_Hows8 },
+    { id: 'HEbNA52kAY4', title: "فيلم مصر الحضارة قريبا egypt egyptianpyramids history", display: "فيلم مصر الحضارة قريبا egypt egyptianpyramids history", channel: 'sameh', category: 'clips', date: "2025-11-15", ratio: 1.7778, photo: pHEbNA52kAY4 },
+    { id: 'mQJ5Gj9F0fk', title: "فوز الاهلى الاهلى النادى الأهلي AlAhlyFC AlAhlyClub RedCastle AlAhlyChampions TheRedDevils", display: "فوز الاهلى الاهلى النادى الأهلي AlAhlyFC AlAhlyClub RedCastle AlAhlyChampions TheRedDevils", channel: 'sameh', category: 'clips', date: "2025-11-10", ratio: 1.7778, photo: pmQJ5Gj9F0fk },
+    { id: '9VCPM4db2O8', title: "الأهلي فوق الكل WeAreTheChampions AlAhly KingOfAfrica الاهلى ChampionMindset", display: "الأهلي فوق الكل WeAreTheChampions AlAhly KingOfAfrica الاهلى ChampionMindset", channel: 'sameh', category: 'clips', date: "2025-11-10", ratio: 1.7778, photo: p9VCPM4db2O8 },
+    { id: '4QP7E1Jxb3I', title: "قريباً مصر الحضارة فيلم comingsoon egypt egyptianpyramids فرعوني", display: "قريباً مصر الحضارة فيلم comingsoon egypt egyptianpyramids فرعوني", channel: 'sameh', category: 'clips', date: "2025-11-10", ratio: 1.7778, photo: p4QP7E1Jxb3I },
+    { id: 'V1C7wUxz964', title: "مصر الحضارة قريبا فيلم للمخرج محبين egypt", display: "مصر الحضارة قريبا فيلم للمخرج محبين egypt", channel: 'sameh', category: 'clips', date: "2025-11-04", ratio: 1.7778, photo: pV1C7wUxz964 },
+    { id: 'MxqMW8e0GW8', title: "مصر… حضارة مش بنحكي عنها، بنعيشها كل يوم مصر الحضارة EgyptTheGreat ProudToBeEgyptian", display: "مصر… حضارة مش بنحكي عنها، بنعيشها كل يوم مصر الحضارة EgyptTheGreat ProudToBeEgyptian", channel: 'sameh', category: 'clips', date: "2025-11-03", ratio: 1.7778, photo: pMxqMW8e0GW8 },
+    { id: '1VxYyVnb8YU', title: "قريبا فيلم مصر الحضارة من اعمالى مصر الحضارة EgyptianCivilization الفراعنةالعظماء", display: "قريبا فيلم مصر الحضارة من اعمالى مصر الحضارة EgyptianCivilization الفراعنةالعظماء", channel: 'sameh', category: 'clips', date: "2025-11-03", ratio: 1.7778, photo: p1VxYyVnb8YU },
+    { id: 'oH2AoNpR-Fg', title: "لحظه افتتاح المتحف المصري الكبير في شوارع مصر egypt egyptianpyramids مصر المتحف المصري", display: "لحظه افتتاح المتحف المصري الكبير في شوارع مصر egypt egyptianpyramids مصر المتحف المصري", channel: 'sameh', category: 'clips', date: "2025-11-01", ratio: 1.7778, photo: poH2AoNpR_Fg },
+    { id: 'P63BNtFNdsA', title: "احنا المصريين… حضارة عمرها آلاف السنين، المتحف المصري الكبير GrandEgyptianMuseum", display: "احنا المصريين… حضارة عمرها آلاف السنين، المتحف المصري الكبير GrandEgyptianMuseum", channel: 'sameh', category: 'clips', date: "2025-10-31", ratio: 1.7778, photo: pP63BNtFNdsA },
+    { id: '4QN-rxYoGss', title: "من جبال الأهرام إلى أرض المجد… اليوم نحتفل بـ افتتاح المتحف المصري الكبير، المتحف المصري الكبير", display: "من جبال الأهرام إلى أرض المجد… اليوم نحتفل بـ افتتاح المتحف المصري الكبير، المتحف المصري الكبير", channel: 'sameh', category: 'clips', date: "2025-10-31", ratio: 1.7778, photo: p4QN_rxYoGss },
+    { id: 'zmlTcaUCqC8', title: "اللهم دبّر لي أمري، فإني لا أُحسن التدبير، وافتح لي أبواب الخير من حيث لا أحتسب، واصرف عني كل شر", display: "اللهم دبّر لي أمري، فإني لا أُحسن التدبير، وافتح لي أبواب الخير من حيث لا أحتسب، واصرف عني كل شر", channel: 'sameh', category: 'other', date: "2025-10-26", ratio: 1.7778, photo: pzmlTcaUCqC8 },
+    { id: 'yHH6mSKnWYI', title: "دعاء جميل الشعرواى دعاء مستجاب الشيخ الشعراوي دعاء يالله يالله أدعية مستجابة استغفر الله", display: "دعاء جميل الشعرواى دعاء مستجاب الشيخ الشعراوي دعاء يالله يالله أدعية مستجابة استغفر الله", channel: 'sameh', category: 'other', date: "2025-10-25", ratio: 1.7778, photo: pyHH6mSKnWYI },
+    { id: 'McQ2TXlnoz8', title: "الشيخ جابر بغدادي حى على الوداد الشيخ جابر البغدادي الشيخ جابر خطبة خطبة الجمعة الجمهع", display: "الشيخ جابر بغدادي حى على الوداد الشيخ جابر البغدادي الشيخ جابر خطبة خطبة الجمعة الجمهع", channel: 'sameh', category: 'other', date: "2025-10-25", ratio: 1.7778, photo: pMcQ2TXlnoz8 },
+    { id: 'DWvCJuvo56Y', title: "يا ابنَ آدمَ تفرَّغْ لعبادتي أملأْ صدرَك غنًى، وأسدَّ فقرك، أدعية ادعية يومية حديث قدسي", display: "يا ابنَ آدمَ تفرَّغْ لعبادتي أملأْ صدرَك غنًى، وأسدَّ فقرك، أدعية ادعية يومية حديث قدسي", channel: 'sameh', category: 'other', date: "2025-10-25", ratio: 1.7778, photo: pDWvCJuvo56Y },
+    { id: '5aA7zzlP3ug', title: "October 25, 2025", display: "October 25, 2025", channel: 'sameh', category: 'clips', date: "2025-10-25", ratio: 1.7778, photo: p5aA7zzlP3ug },
+    { id: 'rva_9XHsJl4', title: "كن كالماء، لا يتوقف ولا يُقهر كن كالماء BeLikeWater Motivation تحفيز YouTubeShorts", display: "كن كالماء، لا يتوقف ولا يُقهر كن كالماء BeLikeWater Motivation تحفيز YouTubeShorts", channel: 'sameh', category: 'clips', date: "2025-10-23", ratio: 1.7778, photo: prva_9XHsJl4 },
+    { id: 'VnEC81hKU_A', title: "من قلب الرياض، طموح يلامس السحاب إبداع لا حدود له الرياض السعودية ابداع فيديوهات قصيرة", display: "من قلب الرياض، طموح يلامس السحاب إبداع لا حدود له الرياض السعودية ابداع فيديوهات قصيرة", channel: 'sameh', category: 'clips', date: "2025-10-19", ratio: 1.7778, photo: pVnEC81hKU_A },
+    { id: 'vBWW5TSI3J4', title: "بكل فخر… أنا من أبطال مصر اللي بيصنعوا النجاح بالعزيمة والإصرار بطل مصري فخر مصر ابداع قوة", display: "بكل فخر… أنا من أبطال مصر اللي بيصنعوا النجاح بالعزيمة والإصرار بطل مصري فخر مصر ابداع قوة", channel: 'sameh', category: 'clips', date: "2025-10-18", ratio: 1.7778, photo: pvBWW5TSI3J4 },
+    { id: 'FfON3FaDOrw', title: "القرآن الكريم... نورٌ يهدي القلب، وطمأنينة تُحيي الروح القرآن ذكر روحانية Quran", display: "القرآن الكريم... نورٌ يهدي القلب، وطمأنينة تُحيي الروح القرآن ذكر روحانية Quran", channel: 'sameh', category: 'other', date: "2025-10-18", ratio: 1.7778, photo: pFfON3FaDOrw },
+    { id: 'IQ1pxhnXoZU', title: "بالصلاة على النبي تُفرَّج الهموم وتُرزق القلوب نورًا ﷺ اللهم صل وسلم على نبينا محمد", display: "بالصلاة على النبي تُفرَّج الهموم وتُرزق القلوب نورًا ﷺ اللهم صل وسلم على نبينا محمد", channel: 'sameh', category: 'other', date: "2025-10-16", ratio: 1.7778, photo: pIQ1pxhnXoZU },
+    { id: 'tzYrm5wIXDs', title: "سبحان من ملك فقهرسيهزم الجمع ويولون الدبرسبحان القوي المقتدراني مغلوب فنتصرليس لها من دون الله كاشفة", display: "سبحان من ملك فقهرسيهزم الجمع ويولون الدبرسبحان القوي المقتدراني مغلوب فنتصرليس لها من دون الله كاشفة", channel: 'sameh', category: 'clips', date: "2025-10-14", ratio: 1.7778, photo: ptzYrm5wIXDs },
+    { id: '8d-5Eetg5to', title: "تبارك الذي بيده الملك.. آية تُذكّرك بعظمة الخالق كل ليلة سورة الملك قرآن تبارك", display: "تبارك الذي بيده الملك.. آية تُذكّرك بعظمة الخالق كل ليلة سورة الملك قرآن تبارك", channel: 'sameh', category: 'other', date: "2025-10-14", ratio: 1.7778, photo: p8d_5Eetg5to },
+    { id: '0gA8o_xkS14', title: "\"وقلت استغفروا ربكم إنه كان غفارًا.. افتح باب الرحمة والرزق بذكر الله استغفر الله يالله الملك", display: "\"وقلت استغفروا ربكم إنه كان غفارًا.. افتح باب الرحمة والرزق بذكر الله استغفر الله يالله الملك", channel: 'sameh', category: 'other', date: "2025-10-14", ratio: 1.7778, photo: p0gA8o_xkS14 },
+    { id: 'ymGU_GdcCq0', title: "تجربة أسطورية الأهرامات!Anyma أضاءت ليل Anyma Egypt Pyramids حفلة الأهرامات QuantumGenesys", display: "تجربة أسطورية الأهرامات!Anyma أضاءت ليل Anyma Egypt Pyramids حفلة الأهرامات QuantumGenesys", channel: 'sameh', category: 'clips', date: "2025-10-12", ratio: 1.7778, photo: pymGU_GdcCq0 },
+    { id: 'xuRUH03g2ZE', title: "مصر… الجمال، التاريخ، والعظمة في كل زاوية مصر Egypt الاثار Pyramids Cairo", display: "مصر… الجمال، التاريخ، والعظمة في كل زاوية مصر Egypt الاثار Pyramids Cairo", channel: 'sameh', category: 'clips', date: "2025-10-12", ratio: 1.7778, photo: pxuRUH03g2ZE },
+    { id: 'djNt5tHOtk8', title: "لحظات خيالية حفلة Anyma عند الأهرامات Anyma حفلة الأهرامات Egypt Pyramids QuantumGenesys", display: "لحظات خيالية حفلة Anyma عند الأهرامات Anyma حفلة الأهرامات Egypt Pyramids QuantumGenesys", channel: 'sameh', category: 'clips', date: "2025-10-12", ratio: 1.7778, photo: pdjNt5tHOtk8 },
+    { id: '4ouPAWLlMs8', title: "عنبة مولّعها تاني! “أنا حطيت على كل الكوكب” عنبة أنا حطيت على كل الكوكب Egypt Music", display: "عنبة مولّعها تاني! “أنا حطيت على كل الكوكب” عنبة أنا حطيت على كل الكوكب Egypt Music", channel: 'sameh', category: 'clips', date: "2025-10-12", ratio: 1.7778, photo: p4ouPAWLlMs8 },
+    { id: 'ziocVcnQ9zc', title: "أجواء عالمية من حفلة الأهرامات أمس عظمة مصر لا تنتهي! حفلة الأهرامات Egypt Pyramids", display: "أجواء عالمية من حفلة الأهرامات أمس عظمة مصر لا تنتهي! حفلة الأهرامات Egypt Pyramids", channel: 'sameh', category: 'clips', date: "2025-10-11", ratio: 1.7778, photo: pziocVcnQ9zc },
+    { id: 'sI4Hf2a41lI', title: "واديني جيت… عنبة مولع السوشيال اسمع الإيقاع الجامد وعيش اللحظة واديني جيت عنبة", display: "واديني جيت… عنبة مولع السوشيال اسمع الإيقاع الجامد وعيش اللحظة واديني جيت عنبة", channel: 'sameh', category: 'clips', date: "2025-10-06", ratio: 1.7778, photo: psI4Hf2a41lI },
+    { id: 'jTA9UdZaGpc', title: "إنت استثنائي إحساس مختلف وكلمات بتلمس القلب اسمعها وعِش اللحظة إنت استثنائي", display: "إنت استثنائي إحساس مختلف وكلمات بتلمس القلب اسمعها وعِش اللحظة إنت استثنائي", channel: 'sameh', category: 'clips', date: "2025-10-06", ratio: 1.7778, photo: pjTA9UdZaGpc },
+    { id: 'YlkFFPlrexo', title: "ملحمة أكتوبر 73.. نصر العزة والكرامة شاهد لحظات لا تُنسى من صنع الأبطال! مصر أكتوبر OctoberWar", display: "ملحمة أكتوبر 73.. نصر العزة والكرامة شاهد لحظات لا تُنسى من صنع الأبطال! مصر أكتوبر OctoberWar", channel: 'sameh', category: 'clips', date: "2025-10-06", ratio: 1.7778, photo: pYlkFFPlrexo },
+    { id: 'YaXMcJvEAbo', title: "Nana – Remember the Time رجعنا لأجمل الذكريات مع الإيقاع الأسطوري Nana gym gymlife", display: "Nana – Remember the Time رجعنا لأجمل الذكريات مع الإيقاع الأسطوري Nana gym gymlife", channel: 'sameh', category: 'clips', date: "2025-10-06", ratio: 1.7778, photo: pYaXMcJvEAbo },
+    { id: 'EVCkOylAayY', title: "لقطة تجمع بين القوة والأصالة الخيل خيول Horses videoshort", display: "لقطة تجمع بين القوة والأصالة الخيل خيول Horses videoshort", channel: 'sameh', category: 'clips', date: "2025-10-06", ratio: 1.7778, photo: pEVCkOylAayY },
+    { id: '2Jng3cnCDnk', title: "الباشا جالكم عنبه عنبه كمال اجسام bodybuilding gym gymmotivation songstatus", display: "الباشا جالكم عنبه عنبه كمال اجسام bodybuilding gym gymmotivation songstatus", channel: 'sameh', category: 'clips', date: "2025-10-06", ratio: 1.7778, photo: p2Jng3cnCDnk },
+    { id: 'xB_Uz7jXOSo', title: "September 8, 2025", display: "September 8, 2025", channel: 'sameh', category: 'clips', date: "2025-09-07", ratio: 1.7778, photo: pxB_Uz7jXOSo },
+    { id: 'kE0OfN7kUJo', title: "أبطال نادي بدر وتايكوندو السويس يتألقون في بطولة الجمهورية تايكندو taekwondo championship", display: "أبطال نادي بدر وتايكوندو السويس يتألقون في بطولة الجمهورية تايكندو taekwondo championship", channel: 'sameh', category: 'clips', date: "2025-07-23", ratio: 1.7778, photo: pkE0OfN7kUJo },
+    { id: 'M7Luklfs5bw', title: "كل وجع بيصنع فيك مقاتل... متوقفش \"\"Every pain builds the warrior inside. KeepGoing\"", display: "كل وجع بيصنع فيك مقاتل... متوقفش \"\"Every pain builds the warrior inside. KeepGoing\"", channel: 'sameh', category: 'clips', date: "2025-07-04", ratio: 1.7778, photo: pM7Luklfs5bw },
+    { id: 'bY4E7OJT4Vo', title: "\"Riding the wave of a lifetime surfing bigwave RidingGiants BigWaveSurfing SurfingLife", display: "\"Riding the wave of a lifetime surfing bigwave RidingGiants BigWaveSurfing SurfingLife", channel: 'sameh', category: 'clips', date: "2025-07-02", ratio: 1.7778, photo: pbY4E7OJT4Vo },
+    { id: '7rhqYcOAvQ8', title: "Riding giants Pure adrenaline! surfing bigwave oceanvibes extremesports", display: "Riding giants Pure adrenaline! surfing bigwave oceanvibes extremesports", channel: 'sameh', category: 'clips', date: "2025-07-01", ratio: 1.7778, photo: p7rhqYcOAvQ8 },
+    { id: 'yJnqrDDpghI', title: "نصيحة اليوم تطوير الذات تحفيز حكمة تعلم من الألم ريلز يوتيوب شورتس كن أفضل", display: "نصيحة اليوم تطوير الذات تحفيز حكمة تعلم من الألم ريلز يوتيوب شورتس كن أفضل", channel: 'sameh', category: 'clips', date: "2025-06-29", ratio: 1.7778, photo: pyJnqrDDpghI },
+    { id: 'uXqmME63yL0', title: "Wishing you peace & blessings in 1447 Hijri HijriNewYear 1447H IslamicNewYear سنة هجرية", display: "Wishing you peace & blessings in 1447 Hijri HijriNewYear 1447H IslamicNewYear سنة هجرية", channel: 'sameh', category: 'clips', date: "2025-06-26", ratio: 1.7778, photo: puXqmME63yL0 },
+    { id: 'TD4CQs-A-Qc', title: "From the heart of Suez Stadium — where passion, energy, and sportsmanship come alive استاد السويس", display: "From the heart of Suez Stadium — where passion, energy, and sportsmanship come alive استاد السويس", channel: 'sameh', category: 'clips', date: "2025-06-26", ratio: 1.7778, photo: pTD4CQs_A_Qc },
+    { id: '0DnZQJ1Mkoo', title: "Suez University — a place where ambition begins, knowledge grows, جامعه السويس suez", display: "Suez University — a place where ambition begins, knowledge grows, جامعه السويس suez", channel: 'sameh', category: 'clips', date: "2025-06-26", ratio: 1.7778, photo: p0DnZQJ1Mkoo },
+    { id: 'wHxDR7RSUy4', title: "…اللهم اجعلها سنة خير وبركة وسلام على الجميع عام هجري جديد سنة هجرية سعيدة ١٤٤٧هـ", display: "…اللهم اجعلها سنة خير وبركة وسلام على الجميع عام هجري جديد سنة هجرية سعيدة ١٤٤٧هـ", channel: 'sameh', category: 'other', date: "2025-06-25", ratio: 1.7778, photo: pwHxDR7RSUy4 },
+    { id: 'FIHLw9A_UMY', title: "Train Your Mind to Be Stronger Than Your Emotionsدرّب عقلك ليكون أقوى من مشاعرك motivation", display: "Train Your Mind to Be Stronger Than Your Emotionsدرّب عقلك ليكون أقوى من مشاعرك motivation", channel: 'sameh', category: 'motion', date: "2025-06-11", ratio: 1.7778, photo: pFIHLw9A_UMY },
+    { id: 'n12VS068tBQ', title: "عيد اضحى مبارك عيد الاضحى محبين eidmubarak", display: "عيد اضحى مبارك عيد الاضحى محبين eidmubarak", channel: 'sameh', category: 'clips', date: "2025-06-08", ratio: 1.7778, photo: pn12VS068tBQ },
+    { id: 'cRTIWcKAKec', title: "عيد اضحى مبارك عيد الاضحى eidmubarak eidspecial eid2025", display: "عيد اضحى مبارك عيد الاضحى eidmubarak eidspecial eid2025", channel: 'sameh', category: 'clips', date: "2025-06-08", ratio: 1.7778, photo: pcRTIWcKAKec },
+    { id: 'VXCOsc6KtlE', title: "عيد اضحى مبارك عيد الاضحى محبين eidmubarak", display: "عيد اضحى مبارك عيد الاضحى محبين eidmubarak", channel: 'sameh', category: 'clips', date: "2025-06-08", ratio: 1.7778, photo: pVXCOsc6KtlE },
+    { id: '-oco4GXs1CE', title: "discipline meets strength Are you ready for the fight? Taekwondo تايكوندو ابطال التايكوندو", display: "discipline meets strength Are you ready for the fight? Taekwondo تايكوندو ابطال التايكوندو", channel: 'sameh', category: 'clips', date: "2025-06-07", ratio: 1.7778, photo: p_oco4GXs1CE },
+    { id: 'QJvcu_30riI', title: "**\"Taekwondo Training Session | Powerful Kicks & Techniques! Taekwondo\"**", display: "**\"Taekwondo Training Session | Powerful Kicks & Techniques! Taekwondo\"**", channel: 'sameh', category: 'clips', date: "2025-06-05", ratio: 1.7778, photo: pQJvcu_30riI },
+    { id: 'zxLshiUimLU', title: "IWILLWIN MotivationReels NeverGiveUp WinnersMindset StayFocused PushYourLimit", display: "IWILLWIN MotivationReels NeverGiveUp WinnersMindset StayFocused PushYourLimit", channel: 'sameh', category: 'clips', date: "2025-05-22", ratio: 1.7778, photo: pzxLshiUimLU },
+    { id: 'JeHRHxx1o3g', title: "تصويري شكرا DPWorld صوتي فيديو تهنئة شكراً لكم من أعماق قلبي دبي مؤانى دبى", display: "تصويري شكرا DPWorld صوتي فيديو تهنئة شكراً لكم من أعماق قلبي دبي مؤانى دبى", channel: 'sameh', category: 'motion', date: "2025-05-22", ratio: 1.7778, photo: pJeHRHxx1o3g },
+    { id: '1fHnanaUH4g', title: "FitnessMotivation NoPainNoGain GymMotivation Transformation Journey", display: "FitnessMotivation NoPainNoGain GymMotivation Transformation Journey", channel: 'sameh', category: 'clips', date: "2025-05-22", ratio: 1.7778, photo: p1fHnanaUH4g },
+    { id: 'K0RKrwYj8eA', title: "البطل sports gym gymmotivation gymlover motivation تحفيزي تحفيز الذات", display: "البطل sports gym gymmotivation gymlover motivation تحفيزي تحفيز الذات", channel: 'sameh', category: 'clips', date: "2025-05-15", ratio: 1.7778, photo: pK0RKrwYj8eA },
+    { id: 'wExiyCedQXU', title: "البطل كمال اجسام فنانين gym ترند تحفيزي مشاهير gymmotivation gymlife", display: "البطل كمال اجسام فنانين gym ترند تحفيزي مشاهير gymmotivation gymlife", channel: 'sameh', category: 'clips', date: "2025-05-14", ratio: 1.7778, photo: pwExiyCedQXU },
+    { id: 'Wuadl2GEXEc', title: "Taekwondo MartialArts TKD FightSpirit KickPower BlackBelt Discipline ChampionMindset", display: "Taekwondo MartialArts TKD FightSpirit KickPower BlackBelt Discipline ChampionMindset", channel: 'sameh', category: 'clips', date: "2025-05-14", ratio: 1.7778, photo: pWuadl2GEXEc },
+    { id: 'JA4Sdq8Wt9c', title: "تايكندو رياضة قتالية martialarts fight tkd تايكواندو تايكوندوالسويس تايكوندو", display: "تايكندو رياضة قتالية martialarts fight tkd تايكواندو تايكوندوالسويس تايكوندو", channel: 'sameh', category: 'clips', date: "2025-05-14", ratio: 1.7778, photo: pJA4Sdq8Wt9c },
+    { id: 'FXsxmPCP9sg', title: "البطل تحفيز نجاح ابدأ الآن إلهام تطور motivation success", display: "البطل تحفيز نجاح ابدأ الآن إلهام تطور motivation success", channel: 'sameh', category: 'clips', date: "2025-05-14", ratio: 1.7778, photo: pFXsxmPCP9sg },
+    { id: '8pLrKzx4qaU', title: "Motion graphic. فنجان قهوتي وباخرة احلامى تصميمي تصميم فيديوهات فيديوهات اعلانات", display: "Motion graphic. فنجان قهوتي وباخرة احلامى تصميمي تصميم فيديوهات فيديوهات اعلانات", channel: 'sameh', category: 'motion', date: "2025-05-14", ratio: 1.7778, photo: p8pLrKzx4qaU },
+    { id: '5XY4hgSX9mo', title: "قوة تركيز مرونة بطل مقاتل taekwondo tkd kick martialarts usa تايكوندو", display: "قوة تركيز مرونة بطل مقاتل taekwondo tkd kick martialarts usa تايكوندو", channel: 'sameh', category: 'clips', date: "2025-05-14", ratio: 1.7778, photo: p5XY4hgSX9mo },
+    { id: '3WQlkfUmcCY', title: "البطل تحفيز نجاح ابدأ الآن قوة تطور motivation success", display: "البطل تحفيز نجاح ابدأ الآن قوة تطور motivation success", channel: 'sameh', category: 'clips', date: "2025-05-14", ratio: 1.7778, photo: p3WQlkfUmcCY },
+    { id: 'It_cC2ZRzyM', title: "برومو هوية بصرية سينمائية LogoReveal برومو احترافي اعلان سينمائي", display: "برومو هوية بصرية سينمائية LogoReveal برومو احترافي اعلان سينمائي", channel: 'sameh', category: 'motion', date: "2025-05-12", ratio: 1.7778, photo: pIt_cC2ZRzyM },
+    { id: 'e1Gt9MfBK4Q', title: "تابعوني ! فنون إخراج Photography. Production. Directing VisualArts. Director", display: "تابعوني ! فنون إخراج Photography. Production. Directing VisualArts. Director", channel: 'sameh', category: 'clips', date: "2025-03-21", ratio: 1.7778, photo: pe1Gt9MfBK4Q },
+    { id: '-iFoo_XRWto', title: "رمضان كريم شهر الخير رمضان مبارك انترو RamadanKareem", display: "رمضان كريم شهر الخير رمضان مبارك انترو RamadanKareem", channel: 'sameh', category: 'clips', date: "2025-03-17", ratio: 1.7778, photo: p_iFoo_XRWto },
+    { id: 'QJi-_pTqOW8', title: "عيد المرأة العالمى happywomenday", display: "عيد المرأة العالمى happywomenday", channel: 'sameh', category: 'clips', date: "2025-03-08", ratio: 1.7778, photo: pQJi__pTqOW8 },
+    { id: '9M2qYRaIzgc', title: "رمضان كريم", display: "رمضان كريم", channel: 'sameh', category: 'clips', date: "2025-02-28", ratio: 1.7778, photo: p9M2qYRaIzgc },
+    { id: '5WB1AzETNaI', title: "King of Bollywood suhanakhan shahrukhkhan baadshahofbollywood bollywoodmovies hollywood", display: "King of Bollywood suhanakhan shahrukhkhan baadshahofbollywood bollywoodmovies hollywood", channel: 'sameh', category: 'clips', date: "2024-11-25", ratio: 1.7778, photo: p5WB1AzETNaI },
+    { id: 'R3U_VUnvVNw', title: "ربى راحة نفسية اللهم صل وسلم على نبينا محمد مشاهير محمد صديق المنشاوي قران كريم quran", display: "ربى راحة نفسية اللهم صل وسلم على نبينا محمد مشاهير محمد صديق المنشاوي قران كريم quran", channel: 'sameh', category: 'other', date: "2024-05-13", ratio: 1.7778, photo: pR3U_VUnvVNw },
+    { id: 'lNRoTTW22hk', title: "عيدكم مبارك وكل عام وانتم بخير عيد الفطر", display: "عيدكم مبارك وكل عام وانتم بخير عيد الفطر", channel: 'sameh', category: 'motion', date: "2023-04-21", ratio: 1.7778, photo: plNRoTTW22hk },
+    { id: 'AmqgThLbugA', title: "رقم ١ عنبه", display: "رقم ١ عنبه", channel: 'sameh', category: 'clips', date: "2023-04-01", ratio: 1.7778, photo: pAmqgThLbugA },
+    { id: 'BY9cBEpNQGw', title: "شارع المعز", display: "شارع المعز", channel: 'sameh', category: 'clips', date: "2023-03-16", ratio: 1.7778, photo: pBY9cBEpNQGw },
+    { id: '0wNBrm9fCOo', title: "ويبقى الحب فى عيد الحب 2023", display: "ويبقى الحب فى عيد الحب 2023", channel: 'sameh', category: 'clips', date: "2023-02-22", ratio: 1.7778, photo: p0wNBrm9fCOo },
+    { id: 'SJVJ2L3wFLU', title: "Happy Valentine's Day!", display: "Happy Valentine's Day!", channel: 'sameh', category: 'clips', date: "2023-02-14", ratio: 1.7778, photo: pSJVJ2L3wFLU },
+    { id: 'uZbXj1fCRR0', title: "تابعنا على الفيس بوك facebook www.facebook.com/MediaTVStudio", display: "تابعنا على الفيس بوك facebook www.facebook.com/MediaTVStudio", channel: 'sameh', category: 'clips', date: "2023-01-31", ratio: 1.7778, photo: puZbXj1fCRR0 },
+    { id: 'wGLHNfL-KTQ', title: "كافية وعد زوون WAعD كورنيش السويس إخراج", display: "كافية وعد زوون WAعD كورنيش السويس إخراج", channel: 'sameh', category: 'clips', date: "2022-04-11", ratio: 0.5625, photo: pwGLHNfL_KTQ },
+    { id: 'hs4lvmnW0ys', title: "منتجع فيينا الترفيهى اعلان2 Vienna Leisure Resort Ads", display: "منتجع فيينا الترفيهى اعلان2 Vienna Leisure Resort Ads", channel: 'sameh', category: 'ads', date: "2022-04-10", ratio: 0.5625, photo: phs4lvmnW0ys },
+    { id: '7IQK6oMlxO4', title: "إعلان فريق آيرون مان رياضة الترايثلون | للمخرج سامح منتصرVideo ad IRONMAN TEAM", display: "إعلان فريق آيرون مان رياضة الترايثلون | للمخرج سامح منتصرVideo ad IRONMAN TEAM", channel: 'sameh', category: 'ads', date: "2022-04-10", ratio: 0.5625, photo: p7IQK6oMlxO4 },
+    { id: '193FrScYOs8', title: "منتجع داون تاون بورت اعلان3 إخراج", display: "منتجع داون تاون بورت اعلان3 إخراج", channel: 'sameh', category: 'ads', date: "2022-04-10", ratio: 0.5625, photo: p193FrScYOs8 },
+    { id: 'v_XvbkDCfnk', title: "كورنيش السويس القديم Timelapse landscape photography", display: "كورنيش السويس القديم Timelapse landscape photography", channel: 'sameh', category: 'shoot', date: "2022-04-02", ratio: 0.5625, photo: pv_XvbkDCfnk },
+    { id: 'ovUKOPGC3vA', title: "كورنيش السويس الجديد Timelapse landscape photography", display: "كورنيش السويس الجديد Timelapse landscape photography", channel: 'sameh', category: 'shoot', date: "2022-04-02", ratio: 0.5625, photo: povUKOPGC3vA },
+    { id: 'huhAFH7BiNA', title: "مسجد حمزة بن عبد المطلب السويس Timelapse landscape photography", display: "مسجد حمزة بن عبد المطلب السويس Timelapse landscape photography", channel: 'sameh', category: 'shoot', date: "2022-04-02", ratio: 0.5625, photo: phuhAFH7BiNA },
+    { id: 'SRu0ZVifukw', title: "منتجع فيينا الترفيهى إعلان Vienna Leisure Resort Ads 1", display: "منتجع فيينا الترفيهى إعلان Vienna Leisure Resort Ads 1", channel: 'sameh', category: 'ads', date: "2022-04-02", ratio: 0.5625, photo: pSRu0ZVifukw },
+    { id: 'JtCAyJ1cWkE', title: "برومو رمضان مبارك للمخرج سامح منتصرRamadan Mubarak Promo", display: "برومو رمضان مبارك للمخرج سامح منتصرRamadan Mubarak Promo", channel: 'sameh', category: 'ads', date: "2022-04-02", ratio: 0.5625, photo: pJtCAyJ1cWkE },
+    { id: 'IW6dO-PW6Mw', title: "برومو ميديا تى فى 2022 Promo Media TV", display: "برومو ميديا تى فى 2022 Promo Media TV", channel: 'sameh', category: 'ads', date: "2022-04-02", ratio: 0.5625, photo: pIW6dO_PW6Mw },
+    { id: 'PpKi1nZEWEU', title: "ميديا تى_فى للمخرج سامح منتصر MEDIA PROMO| Media Production | We Make Videos", display: "ميديا تى_فى للمخرج سامح منتصر MEDIA PROMO| Media Production | We Make Videos", channel: 'sameh', category: 'ads', date: "2021-12-09", ratio: 0.5625, photo: pPpKi1nZEWEU },
+    { id: '9Qcq_tfSU3w', title: "تيلر مسلسل لعبه الحبار Teaser_Trailer إخراج", display: "تيلر مسلسل لعبه الحبار Teaser_Trailer إخراج", channel: 'sameh', category: 'clips', date: "2021-10-23", ratio: 0.5625, photo: p9Qcq_tfSU3w },
+    { id: 'rDoUtoYMbQw', title: "السويس مسجد الجامع الكبير على بن ابى طالب السلام HD|Timelapse landscape photography", display: "السويس مسجد الجامع الكبير على بن ابى طالب السلام HD|Timelapse landscape photography", channel: 'sameh', category: 'shoot', date: "2021-10-06", ratio: 0.5625, photo: prDoUtoYMbQw },
+    { id: '4aYc8kGHpjQ', title: "فندق _جرافيتي_أكوابارك سهل حشيش الغردقة HD|Timelapse landscape photography", display: "فندق _جرافيتي_أكوابارك سهل حشيش الغردقة HD|Timelapse landscape photography", channel: 'sameh', category: 'shoot', date: "2021-08-24", ratio: 0.5625, photo: p4aYc8kGHpjQ },
+    { id: 'kklzBH6gDec', title: "تكبيرات العيد أنترو تهئنة بعيد الاضحى المبارك كل عام وانتم بخير", display: "تكبيرات العيد أنترو تهئنة بعيد الاضحى المبارك كل عام وانتم بخير", channel: 'sameh', category: 'motion', date: "2021-07-19", ratio: 0.5625, photo: pkklzBH6gDec },
+    { id: 'zocWmEjXV04', title: "Sameh Montaser |MEDIA TV PROMO 2021 Social Media Content", display: "Sameh Montaser |MEDIA TV PROMO 2021 Social Media Content", channel: 'sameh', category: 'ads', date: "2021-06-21", ratio: 0.5625, photo: pzocWmEjXV04 },
+    { id: 'rSZGLSibeIU', title: "منتجع لوسيندا السويس HD|Timelapse landscape photography", display: "منتجع لوسيندا السويس HD|Timelapse landscape photography", channel: 'sameh', category: 'shoot', date: "2021-05-22", ratio: 0.5625, photo: prSZGLSibeIU },
+    { id: 'hqBzBrT0yPo', title: "برومو فريق آيرون مان رياضة الترايثلون IRONMAN TEAM", display: "برومو فريق آيرون مان رياضة الترايثلون IRONMAN TEAM", channel: 'sameh', category: 'ads', date: "2021-05-22", ratio: 0.5625, photo: phqBzBrT0yPo },
+    { id: 'Pg2Q6_dmc7U', title: "السويس مسجد الامام احمد بن حنبل HD|Timelapse landscape photography", display: "السويس مسجد الامام احمد بن حنبل HD|Timelapse landscape photography", channel: 'sameh', category: 'shoot', date: "2021-05-22", ratio: 0.5625, photo: pPg2Q6_dmc7U },
+    { id: '130B2_wGYx0', title: "الجندى المجهول كورنيش السويس HD|Timelapse landscape photography", display: "الجندى المجهول كورنيش السويس HD|Timelapse landscape photography", channel: 'sameh', category: 'shoot', date: "2021-05-22", ratio: 0.5625, photo: p130B2_wGYx0 },
+    { id: 'ocVO6cYq730', title: "منتجع فندق ريتال السخنه HD|Timelapse landscape photography", display: "منتجع فندق ريتال السخنه HD|Timelapse landscape photography", channel: 'sameh', category: 'shoot', date: "2021-05-21", ratio: 0.5625, photo: pocVO6cYq730 },
+    { id: 'aPb2dWxCu-4', title: "كافيه التكيه كورنيش السويس HD|Timelapse landscape photography", display: "كافيه التكيه كورنيش السويس HD|Timelapse landscape photography", channel: 'sameh', category: 'shoot', date: "2021-05-21", ratio: 0.5625, photo: paPb2dWxCu_4 },
+    { id: 'U3JlkTr8FBo', title: "غروب كورنيش السويس HD|Timelapse landscape photography", display: "غروب كورنيش السويس HD|Timelapse landscape photography", channel: 'sameh', category: 'shoot', date: "2021-05-21", ratio: 0.5625, photo: pU3JlkTr8FBo },
+    { id: 'F1GYi-B6JYk', title: "قرية اكواريوس _ السخنه HD|Timelapse landscape photography", display: "قرية اكواريوس _ السخنه HD|Timelapse landscape photography", channel: 'sameh', category: 'shoot', date: "2021-05-21", ratio: 0.5625, photo: pF1GYi_B6JYk },
+    { id: 'ko1s3G2Hehc', title: "أنترو ميديا تى فى | إتش دى إستديو Intro Media TV & HD Studio", display: "أنترو ميديا تى فى | إتش دى إستديو Intro Media TV & HD Studio", channel: 'sameh', category: 'clips', date: "2021-05-13", ratio: 0.5625, photo: pko1s3G2Hehc },
+    { id: 'S3rYazfcCA4', title: "انترو شركة البرديسى للغطس والاشغال البحرية إخراج HD", display: "انترو شركة البرديسى للغطس والاشغال البحرية إخراج HD", channel: 'sameh', category: 'clips', date: "2021-05-13", ratio: 0.5625, photo: pS3rYazfcCA4 },
+    { id: 'eeKESXu1B8w', title: "أنترو وبرومو أكاديمية القيصر لكرة القدم للمخرج سامح منتصر HD", display: "أنترو وبرومو أكاديمية القيصر لكرة القدم للمخرج سامح منتصر HD", channel: 'sameh', category: 'ads', date: "2021-05-12", ratio: 0.5625, photo: peeKESXu1B8w },
+    { id: 'D5bAznYAo1U', title: "برومو إعلان ليموزين للمخرج سامح منتصر HD", display: "برومو إعلان ليموزين للمخرج سامح منتصر HD", channel: 'sameh', category: 'ads', date: "2021-05-12", ratio: 0.5625, photo: pD5bAznYAo1U },
+    { id: '-KfsTZyQE4w', title: "تهئنة بمناسبة عيد الفطر المبارك من المخرج سامح منتصرHD", display: "تهئنة بمناسبة عيد الفطر المبارك من المخرج سامح منتصرHD", channel: 'sameh', category: 'motion', date: "2021-05-12", ratio: 0.5625, photo: p_KfsTZyQE4w },
+    { id: 'HNYfsm6umAY', title: "برومو اعلان محلات مجوهرات HANY GOLD JEWELERY", display: "برومو اعلان محلات مجوهرات HANY GOLD JEWELERY", channel: 'sameh', category: 'ads', date: "2021-04-18", ratio: 0.5625, photo: pHNYfsm6umAY },
+    { id: 'mq1jkoI7-eU', title: "إعلان أكاديميه سويس يونايتد لكرة القدم تصوير و إخراج", display: "إعلان أكاديميه سويس يونايتد لكرة القدم تصوير و إخراج", channel: 'sameh', category: 'ads', date: "2021-03-15", ratio: 0.5625, photo: pmq1jkoI7_eU },
+    { id: '1hY1KqZplWg', title: "قريبا المبارة المرتقبة بين Coming Soon Suez United Academy VS La Viena FC Academy", display: "قريبا المبارة المرتقبة بين Coming Soon Suez United Academy VS La Viena FC Academy", channel: 'sameh', category: 'clips', date: "2021-03-15", ratio: 0.5625, photo: p1hY1KqZplWg },
+    { id: '8MyNqz8PS54', title: "أكاديمية سويس يونايتد لكرة القدم | SUEZ UNITED ACADEMY", display: "أكاديمية سويس يونايتد لكرة القدم | SUEZ UNITED ACADEMY", channel: 'sameh', category: 'clips', date: "2021-03-07", ratio: 0.5625, photo: p8MyNqz8PS54 },
+    { id: 'z5jMmu5YyZo', title: "برومو |أكاديمية سويس يونايتد لكرة القدم | إخراج سامح منتصر", display: "برومو |أكاديمية سويس يونايتد لكرة القدم | إخراج سامح منتصر", channel: 'sameh', category: 'ads', date: "2021-03-05", ratio: 0.5625, photo: pz5jMmu5YyZo },
+    { id: 'MtB7KOJYNjk', title: "إعلان أكاديمية سويس يونايتد التابعة لبرنامج مانشستر يونايتد الانجليزي للمخرج", display: "إعلان أكاديمية سويس يونايتد التابعة لبرنامج مانشستر يونايتد الانجليزي للمخرج", channel: 'sameh', category: 'ads', date: "2021-02-28", ratio: 0.5625, photo: pMtB7KOJYNjk },
+    { id: 'rgQ7TabE0po', title: "إعلان الرسام الصغير للمخرج منتصرHD", display: "إعلان الرسام الصغير للمخرج منتصرHD", channel: 'sameh', category: 'ads', date: "2020-09-11", ratio: 0.5625, photo: prgQ7TabE0po },
+    { id: 'lrv2TNNbwDQ', title: "برومو تهنئة| من المخرج سامح منتصر |رمضان |HD", display: "برومو تهنئة| من المخرج سامح منتصر |رمضان |HD", channel: 'sameh', category: 'motion', date: "2020-04-26", ratio: 0.5625, photo: plrv2TNNbwDQ },
+    { id: 'kzHc-tMh5Cc', title: "فيديو موشن جرافيك | طرق الوقاية من فيروس كورونا| للمخرج |HD|Video", display: "فيديو موشن جرافيك | طرق الوقاية من فيروس كورونا| للمخرج |HD|Video", channel: 'sameh', category: 'motion', date: "2020-04-04", ratio: 0.5625, photo: pkzHc_tMh5Cc },
+    { id: '_y6fNGIPI2A', title: "فيديو فعاليات ماراثون زايد الخيرى من المدينة الباسلة السويس للمخرج منتصر|HD", display: "فيديو فعاليات ماراثون زايد الخيرى من المدينة الباسلة السويس للمخرج منتصر|HD", channel: 'sameh', category: 'clips', date: "2019-12-27", ratio: 0.5625, photo: p_y6fNGIPI2A },
+    { id: 'S_e4u1MCAHE', title: "welcome 2019 happy new year|وداعاً 2018 | أهلاً 2019 HD", display: "welcome 2019 happy new year|وداعاً 2018 | أهلاً 2019 HD", channel: 'sameh', category: 'motion', date: "2019-01-09", ratio: 0.5625, photo: pS_e4u1MCAHE },
+    { id: 'xpBYgQF49ZU', title: "تتر مقدمة مسرحيه وجوه على كف الوطن واغنية انا من السويس HD", display: "تتر مقدمة مسرحيه وجوه على كف الوطن واغنية انا من السويس HD", channel: 'sameh', category: 'motion', date: "2018-11-15", ratio: 0.5625, photo: pxpBYgQF49ZU },
+    { id: 'nnEiru48dzk', title: "برومو ميديا تى فى استديو للمخرج سامح منتصرHD Promo Media TV Studio", display: "برومو ميديا تى فى استديو للمخرج سامح منتصرHD Promo Media TV Studio", channel: 'sameh', category: 'ads', date: "2018-11-15", ratio: 0.5625, photo: pnnEiru48dzk },
+    { id: 'hYdMG_xKWTE', title: "اكاديمية النادى الاهلى بالسويس برومو للمخرج سامح منتصر HD", display: "اكاديمية النادى الاهلى بالسويس برومو للمخرج سامح منتصر HD", channel: 'sameh', category: 'ads', date: "2018-11-15", ratio: 0.5625, photo: phYdMG_xKWTE },
+    { id: 'UP9EaZleb2w', title: "تتر نهاية فيلم جيمس بوند للمخرج سامح منتصر HD", display: "تتر نهاية فيلم جيمس بوند للمخرج سامح منتصر HD", channel: 'sameh', category: 'motion', date: "2018-11-15", ratio: 0.5625, photo: pUP9EaZleb2w },
+    { id: 'TN9QQ05g4Ic', title: "برومو ميديا تى فى استديو للمخرج سامح منتصرHD Promo Media TV Studio", display: "برومو ميديا تى فى استديو للمخرج سامح منتصرHD Promo Media TV Studio", channel: 'sameh', category: 'ads', date: "2018-11-15", ratio: 0.5625, photo: pTN9QQ05g4Ic },
+    { id: '1mMYh5e8suw', title: "تتر النهاية من فيلم السويس مدينة الابطال للمخرج سامح منتصر السوايسة غناء على الحجار HD", display: "تتر النهاية من فيلم السويس مدينة الابطال للمخرج سامح منتصر السوايسة غناء على الحجار HD", channel: 'sameh', category: 'motion', date: "2018-11-15", ratio: 0.5625, photo: p1mMYh5e8suw },
+    { id: '0JOkJkV7DRc', title: "ذكريات السويس من فيلم السويس مدينة الابطال للمخرج سامح منتصر ارفعوا الاعلام غناء ابراهيم فرج HD", display: "ذكريات السويس من فيلم السويس مدينة الابطال للمخرج سامح منتصر ارفعوا الاعلام غناء ابراهيم فرج HD", channel: 'sameh', category: 'clips', date: "2018-11-15", ratio: 0.5625, photo: p0JOkJkV7DRc },
+    { id: '-l65tpYnjdo', title: "انترو مقدمة فيلم جيمس بوند للمخرج سامح منتصر HD", display: "انترو مقدمة فيلم جيمس بوند للمخرج سامح منتصر HD", channel: 'sameh', category: 'clips', date: "2018-11-15", ratio: 0.5625, photo: p_l65tpYnjdo },
+    { id: 'PxeJzBdlpNI', title: "البرومو الترويجى لميديا تى فى وميديا اتش دى| Promo Media TV & Media HD", display: "البرومو الترويجى لميديا تى فى وميديا اتش دى| Promo Media TV & Media HD", channel: 'sameh', category: 'ads', date: "2018-10-03", ratio: 0.5625, photo: pPxeJzBdlpNI },
+    { id: 'atXwEa5wtwM', title: "ميديا تى فى إستديو للمخرج سامح منتصر |تتمنى لكم صياماً مقبولاً وإفطار شهياً |رمضان 2018 HD", display: "ميديا تى فى إستديو للمخرج سامح منتصر |تتمنى لكم صياماً مقبولاً وإفطار شهياً |رمضان 2018 HD", channel: 'sameh', category: 'clips', date: "2018-05-25", ratio: 0.5625, photo: patXwEa5wtwM },
+    { id: 'D7rnq8NNHAM', title: "HD Promo Media TV Studio برومو ميديا تى فى للمخرج سامح منتصر", display: "HD Promo Media TV Studio برومو ميديا تى فى للمخرج سامح منتصر", channel: 'sameh', category: 'ads', date: "2018-04-14", ratio: 0.5625, photo: pD7rnq8NNHAM },
+    { id: '3TVeQ8nd2-g', title: "A short film James Bond By Sameh Montaser فيلم قصير لجيمس بوند للمخرج سامح منتصرHD", display: "A short film James Bond By Sameh Montaser فيلم قصير لجيمس بوند للمخرج سامح منتصرHD", channel: 'sameh', category: 'clips', date: "2018-04-14", ratio: 0.5625, photo: p3TVeQ8nd2_g },
+    { id: '29jCaZvodeM', title: "إن الله وملائكته يصلون على النبي–‬ﷺ تذكير بالصلاة على النبي HD", display: "إن الله وملائكته يصلون على النبي–‬ﷺ تذكير بالصلاة على النبي HD", channel: 'sameh', category: 'other', date: "2018-03-17", ratio: 0.5625, photo: p29jCaZvodeM },
+    { id: 'Rv9g3fd2NOA', title: "برومو HDمحبين المخرج سامح منتصر Sameh Montaser lovers Fans", display: "برومو HDمحبين المخرج سامح منتصر Sameh Montaser lovers Fans", channel: 'sameh', category: 'ads', date: "2018-01-28", ratio: 0.5625, photo: pRv9g3fd2NOA },
+    { id: 'bA3BjhVbmCY', title: "Media TV Studio Advertising Media Services || إعلان ميديا تى فى أستديو للمخرج سامح منتصر", display: "Media TV Studio Advertising Media Services || إعلان ميديا تى فى أستديو للمخرج سامح منتصر", channel: 'sameh', category: 'ads', date: "2017-09-25", ratio: 0.5625, photo: pbA3BjhVbmCY },
+    { id: 'ApwPopgIlRM', title: "من مدينة السويس|| تهنئة بمناسبة عيد الأضحى|| كل عام وانتم بخير || المخرج سامح منتصر", display: "من مدينة السويس|| تهنئة بمناسبة عيد الأضحى|| كل عام وانتم بخير || المخرج سامح منتصر", channel: 'sameh', category: 'motion', date: "2017-09-02", ratio: 0.5625, photo: pApwPopgIlRM },
+    { id: 'jhE7bZm_PI0', title: "من فعاليات الحفل الخيري السنوي للاطفال الإيتام ||Kids Festival Day ||للمخرج سامح منتصر HD", display: "من فعاليات الحفل الخيري السنوي للاطفال الإيتام ||Kids Festival Day ||للمخرج سامح منتصر HD", channel: 'sameh', category: 'clips', date: "2017-04-26", ratio: 0.5625, photo: pjhE7bZm_PI0 },
+    { id: 'J5PQqmke0xw', title: "Media HD Advertising Media Services ||برومو إعلان ميديا إتش دى للانتاج الاعلامى", display: "Media HD Advertising Media Services ||برومو إعلان ميديا إتش دى للانتاج الاعلامى", channel: 'sameh', category: 'ads', date: "2017-02-25", ratio: 0.5625, photo: pJ5PQqmke0xw },
+    { id: 'j73GQfkNA9Y', title: "صدقة جارية على روح أبى وأمى السورة المنجية من عذاب القبر | سورة الملك | تلاوه خاشعه||HD", display: "صدقة جارية على روح أبى وأمى السورة المنجية من عذاب القبر | سورة الملك | تلاوه خاشعه||HD", channel: 'sameh', category: 'other', date: "2017-02-23", ratio: 0.5625, photo: pj73GQfkNA9Y },
+    { id: 'jJI6MB6OeTE', title: "Happy New Year 2017 To My lovely, family and All friends", display: "Happy New Year 2017 To My lovely, family and All friends", channel: 'sameh', category: 'motion', date: "2016-12-30", ratio: 0.5625, photo: pjJI6MB6OeTE },
+    { id: 'quhMtmmJ_rQ', title: "مدينة شرم الشيخ | حملة مصر جميلة| إخراج سامح منتصرHD", display: "مدينة شرم الشيخ | حملة مصر جميلة| إخراج سامح منتصرHD", channel: 'sameh', category: 'other', date: "2016-11-26", ratio: 0.5625, photo: pquhMtmmJ_rQ },
+    { id: 'Y67QJLUAjIo', title: "فيديو||دعاء إستغفار مؤثر جدا||لا تدعه يفوتك || للمخرج سامح منتصرHD", display: "فيديو||دعاء إستغفار مؤثر جدا||لا تدعه يفوتك || للمخرج سامح منتصرHD", channel: 'sameh', category: 'other', date: "2016-10-17", ratio: 0.5625, photo: pY67QJLUAjIo },
+    { id: 'cG5KAvuGIdU', title: "برومو | انترو عيد الاضحى المبارك| للمخرج سامح منتصر HD 3eid Al-Ad7a - Promo", display: "برومو | انترو عيد الاضحى المبارك| للمخرج سامح منتصر HD 3eid Al-Ad7a - Promo", channel: 'sameh', category: 'ads', date: "2016-09-11", ratio: 0.5625, photo: pcG5KAvuGIdU },
+    { id: 'U1UYgKQNe_U', title: "إعلان جارد جيم GUARD GYM للمخرج سامح منتصر HD", display: "إعلان جارد جيم GUARD GYM للمخرج سامح منتصر HD", channel: 'sameh', category: 'ads', date: "2016-08-03", ratio: 0.5625, photo: pU1UYgKQNe_U },
+    { id: 'XUTx4FI49Cw', title: "حفل إفطار وتكريم موظفى موانئ دبى السخنه | تصويروإخراج سامح منتصر HD", display: "حفل إفطار وتكريم موظفى موانئ دبى السخنه | تصويروإخراج سامح منتصر HD", channel: 'sameh', category: 'shoot', date: "2016-06-28", ratio: 0.5625, photo: pXUTx4FI49Cw },
+    { id: 'NYaFLYCyZzI', title: "Creative Director -Video Editor- Social Media advertising", display: "Creative Director -Video Editor- Social Media advertising", channel: 'sameh', category: 'clips', date: "2016-06-28", ratio: 0.5625, photo: pNYaFLYCyZzI },
+    { id: '2WxM5_PkKyQ', title: "تريلر فيلم مدينة السويس بمناسبة العيد القومى لمدينة السويس24 أكتوبر للمخرج سامح منتصرHD", display: "تريلر فيلم مدينة السويس بمناسبة العيد القومى لمدينة السويس24 أكتوبر للمخرج سامح منتصرHD", channel: 'sameh', category: 'clips', date: "2015-10-07", ratio: 0.5625, photo: p2WxM5_PkKyQ },
+    { id: 'DxdjDuhJ-WE', title: "كليب مليون مبروك ياريس أفتتاح قناه السويس الجديدة للمخرج سامح منتصرHD", display: "كليب مليون مبروك ياريس أفتتاح قناه السويس الجديدة للمخرج سامح منتصرHD", channel: 'sameh', category: 'clips', date: "2015-08-05", ratio: 0.5625, photo: pDxdjDuhJ_WE },
+    { id: '6ClWVoetOAQ', title: "الآذان فيديو كليب|جرافيك اذان تخشع له القلوب وبصوت جميل| للمخرج سامح منتصرHD", display: "الآذان فيديو كليب|جرافيك اذان تخشع له القلوب وبصوت جميل| للمخرج سامح منتصرHD", channel: 'sameh', category: 'clips', date: "2015-08-05", ratio: 0.5625, photo: p6ClWVoetOAQ },
+    { id: 'TNKxGXOpWaU', title: "إعلان إتيليه مونديال لاحدث الموديلات العالميه للمخرج سامح منتصرHD", display: "إعلان إتيليه مونديال لاحدث الموديلات العالميه للمخرج سامح منتصرHD", channel: 'sameh', category: 'ads', date: "2015-08-04", ratio: 0.5625, photo: pTNKxGXOpWaU },
+    { id: 's3t5Y34Fl_Q', title: "برومو إعلان إتيليه مونديال لاحدث الموديلات العالميه للمخرج سامح منتصرHD", display: "برومو إعلان إتيليه مونديال لاحدث الموديلات العالميه للمخرج سامح منتصرHD", channel: 'sameh', category: 'ads', date: "2015-08-03", ratio: 0.5625, photo: ps3t5Y34Fl_Q },
+    { id: '6FLsKvZ4pHA', title: "إهداء من سامح منتصر إلى كل محبين المخرج سامح منتصر شخصيات مشهورة بالسويسHD", display: "إهداء من سامح منتصر إلى كل محبين المخرج سامح منتصر شخصيات مشهورة بالسويسHD", channel: 'sameh', category: 'clips', date: "2014-12-31", ratio: 0.5625, photo: p6FLsKvZ4pHA },
+    { id: 'MMnAVL93kTU', title: "إعلان الكابتن | محمد كفته لاعب منتخب السويس للمخرج سامح منتصرHD", display: "إعلان الكابتن | محمد كفته لاعب منتخب السويس للمخرج سامح منتصرHD", channel: 'sameh', category: 'ads', date: "2014-09-15", ratio: 0.5625, photo: pMMnAVL93kTU },
+    { id: '5_t1QDhre9w', title: "رمضان كريم·˙۩•٠·˙۩۩ إعلان للمخرج سامح منتصرHD", display: "رمضان كريم·˙۩•٠·˙۩۩ إعلان للمخرج سامح منتصرHD", channel: 'sameh', category: 'ads', date: "2014-06-27", ratio: 0.5625, photo: p5_t1QDhre9w },
+    { id: 'tIx1zUlLEVQ', title: "من فيلم بحبك نفسى اقولهالك للمخرج سامح منتصر HD", display: "من فيلم بحبك نفسى اقولهالك للمخرج سامح منتصر HD", channel: 'sameh', category: 'clips', date: "2014-01-26", ratio: 0.5625, photo: ptIx1zUlLEVQ },
+    { id: 'JbhDmvGdl0U', title: "HD Happy New Year من السويس | أروع برومو لسنة 2014", display: "HD Happy New Year من السويس | أروع برومو لسنة 2014", channel: 'sameh', category: 'motion', date: "2013-12-26", ratio: 0.5625, photo: pJbhDmvGdl0U },
+    { id: 'H1bKghsBcQ4', title: "\"كواليس تجربة الإخلاء والطوارئ\" Safety Drills للمخرج سامح منتصر HD", display: "\"كواليس تجربة الإخلاء والطوارئ\" Safety Drills للمخرج سامح منتصر HD", channel: 'sameh', category: 'clips', date: "2013-12-08", ratio: 0.5625, photo: pH1bKghsBcQ4 },
+    { id: '4vOCz4GE4e8', title: "فيلم السويس 24 اكتوبر للمخرج سامح منتصر HD", display: "فيلم السويس 24 اكتوبر للمخرج سامح منتصر HD", channel: 'sameh', category: 'clips', date: "2013-10-23", ratio: 0.5625, photo: p4vOCz4GE4e8 },
+    { id: 'KaTJYfB3xf4', title: "برومو شخصيات مشهورة فى السويس للمخرج سامح منتصر", display: "برومو شخصيات مشهورة فى السويس للمخرج سامح منتصر", channel: 'sameh', category: 'ads', date: "2013-10-14", ratio: 0.5625, photo: pKaTJYfB3xf4 },
+    { id: 'PuigD1T4qoQ', title: "شكر خاص لمحبين Sameh MOntaser lovers HD", display: "شكر خاص لمحبين Sameh MOntaser lovers HD", channel: 'sameh', category: 'clips', date: "2013-10-11", ratio: 0.5625, photo: pPuigD1T4qoQ },
+    { id: 'g3hUhA7ZHxI', title: "مخرج ومصمم الإعلانات Sameh_Montaser Creative Director", display: "مخرج ومصمم الإعلانات Sameh_Montaser Creative Director", channel: 'sameh', category: 'ads', date: "2013-08-11", ratio: 0.5625, photo: pg3hUhA7ZHxI },
+    { id: 'Iz2xbtQ2BR8', title: "البرديسى لجميع اعمال الغطس إعلان للمخرج سامح منتصرHD", display: "البرديسى لجميع اعمال الغطس إعلان للمخرج سامح منتصرHD", channel: 'sameh', category: 'ads', date: "2013-07-19", ratio: 0.5625, photo: pIz2xbtQ2BR8 },
+    { id: 'ZGH6K3aMyu0', title: "سيراميكا روك إعلان للمخرج سامح منتصر HD Rock Ceramic", display: "سيراميكا روك إعلان للمخرج سامح منتصر HD Rock Ceramic", channel: 'sameh', category: 'ads', date: "2013-07-15", ratio: 0.5625, photo: pZGH6K3aMyu0 },
+    { id: 'O-DpjtzgKnE', title: "موانى دبى العالمية بالسخنة DP WORLD SOKHNA", display: "موانى دبى العالمية بالسخنة DP WORLD SOKHNA", channel: 'sameh', category: 'clips', date: "2013-07-15", ratio: 0.5625, photo: pO_DpjtzgKnE },
+    { id: 'CcWHj9TkJ3Q', title: "برومو برنامج لنعرف ربنا فى رمضان للمخرج سامح منتصرHD", display: "برومو برنامج لنعرف ربنا فى رمضان للمخرج سامح منتصرHD", channel: 'sameh', category: 'ads', date: "2012-07-08", ratio: 0.5625, photo: pCcWHj9TkJ3Q },
+    { id: 'V9Nmo63EV-Q', title: "عمر كمال قريبا برومو للمخرج سامح منتصر2 HD PROMO", display: "عمر كمال قريبا برومو للمخرج سامح منتصر2 HD PROMO", channel: 'sameh', category: 'ads', date: "2012-06-09", ratio: 0.5625, photo: pV9Nmo63EV_Q },
+    { id: 'd4AB3s_-T6E', title: "برومو فيديو كليب عمر كمال coming soon | للمخرج سامح منتصر Promo HD", display: "برومو فيديو كليب عمر كمال coming soon | للمخرج سامح منتصر Promo HD", channel: 'sameh', category: 'ads', date: "2012-05-28", ratio: 0.5625, photo: pd4AB3s__T6E },
+    { id: 'jiKgWKoq0S4', title: "المخرج العالمى على قناه الكليبات Director Sameh Montaser ON mtv Clips Channel", display: "المخرج العالمى على قناه الكليبات Director Sameh Montaser ON mtv Clips Channel", channel: 'sameh', category: 'clips', date: "2012-05-20", ratio: 0.5625, photo: pjiKgWKoq0S4 },
+    { id: 'MBjKrTO8QDA', title: "من كواليس حفل | محمد منير| قلبى مايشبهنيش إخراج HD", display: "من كواليس حفل | محمد منير| قلبى مايشبهنيش إخراج HD", channel: 'sameh', category: 'clips', date: "2012-05-20", ratio: 0.5625, photo: pMBjKrTO8QDA },
     { id: 'DYJBhsA1ezs', title: "لما الرومانسية المصرية تقابل أكشن بوليوود", display: "لما الرومانسية المصرية تقابل أكشن بوليوود", channel: 'studio', category: 'clips', date: "2025-12-01", ratio: 0.5627, photo: pDYJBhsA1ezs },
     { id: 'dEKfk46vMmY', title: "Media TV Studio Logo Animation | هوية بصرية سينمائية", display: "Media TV Studio Logo Animation | هوية بصرية سينمائية", channel: 'studio', category: 'motion', date: "2025-05-12", ratio: 0.5627, photo: pdEKfk46vMmY },
     { id: '7kr1KFDROfg', title: "Ramadan 3D Animations رمضان كريم | مقدمة فيديو مميزة لشهر الخير", display: "Ramadan 3D Animations رمضان كريم | مقدمة فيديو مميزة لشهر الخير", channel: 'sameh', category: 'motion', date: "2025-02-21", ratio: 1.7757, photo: p7kr1KFDROfg },
