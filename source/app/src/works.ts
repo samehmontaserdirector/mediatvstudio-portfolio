@@ -1,6 +1,291 @@
 // Works harvested 2026-12-26 from Sameh's two YouTube channels and the blog works page.
 // Each photo is that video's own YouTube thumbnail (oar2, original aspect).
 
+import prhvxQc26bfo from './photos/rhvxQc26bfo.jpg';
+import pgIlhh3xmA5I from './photos/gIlhh3xmA5I.jpg';
+import pOL_CreRmlJs from './photos/OL-CreRmlJs.jpg';
+import pClv_jBTdsVc from './photos/Clv_jBTdsVc.jpg';
+import pKsecLf3T3do from './photos/KsecLf3T3do.jpg';
+import pkfDkLCECAlk from './photos/kfDkLCECAlk.jpg';
+import p5x1L9BL7ZE0 from './photos/5x1L9BL7ZE0.jpg';
+import ptQ9USn8vnFM from './photos/tQ9USn8vnFM.jpg';
+import pAAWPin89m5E from './photos/AAWPin89m5E.jpg';
+import pgCFsImnVJ_w from './photos/gCFsImnVJ-w.jpg';
+import par2ZbQ85J0w from './photos/ar2ZbQ85J0w.jpg';
+import pRTrB0Rdhpq4 from './photos/RTrB0Rdhpq4.jpg';
+import pQgH23ZoEj_w from './photos/QgH23ZoEj_w.jpg';
+import pN6YQCwVUWfE from './photos/N6YQCwVUWfE.jpg';
+import p7H124mfFQ3I from './photos/7H124mfFQ3I.jpg';
+import p_DMaPlWNYYg from './photos/-DMaPlWNYYg.jpg';
+import pZ7UdWWcVq_E from './photos/Z7UdWWcVq_E.jpg';
+import ptxgCa1HySHo from './photos/txgCa1HySHo.jpg';
+import pmwdMswc30c4 from './photos/mwdMswc30c4.jpg';
+import pW0QzIPgAooI from './photos/W0QzIPgAooI.jpg';
+import pRv4Krns_8h8 from './photos/Rv4Krns_8h8.jpg';
+import pREXn4hBLy7I from './photos/REXn4hBLy7I.jpg';
+import pesbVTR5qmaQ from './photos/esbVTR5qmaQ.jpg';
+import pIxxbE0BY4GA from './photos/IxxbE0BY4GA.jpg';
+import pol6uMd8gMvw from './photos/ol6uMd8gMvw.jpg';
+import p85KS83bUxBU from './photos/85KS83bUxBU.jpg';
+import p_XuWkQ2RifI from './photos/_XuWkQ2RifI.jpg';
+import p9oeMJABogn8 from './photos/9oeMJABogn8.jpg';
+import pfOElDSBiJVE from './photos/fOElDSBiJVE.jpg';
+import pX8ho3t5WUfs from './photos/X8ho3t5WUfs.jpg';
+import pLL_5I_Pg_jA from './photos/LL_5I_Pg_jA.jpg';
+import pV0ztIbh4om8 from './photos/V0ztIbh4om8.jpg';
+import p1IrtO3Uc_5c from './photos/1IrtO3Uc-5c.jpg';
+import pwUQYvf3VoV4 from './photos/wUQYvf3VoV4.jpg';
+import pHsb6IHM6kYg from './photos/Hsb6IHM6kYg.jpg';
+import prJ3Y6AlLxxc from './photos/rJ3Y6AlLxxc.jpg';
+import pfbdf_sVWHG0 from './photos/fbdf_sVWHG0.jpg';
+import pUF9NKZCkwns from './photos/UF9NKZCkwns.jpg';
+import pNndeRDq2ZOQ from './photos/NndeRDq2ZOQ.jpg';
+import p8P_kao_vB6I from './photos/8P_kao_vB6I.jpg';
+import pcXYDy508VDw from './photos/cXYDy508VDw.jpg';
+import ps1SxiCp0ySQ from './photos/s1SxiCp0ySQ.jpg';
+import pR1j_IU0xVo4 from './photos/R1j-IU0xVo4.jpg';
+import ps7KINcLm2Bc from './photos/s7KINcLm2Bc.jpg';
+import p_NWinClBHxY from './photos/_NWinClBHxY.jpg';
+import pKUcxDOQysak from './photos/KUcxDOQysak.jpg';
+import pA5KhHeFMKmE from './photos/A5KhHeFMKmE.jpg';
+import pWbu7DWK0JDI from './photos/Wbu7DWK0JDI.jpg';
+import pZ_xZ2YuXm1A from './photos/Z-xZ2YuXm1A.jpg';
+import pBLAgf0W9qjA from './photos/BLAgf0W9qjA.jpg';
+import pnyBncpQUq4M from './photos/nyBncpQUq4M.jpg';
+import pCP7ZeoevfqQ from './photos/CP7ZeoevfqQ.jpg';
+import poh8Rv9a9Irc from './photos/oh8Rv9a9Irc.jpg';
+import pms752NiEfEQ from './photos/ms752NiEfEQ.jpg';
+import ppeufJLLBCvo from './photos/peufJLLBCvo.jpg';
+import pQq0JKZe6l_w from './photos/Qq0JKZe6l-w.jpg';
+import pWTiI_Y2Gtss from './photos/WTiI_Y2Gtss.jpg';
+import p76OCZUzU_zg from './photos/76OCZUzU_zg.jpg';
+import pUIDeGX6kHu4 from './photos/UIDeGX6kHu4.jpg';
+import paqlVmMqBADA from './photos/aqlVmMqBADA.jpg';
+import p10fEowQGrYs from './photos/10fEowQGrYs.jpg';
+import pnIZ8YL3Gnts from './photos/nIZ8YL3Gnts.jpg';
+import pQDuJrW33hTI from './photos/QDuJrW33hTI.jpg';
+import pN8QD_8aGy2M from './photos/N8QD-8aGy2M.jpg';
+import pMlnySsxT1SY from './photos/MlnySsxT1SY.jpg';
+import pHCPHPAetpYc from './photos/HCPHPAetpYc.jpg';
+import pCS6lWnvrXiU from './photos/CS6lWnvrXiU.jpg';
+import ptL9JQhdiIqU from './photos/tL9JQhdiIqU.jpg';
+import pXpEasRuth5w from './photos/XpEasRuth5w.jpg';
+import p2eZ3ZQajlNc from './photos/2eZ3ZQajlNc.jpg';
+import pRgvm5Gc9j74 from './photos/Rgvm5Gc9j74.jpg';
+import pJ05O_H99wmw from './photos/J05O-H99wmw.jpg';
+import plWP_hlGZAZ4 from './photos/lWP_hlGZAZ4.jpg';
+import pnyoybSevBlI from './photos/nyoybSevBlI.jpg';
+import pbDBLQ0RODFg from './photos/bDBLQ0RODFg.jpg';
+import pzzd7a6mZWkU from './photos/zzd7a6mZWkU.jpg';
+import ptnw_8c_jZh4 from './photos/tnw_8c-jZh4.jpg';
+import p3KPfhGoWKQE from './photos/3KPfhGoWKQE.jpg';
+import pyJTKRMDr8hE from './photos/yJTKRMDr8hE.jpg';
+import pj7a7VhdBX8A from './photos/j7a7VhdBX8A.jpg';
+import p16sbHqrVeUE from './photos/16sbHqrVeUE.jpg';
+import pygRmwmykkfk from './photos/ygRmwmykkfk.jpg';
+import p4lLsjIT2OKE from './photos/4lLsjIT2OKE.jpg';
+import pTzp_rn96yG0 from './photos/Tzp-rn96yG0.jpg';
+import p9hSwTtATZqQ from './photos/9hSwTtATZqQ.jpg';
+import pmK2cCDROlbE from './photos/mK2cCDROlbE.jpg';
+import p_U8DNQDPxlE from './photos/-U8DNQDPxlE.jpg';
+import psZ8SMSulLII from './photos/sZ8SMSulLII.jpg';
+import pzSig_RTsbVI from './photos/zSig-RTsbVI.jpg';
+import pPcBycBuE5QQ from './photos/PcBycBuE5QQ.jpg';
+import pGzPAJCfViFg from './photos/GzPAJCfViFg.jpg';
+import petvHVm9_7xk from './photos/etvHVm9_7xk.jpg';
+import ptWxP8KHcShA from './photos/tWxP8KHcShA.jpg';
+import pUT0YcXp1HcE from './photos/UT0YcXp1HcE.jpg';
+import p7bKpYLHfl1w from './photos/7bKpYLHfl1w.jpg';
+import pzc5Kjb7LS_Y from './photos/zc5Kjb7LS-Y.jpg';
+import pkAYMLaHHjGk from './photos/kAYMLaHHjGk.jpg';
+import pKSBqfiNcdI4 from './photos/KSBqfiNcdI4.jpg';
+import pA9i9zTdsANY from './photos/A9i9zTdsANY.jpg';
+import p0VbawvS0xUY from './photos/0VbawvS0xUY.jpg';
+import pOTFt7RpUMCc from './photos/OTFt7RpUMCc.jpg';
+import p__LnRlR_HPc from './photos/-_LnRlR-HPc.jpg';
+import paz3yGZlEggo from './photos/az3yGZlEggo.jpg';
+import p60oQLZ4AxyU from './photos/60oQLZ4AxyU.jpg';
+import p9gqaI7GSLvs from './photos/9gqaI7GSLvs.jpg';
+import paJSYEIDp5fo from './photos/aJSYEIDp5fo.jpg';
+import pab_FI_mZ9sQ from './photos/ab_FI_mZ9sQ.jpg';
+import pKZZHiDM6IRM from './photos/KZZHiDM6IRM.jpg';
+import pKX6pRGtTtMQ from './photos/KX6pRGtTtMQ.jpg';
+import p36zcEXKEf2U from './photos/36zcEXKEf2U.jpg';
+import pce0_IygVtYY from './photos/ce0_IygVtYY.jpg';
+import p7pIMk7Uqh9M from './photos/7pIMk7Uqh9M.jpg';
+import p7jEjNRQcq44 from './photos/7jEjNRQcq44.jpg';
+import p6_NVixkQmVs from './photos/6-NVixkQmVs.jpg';
+import pCmUMzScGjdU from './photos/CmUMzScGjdU.jpg';
+import pA5hBbFa8wg0 from './photos/A5hBbFa8wg0.jpg';
+import p5C8P9ngTy0I from './photos/5C8P9ngTy0I.jpg';
+import p4TjoHauT4EE from './photos/4TjoHauT4EE.jpg';
+import pvuedtIgjpSM from './photos/vuedtIgjpSM.jpg';
+import p4RFt4PDJyDM from './photos/4RFt4PDJyDM.jpg';
+import pqeA80JfZMSw from './photos/qeA80JfZMSw.jpg';
+import pDQectPl4J0g from './photos/DQectPl4J0g.jpg';
+import pW5GMSEGKRTg from './photos/W5GMSEGKRTg.jpg';
+import pO1x8M6AQlBk from './photos/O1x8M6AQlBk.jpg';
+import pBWpblNv4jzo from './photos/BWpblNv4jzo.jpg';
+import pWc2MHJynQIA from './photos/Wc2MHJynQIA.jpg';
+import pW6l20r19VYQ from './photos/W6l20r19VYQ.jpg';
+import pgTEc2eTl_F4 from './photos/gTEc2eTl-F4.jpg';
+import poq54kWidPgU from './photos/oq54kWidPgU.jpg';
+import p0w8wMtqkCWA from './photos/0w8wMtqkCWA.jpg';
+import plhjqH3Car7s from './photos/lhjqH3Car7s.jpg';
+import p59DIsEXQdQ8 from './photos/59DIsEXQdQ8.jpg';
+import pi8CRP83H0_g from './photos/i8CRP83H0-g.jpg';
+import pZgXiLcWjFQ4 from './photos/ZgXiLcWjFQ4.jpg';
+import psckN1p40lvo from './photos/sckN1p40lvo.jpg';
+import pkPJVLIxLysk from './photos/kPJVLIxLysk.jpg';
+import p3JVUNa7nXco from './photos/3JVUNa7nXco.jpg';
+import pHDLqL_mJmNQ from './photos/HDLqL-mJmNQ.jpg';
+import pij1cns5YEfw from './photos/ij1cns5YEfw.jpg';
+import psdPWKR_KuPE from './photos/sdPWKR-KuPE.jpg';
+import prCIoKmOkc_Q from './photos/rCIoKmOkc_Q.jpg';
+import pvLJadQIJ0eY from './photos/vLJadQIJ0eY.jpg';
+import pyvNKHGz74l0 from './photos/yvNKHGz74l0.jpg';
+import prtM4ZVEHBcc from './photos/rtM4ZVEHBcc.jpg';
+import pN2ZZ4gdIkDQ from './photos/N2ZZ4gdIkDQ.jpg';
+import pwpTVX72LeFI from './photos/wpTVX72LeFI.jpg';
+import p_jGfsD_5T8A from './photos/_jGfsD_5T8A.jpg';
+import pF52McmwlIpg from './photos/F52McmwlIpg.jpg';
+import pE1Is_a2iAnw from './photos/E1Is_a2iAnw.jpg';
+import pKdkQ3Izqwlg from './photos/KdkQ3Izqwlg.jpg';
+import p5ReCD_fHeU8 from './photos/5ReCD_fHeU8.jpg';
+import pkoE7Qr_u9RM from './photos/koE7Qr_u9RM.jpg';
+import pidp8qWjD_TE from './photos/idp8qWjD-TE.jpg';
+import pSCvjQDLLFeY from './photos/SCvjQDLLFeY.jpg';
+import pqhOKBA4BHyY from './photos/qhOKBA4BHyY.jpg';
+import pCFAvoo0GLik from './photos/CFAvoo0GLik.jpg';
+import p11sdGxiSqeY from './photos/11sdGxiSqeY.jpg';
+import pPni2IAn6M3c from './photos/Pni2IAn6M3c.jpg';
+import pvtt9J06OwpQ from './photos/vtt9J06OwpQ.jpg';
+import ptDirDaxd_3Y from './photos/tDirDaxd_3Y.jpg';
+import pJbF0K_rMzMg from './photos/JbF0K-rMzMg.jpg';
+import pFo_RXc8p91k from './photos/Fo_RXc8p91k.jpg';
+import pT_MdyLxdaAQ from './photos/T-MdyLxdaAQ.jpg';
+import pV_JVwf8LKcY from './photos/V_JVwf8LKcY.jpg';
+import pz7M4apd5EMg from './photos/z7M4apd5EMg.jpg';
+import p96wpaL_JLHk from './photos/96wpaL_JLHk.jpg';
+import p_Kiko9pGfUA from './photos/_Kiko9pGfUA.jpg';
+import p5Lt2_PRSfTc from './photos/5Lt2-PRSfTc.jpg';
+import pzXaQiVGG3L8 from './photos/zXaQiVGG3L8.jpg';
+import p07Kk6UU6oFs from './photos/07Kk6UU6oFs.jpg';
+import pLRmbVnCnVf4 from './photos/LRmbVnCnVf4.jpg';
+import p53Oe2gm9IP0 from './photos/53Oe2gm9IP0.jpg';
+import poJjMbLrKdQ0 from './photos/oJjMbLrKdQ0.jpg';
+import pbnij0IUpESQ from './photos/bnij0IUpESQ.jpg';
+import pSlrruSg7pW8 from './photos/SlrruSg7pW8.jpg';
+import pDz9iiepcaXc from './photos/Dz9iiepcaXc.jpg';
+import p3vBsGYDNU5c from './photos/3vBsGYDNU5c.jpg';
+import ptzG16KNvsLE from './photos/tzG16KNvsLE.jpg';
+import pW9uS7M6Ppfo from './photos/W9uS7M6Ppfo.jpg';
+import pEB4WRK6gqp8 from './photos/EB4WRK6gqp8.jpg';
+import ptqPlQp4dQlo from './photos/tqPlQp4dQlo.jpg';
+import poI3XWe_w_8o from './photos/oI3XWe-w-8o.jpg';
+import plHuaCPXw1Js from './photos/lHuaCPXw1Js.jpg';
+import pjof2__3G6J4 from './photos/jof2--3G6J4.jpg';
+import p_k4HU67J8tM from './photos/_k4HU67J8tM.jpg';
+import pUAEOZt9Etx4 from './photos/UAEOZt9Etx4.jpg';
+import p1K4lJjQv4gg from './photos/1K4lJjQv4gg.jpg';
+import p_ytGHkvydSA from './photos/-ytGHkvydSA.jpg';
+import p_bZaLk1JY5E from './photos/-bZaLk1JY5E.jpg';
+import pqCDDjJVbhQw from './photos/qCDDjJVbhQw.jpg';
+import ppEI5sDZsIa4 from './photos/pEI5sDZsIa4.jpg';
+import p1zgQg_qhZYc from './photos/1zgQg_qhZYc.jpg';
+import p0e3FOiTgGvU from './photos/0e3FOiTgGvU.jpg';
+import pRgBhhGmRQO8 from './photos/RgBhhGmRQO8.jpg';
+import pJ4uh0XEQSOo from './photos/J4uh0XEQSOo.jpg';
+import pOekRfjlVsuQ from './photos/OekRfjlVsuQ.jpg';
+import pdQTcg37c0RI from './photos/dQTcg37c0RI.jpg';
+import pswVXySMryho from './photos/swVXySMryho.jpg';
+import pahPA8sr9eRM from './photos/ahPA8sr9eRM.jpg';
+import pRc9xJb_Z6Es from './photos/Rc9xJb-Z6Es.jpg';
+import pTbXqQd1_gAk from './photos/TbXqQd1_gAk.jpg';
+import pSISDD0U4rDQ from './photos/SISDD0U4rDQ.jpg';
+import pGxZfdN69Vv4 from './photos/GxZfdN69Vv4.jpg';
+import pQx_BAn7hUBA from './photos/Qx_BAn7hUBA.jpg';
+import pm8ueAQb4yt4 from './photos/m8ueAQb4yt4.jpg';
+import pK1aLRGXFWTo from './photos/K1aLRGXFWTo.jpg';
+import phrxcsoqPMO4 from './photos/hrxcsoqPMO4.jpg';
+import pQgUHCHvs2gA from './photos/QgUHCHvs2gA.jpg';
+import pzak1nf8RSVw from './photos/zak1nf8RSVw.jpg';
+import poKyjoEJ09T4 from './photos/oKyjoEJ09T4.jpg';
+import pffdVqrVi3s0 from './photos/ffdVqrVi3s0.jpg';
+import px__QZNjgZ2E from './photos/x-_QZNjgZ2E.jpg';
+import pC7QLQ9PiWbM from './photos/C7QLQ9PiWbM.jpg';
+import pPRwrq4RG_XM from './photos/PRwrq4RG_XM.jpg';
+import pjjauWgb1nGk from './photos/jjauWgb1nGk.jpg';
+import pKOoSb5_5vfo from './photos/KOoSb5_5vfo.jpg';
+import pe_2zT7CPaV8 from './photos/e_2zT7CPaV8.jpg';
+import pbG4T8cyF4Bc from './photos/bG4T8cyF4Bc.jpg';
+import pLLOWfcUSGpk from './photos/LLOWfcUSGpk.jpg';
+import pDNXMHfqnUMk from './photos/DNXMHfqnUMk.jpg';
+import pC39qAuZbMv0 from './photos/C39qAuZbMv0.jpg';
+import pgN58U1PuCE4 from './photos/gN58U1PuCE4.jpg';
+import pts7f3tn3FJQ from './photos/ts7f3tn3FJQ.jpg';
+import pqKd8xUFG0GY from './photos/qKd8xUFG0GY.jpg';
+import pvt5lVJZuOeY from './photos/vt5lVJZuOeY.jpg';
+import pSkPppIm9UdI from './photos/SkPppIm9UdI.jpg';
+import pSGek8y8VqNk from './photos/SGek8y8VqNk.jpg';
+import pl_UANRVkGws from './photos/l_UANRVkGws.jpg';
+import pWsSrM_PkWvo from './photos/WsSrM_PkWvo.jpg';
+import p2Kw_S21AqmU from './photos/2Kw_S21AqmU.jpg';
+import pe7n6Vz09jNk from './photos/e7n6Vz09jNk.jpg';
+import p7a4Q_4B3Wls from './photos/7a4Q_4B3Wls.jpg';
+import pXQLc3Mk9khY from './photos/XQLc3Mk9khY.jpg';
+import ptDdfXtaOUYs from './photos/tDdfXtaOUYs.jpg';
+import pq2Jrji53Aj8 from './photos/q2Jrji53Aj8.jpg';
+import pLI7fCA7oA24 from './photos/LI7fCA7oA24.jpg';
+import p_VlrZpIMYMI from './photos/-VlrZpIMYMI.jpg';
+import puBYzuvmYdVc from './photos/uBYzuvmYdVc.jpg';
+import pNHvyofH5c0s from './photos/NHvyofH5c0s.jpg';
+import pDcDCIOJUURI from './photos/DcDCIOJUURI.jpg';
+import phvqEtVBeGq0 from './photos/hvqEtVBeGq0.jpg';
+import pZhqJq7aSIVU from './photos/ZhqJq7aSIVU.jpg';
+import p_CH43TAAdNc from './photos/_CH43TAAdNc.jpg';
+import pXibP384n_0g from './photos/XibP384n_0g.jpg';
+import p5UHLbd0eh8g from './photos/5UHLbd0eh8g.jpg';
+import pzDsXqKWiPVA from './photos/zDsXqKWiPVA.jpg';
+import pJl6sF2PGi8k from './photos/Jl6sF2PGi8k.jpg';
+import ptK5_haeTA5k from './photos/tK5_haeTA5k.jpg';
+import pd7zs3JT_hPs from './photos/d7zs3JT-hPs.jpg';
+import pUaZlFWtddoM from './photos/UaZlFWtddoM.jpg';
+import pHYlvyQiCyqM from './photos/HYlvyQiCyqM.jpg';
+import pEzgucfBeDn4 from './photos/EzgucfBeDn4.jpg';
+import pxZ3q1q_FzQc from './photos/xZ3q1q_FzQc.jpg';
+import peWyByIRr9KA from './photos/eWyByIRr9KA.jpg';
+import pTbVaM30Z6Cg from './photos/TbVaM30Z6Cg.jpg';
+import pQM91VzHeuqA from './photos/QM91VzHeuqA.jpg';
+import pLYXrElJIOYc from './photos/LYXrElJIOYc.jpg';
+import pK33URatsUqY from './photos/K33URatsUqY.jpg';
+import p94YfWC4Q1k8 from './photos/94YfWC4Q1k8.jpg';
+import puvxJk6wyxjY from './photos/uvxJk6wyxjY.jpg';
+import pm3TWCngKIro from './photos/m3TWCngKIro.jpg';
+import phKLUHRXFThA from './photos/hKLUHRXFThA.jpg';
+import pZLTVL5U_f6g from './photos/ZLTVL5U_f6g.jpg';
+import pXh_2XDlL_x0 from './photos/Xh-2XDlL_x0.jpg';
+import p9AAZnaxtrtM from './photos/9AAZnaxtrtM.jpg';
+import puzkShMNyPKY from './photos/uzkShMNyPKY.jpg';
+import pEx9vtUDvUIs from './photos/Ex9vtUDvUIs.jpg';
+import p_bMTXaYwQLQ from './photos/_bMTXaYwQLQ.jpg';
+import pA2oWaxAYues from './photos/A2oWaxAYues.jpg';
+import pFs4_L2iPTOo from './photos/Fs4-L2iPTOo.jpg';
+import p7hf0dezbBiY from './photos/7hf0dezbBiY.jpg';
+import ppWCk7Zq_uQU from './photos/pWCk7Zq_uQU.jpg';
+import pmT_wXexZz2A from './photos/mT-wXexZz2A.jpg';
+import pZgcXxrnElMg from './photos/ZgcXxrnElMg.jpg';
+import pAtIW_vCxL3k from './photos/AtIW-vCxL3k.jpg';
+import p0GDXsSl_Wx0 from './photos/0GDXsSl-Wx0.jpg';
+import prkjAUjXa0ZY from './photos/rkjAUjXa0ZY.jpg';
+import pfAlYN0UivQo from './photos/fAlYN0UivQo.jpg';
+import peW4JwZiZJHg from './photos/eW4JwZiZJHg.jpg';
+import p3xr7JhTBdHs from './photos/3xr7JhTBdHs.jpg';
+import pAh5LGJtpI6o from './photos/Ah5LGJtpI6o.jpg';
+import pya9ckoPm_3c from './photos/ya9ckoPm_3c.jpg';
+import pFfFWOOpO4gQ from './photos/FfFWOOpO4gQ.jpg';
+import pDYUtDB2YWv0 from './photos/DYUtDB2YWv0.jpg';
+import pLZKRpyP_BXg from './photos/LZKRpyP_BXg.jpg';
 import pbTveThAQzM0 from './photos/bTveThAQzM0.jpg';
 import p9z_DWhrFSx8 from './photos/9z_DWhrFSx8.jpg';
 import ptAWBajDnWDo from './photos/tAWBajDnWDo.jpg';
@@ -119,6 +404,291 @@ export type Work = {
 };
 
 export const works: Work[] = [
+    { id: 'rhvxQc26bfo', title: "ماذا يحدث عندما تلتقي الفخامة بالانتعاش؟ | SPRITE CINEMATIC Ad", display: "ماذا يحدث عندما تلتقي الفخامة بالانتعاش؟ | SPRITE CINEMATIC Ad", channel: 'sameh', category: 'ads', date: "2026-12-29", ratio: 1.7773, photo: prhvxQc26bfo },
+    { id: 'gIlhh3xmA5I', title: "كل سنة وأنتم طيبين تهنئة رأس السنة الجديدة 2027 | عام سعيد على الجميع مخرج إعلانات", display: "كل سنة وأنتم طيبين تهنئة رأس السنة الجديدة 2027 | عام سعيد على الجميع مخرج إعلانات", channel: 'sameh', category: 'motion', date: "2026-12-28", ratio: 1.7773, photo: pgIlhh3xmA5I },
+    { id: 'OL-CreRmlJs', title: "مش كل منافسة تستحق تدخلها! | اعرف قيمتك ولا تثبتها لأحد", display: "مش كل منافسة تستحق تدخلها! | اعرف قيمتك ولا تثبتها لأحد", channel: 'sameh', category: 'clips', date: "2026-12-28", ratio: 1.7773, photo: pOL_CreRmlJs },
+    { id: 'Clv_jBTdsVc', title: "تطبيق فيه ١٠٤ عمل… شوف إزاي التصميم والفيديو بيتفرجوا عليه", display: "تطبيق فيه ١٠٤ عمل… شوف إزاي التصميم والفيديو بيتفرجوا عليه", channel: 'sameh', category: 'clips', date: "2026-12-27", ratio: 1.7773, photo: pClv_jBTdsVc },
+    { id: 'KsecLf3T3do', title: "THE LAST FRONTIER | Official Movie Teaser | Coming Soon | Sameh Montaser", display: "THE LAST FRONTIER | Official Movie Teaser | Coming Soon | Sameh Montaser", channel: 'sameh', category: 'clips', date: "2026-10-13", ratio: 1.7773, photo: pKsecLf3T3do },
+    { id: 'kfDkLCECAlk', title: "الذكرى 53 لأعظم انتصارات مصر 6 أكتوبر والمقاومة الشعبية السويس انتصارات اكتوبر", display: "الذكرى 53 لأعظم انتصارات مصر 6 أكتوبر والمقاومة الشعبية السويس انتصارات اكتوبر", channel: 'sameh', category: 'clips', date: "2026-10-05", ratio: 1.7773, photo: pkfDkLCECAlk },
+    { id: '5x1L9BL7ZE0', title: "جميل جداً أن يظنون أنك لا تعرف شيء", display: "جميل جداً أن يظنون أنك لا تعرف شيء", channel: 'sameh', category: 'clips', date: "2026-10-05", ratio: 1.7773, photo: p5x1L9BL7ZE0 },
+    { id: 'tQ9USn8vnFM', title: "كنت بدي قيمة لناس ما تستاهلش… واتعلمت الدرس متأخر!", display: "كنت بدي قيمة لناس ما تستاهلش… واتعلمت الدرس متأخر!", channel: 'sameh', category: 'clips', date: "2026-10-01", ratio: 1.7773, photo: ptQ9USn8vnFM },
+    { id: 'AAWPin89m5E', title: "مين شبهنا؟ تحدي نيسان بطريقتنا الخاصة نيسان ندور على ناس شبهنا | Nissan Challenge", display: "مين شبهنا؟ تحدي نيسان بطريقتنا الخاصة نيسان ندور على ناس شبهنا | Nissan Challenge", channel: 'sameh', category: 'clips', date: "2026-09-30", ratio: 1.7773, photo: pAAWPin89m5E },
+    { id: 'gCFsImnVJ-w', title: "في النهاية… أنت المنقذ في حياتك", display: "في النهاية… أنت المنقذ في حياتك", channel: 'sameh', category: 'clips', date: "2026-09-22", ratio: 1.7773, photo: pgCFsImnVJ_w },
+    { id: 'ar2ZbQ85J0w', title: "كلما عرفت قيمتك… اختفى هؤلاء من حياتك!", display: "كلما عرفت قيمتك… اختفى هؤلاء من حياتك!", channel: 'sameh', category: 'clips', date: "2026-09-21", ratio: 1.7773, photo: par2ZbQ85J0w },
+    { id: 'RTrB0Rdhpq4', title: "والكابتن احمد عبد ربه الثمانينيات موضة عربية", display: "والكابتن احمد عبد ربه الثمانينيات موضة عربية", channel: 'sameh', category: 'clips', date: "2026-09-18", ratio: 1.7773, photo: pRTrB0Rdhpq4 },
+    { id: 'QgH23ZoEj_w', title: "متحاولش تخدع عقل بيقرأ ما بين السطور", display: "متحاولش تخدع عقل بيقرأ ما بين السطور", channel: 'sameh', category: 'clips', date: "2026-09-08", ratio: 1.7773, photo: pQgH23ZoEj_w },
+    { id: 'N6YQCwVUWfE', title: "يوم لا ينفع مالٌ ولا بنون… إلا قلبٌ سليم | آيات تهز القلب", display: "يوم لا ينفع مالٌ ولا بنون… إلا قلبٌ سليم | آيات تهز القلب", channel: 'sameh', category: 'other', date: "2026-09-07", ratio: 1.7773, photo: pN6YQCwVUWfE },
+    { id: '7H124mfFQ3I', title: "التجاهل أقوى من ألف رد… اهزمهم بصمتك! علم النفس قوة الشخصية", display: "التجاهل أقوى من ألف رد… اهزمهم بصمتك! علم النفس قوة الشخصية", channel: 'sameh', category: 'clips', date: "2026-09-07", ratio: 1.7773, photo: p7H124mfFQ3I },
+    { id: '-DMaPlWNYYg', title: "نقل الترند على كده جيل التسعينات حميد الشاعري", display: "نقل الترند على كده جيل التسعينات حميد الشاعري", channel: 'sameh', category: 'clips', date: "2026-09-07", ratio: 1.7773, photo: p_DMaPlWNYYg },
+    { id: 'Z7UdWWcVq_E', title: "أنت مش منقذ العالم… أنت محتاج تصلّح نفسك الأول! تحفيزي كلمات من نور", display: "أنت مش منقذ العالم… أنت محتاج تصلّح نفسك الأول! تحفيزي كلمات من نور", channel: 'sameh', category: 'clips', date: "2026-09-06", ratio: 1.7773, photo: pZ7UdWWcVq_E },
+    { id: 'txgCa1HySHo', title: "NEW MOVIE 2026 | Sameh Montaser | Official Cinematic Teaser", display: "NEW MOVIE 2026 | Sameh Montaser | Official Cinematic Teaser", channel: 'sameh', category: 'clips', date: "2026-09-05", ratio: 1.7773, photo: ptxgCa1HySHo },
+    { id: 'mwdMswc30c4', title: "فاستغفروه ثم توبوا إليه إنَّ ربي قريبٌ مجيب | آية تملأ القلب طمأنينة", display: "فاستغفروه ثم توبوا إليه إنَّ ربي قريبٌ مجيب | آية تملأ القلب طمأنينة", channel: 'sameh', category: 'other', date: "2026-09-05", ratio: 1.7773, photo: pmwdMswc30c4 },
+    { id: 'W0QzIPgAooI', title: "ما تديش حد الريموت بتاع مزاجك | سامح منتصر", display: "ما تديش حد الريموت بتاع مزاجك | سامح منتصر", channel: 'sameh', category: 'clips', date: "2026-09-05", ratio: 1.7773, photo: pW0QzIPgAooI },
+    { id: 'Rv4Krns_8h8', title: "التنمر مش هزار.. كلمة ممكن تدمّر إنسان", display: "التنمر مش هزار.. كلمة ممكن تدمّر إنسان", channel: 'sameh', category: 'clips', date: "2026-09-01", ratio: 1.7773, photo: pRv4Krns_8h8 },
+    { id: 'REXn4hBLy7I', title: "حمام السباحة في نادي الشاطئ ببورتوفيق من زاوية مختلفة السويس بورتوفيق Suez", display: "حمام السباحة في نادي الشاطئ ببورتوفيق من زاوية مختلفة السويس بورتوفيق Suez", channel: 'sameh', category: 'clips', date: "2026-08-30", ratio: 1.7773, photo: pREXn4hBLy7I },
+    { id: 'esbVTR5qmaQ', title: "الجمال ده جديد قدامي | توليت Media TV Studio ترند", display: "الجمال ده جديد قدامي | توليت Media TV Studio ترند", channel: 'sameh', category: 'clips', date: "2026-08-29", ratio: 1.7773, photo: pesbVTR5qmaQ },
+    { id: 'IxxbE0BY4GA', title: "استغفروا ربكم إنه كان غفّارًا | عبد الباسط عبد الصمد استغفار قرآن", display: "استغفروا ربكم إنه كان غفّارًا | عبد الباسط عبد الصمد استغفار قرآن", channel: 'sameh', category: 'other', date: "2026-08-27", ratio: 1.7773, photo: pIxxbE0BY4GA },
+    { id: 'ol6uMd8gMvw', title: "MEDIA TV من الفكرة إلى الشاشة! حمو المرشدي", display: "MEDIA TV من الفكرة إلى الشاشة! حمو المرشدي", channel: 'sameh', category: 'clips', date: "2026-08-26", ratio: 1.7773, photo: pol6uMd8gMvw },
+    { id: '85KS83bUxBU', title: "قهوة الأصيل… لما القهوة تتحول لإبداع! | قهوة الصباح coffee", display: "قهوة الأصيل… لما القهوة تتحول لإبداع! | قهوة الصباح coffee", channel: 'sameh', category: 'clips', date: "2026-08-25", ratio: 1.7773, photo: p85KS83bUxBU },
+    { id: '_XuWkQ2RifI', title: "الإسكندرية غير… | في كل الأماكن عمر كمال", display: "الإسكندرية غير… | في كل الأماكن عمر كمال", channel: 'sameh', category: 'clips', date: "2026-08-22", ratio: 1.7773, photo: p_XuWkQ2RifI },
+    { id: '9oeMJABogn8', title: "جريئة قويّة | TUL8TE – A COLORS SHOW", display: "جريئة قويّة | TUL8TE – A COLORS SHOW", channel: 'sameh', category: 'clips', date: "2026-08-21", ratio: 1.7773, photo: p9oeMJABogn8 },
+    { id: 'fOElDSBiJVE', title: "الصدارة بيتى حمو المرشدي", display: "الصدارة بيتى حمو المرشدي", channel: 'sameh', category: 'clips', date: "2026-08-16", ratio: 1.7773, photo: pfOElDSBiJVE },
+    { id: 'X8ho3t5WUfs', title: "وحدي… من غير حد أحسن | كاريكوي كاريكوي وحدي YouTubeShorts ترند", display: "وحدي… من غير حد أحسن | كاريكوي كاريكوي وحدي YouTubeShorts ترند", channel: 'sameh', category: 'clips', date: "2026-08-15", ratio: 1.7773, photo: pX8ho3t5WUfs },
+    { id: 'LL_5I_Pg_jA', title: "When I Need You | Leo Sayer | This Song Hits Different… songlyrics", display: "When I Need You | Leo Sayer | This Song Hits Different… songlyrics", channel: 'sameh', category: 'clips', date: "2026-08-14", ratio: 1.7773, photo: pLL_5I_Pg_jA },
+    { id: 'V0ztIbh4om8', title: "لما تخرج من عند الدكتور… وتكتشف إنك لسه زي ما أنت كاريكوي أنا فاضل امير عيد", display: "لما تخرج من عند الدكتور… وتكتشف إنك لسه زي ما أنت كاريكوي أنا فاضل امير عيد", channel: 'sameh', category: 'clips', date: "2026-08-12", ratio: 1.7773, photo: pV0ztIbh4om8 },
+    { id: '1IrtO3Uc-5c', title: "Everybody Needs a Little Time Away… | Hard to Say I'm Sorry Chicago", display: "Everybody Needs a Little Time Away… | Hard to Say I'm Sorry Chicago", channel: 'sameh', category: 'clips', date: "2026-08-11", ratio: 1.7773, photo: p1IrtO3Uc_5c },
+    { id: 'wUQYvf3VoV4', title: "When Love Says Goodbye… But The Heart Says “Wait”", display: "When Love Says Goodbye… But The Heart Says “Wait”", channel: 'sameh', category: 'clips', date: "2026-08-09", ratio: 1.7773, photo: pwUQYvf3VoV4 },
+    { id: 'Hsb6IHM6kYg', title: "من صورة عادية إلى مشهد سينمائي | مسجد الجامع الكبير بالسلام ColorGrading Cinematography", display: "من صورة عادية إلى مشهد سينمائي | مسجد الجامع الكبير بالسلام ColorGrading Cinematography", channel: 'sameh', category: 'clips', date: "2026-08-04", ratio: 1.7773, photo: pHsb6IHM6kYg },
+    { id: 'rJ3Y6AlLxxc', title: "وفى السماء رزقكم وماتوعدون قران كريم دعاء shorts", display: "وفى السماء رزقكم وماتوعدون قران كريم دعاء shorts", channel: 'sameh', category: 'other', date: "2026-08-03", ratio: 1.7773, photo: prJ3Y6AlLxxc },
+    { id: 'fbdf_sVWHG0', title: "الوقت العادى نعمة من نعم ربى الحمدلله دائماً وابداً اللهم اشفي مرضانا ومرضى المسلمين", display: "الوقت العادى نعمة من نعم ربى الحمدلله دائماً وابداً اللهم اشفي مرضانا ومرضى المسلمين", channel: 'sameh', category: 'other', date: "2026-08-03", ratio: 1.7773, photo: pfbdf_sVWHG0 },
+    { id: 'UF9NKZCkwns', title: "يا بحر يا بعيد شفتك تسرق مني النوم في عيني غبرة السنين وفي صدري كلام مهموم يابحر يابعيد", display: "يا بحر يا بعيد شفتك تسرق مني النوم في عيني غبرة السنين وفي صدري كلام مهموم يابحر يابعيد", channel: 'sameh', category: 'clips', date: "2026-08-01", ratio: 1.7773, photo: pUF9NKZCkwns },
+    { id: 'NndeRDq2ZOQ', title: "الصلاة الإبراهيمية كاملة | أكثروا من الصلاة على النبي ﷺ في يوم الجمعة", display: "الصلاة الإبراهيمية كاملة | أكثروا من الصلاة على النبي ﷺ في يوم الجمعة", channel: 'sameh', category: 'other', date: "2026-07-30", ratio: 1.7773, photo: pNndeRDq2ZOQ },
+    { id: '8P_kao_vB6I', title: "المشهد الأخير في حياة كل مدخن.. قرارك بيدك StopSmoking لا للتدخين", display: "المشهد الأخير في حياة كل مدخن.. قرارك بيدك StopSmoking لا للتدخين", channel: 'sameh', category: 'clips', date: "2026-07-28", ratio: 1.7773, photo: p8P_kao_vB6I },
+    { id: 'cXYDy508VDw', title: "دخانك مش بيأذيك لوحدك… بيأذي كل اللي بتحبهم! لا للتدخين nosmokingday", display: "دخانك مش بيأذيك لوحدك… بيأذي كل اللي بتحبهم! لا للتدخين nosmokingday", channel: 'sameh', category: 'aware', date: "2026-07-26", ratio: 1.7773, photo: pcXYDy508VDw },
+    { id: 's1SxiCp0ySQ', title: "﴿ وَتَحْسَبُهُمْ أَيْقَاظًا وَهُمْ رُقُودٌ ۚ سورة الكهف الكهف الجمعه قران كريم تلاوة خاشعة", display: "﴿ وَتَحْسَبُهُمْ أَيْقَاظًا وَهُمْ رُقُودٌ ۚ سورة الكهف الكهف الجمعه قران كريم تلاوة خاشعة", channel: 'sameh', category: 'other', date: "2026-07-25", ratio: 1.7773, photo: ps1SxiCp0ySQ },
+    { id: 'R1j-IU0xVo4', title: "I’ve Never Seen a Wave Like This", display: "I’ve Never Seen a Wave Like This", channel: 'sameh', category: 'clips', date: "2026-07-25", ratio: 1.7773, photo: pR1j_IU0xVo4 },
+    { id: 's7KINcLm2Bc', title: "المحيط مش سلة قمامة أنقذوا بحارنا قبل فوات الأوان SaveTheOcean", display: "المحيط مش سلة قمامة أنقذوا بحارنا قبل فوات الأوان SaveTheOcean", channel: 'sameh', category: 'clips', date: "2026-07-24", ratio: 1.7773, photo: ps7KINcLm2Bc },
+    { id: '_NWinClBHxY', title: "ردّد سيد الاستغفار بقلبك… دعاء يغفر الذنوب ويطمئن القلب سيد الاستغفار", display: "ردّد سيد الاستغفار بقلبك… دعاء يغفر الذنوب ويطمئن القلب سيد الاستغفار", channel: 'sameh', category: 'other', date: "2026-07-24", ratio: 1.7773, photo: p_NWinClBHxY },
+    { id: 'KUcxDOQysak', title: "لا تشكو… اشتغل في صمت وخلي النتيجة تتكلم تحفيز تمارين كمال اجسام GymMotivation", display: "لا تشكو… اشتغل في صمت وخلي النتيجة تتكلم تحفيز تمارين كمال اجسام GymMotivation", channel: 'sameh', category: 'clips', date: "2026-07-23", ratio: 1.7773, photo: pKUcxDOQysak },
+    { id: 'A5KhHeFMKmE', title: "Inside The Perfect Wave | A Moment Beyond Reality", display: "Inside The Perfect Wave | A Moment Beyond Reality", channel: 'sameh', category: 'clips', date: "2026-07-23", ratio: 1.7773, photo: pA5KhHeFMKmE },
+    { id: 'Wbu7DWK0JDI', title: "اليوم العادي نعمة… والحمد لله عليها كل يوم نعمه الحمدلله قران كريم آية قرآنية", display: "اليوم العادي نعمة… والحمد لله عليها كل يوم نعمه الحمدلله قران كريم آية قرآنية", channel: 'sameh', category: 'other', date: "2026-07-22", ratio: 1.7773, photo: pWbu7DWK0JDI },
+    { id: 'Z-xZ2YuXm1A', title: "عيال جديدة لإنج حمو المرشدي", display: "عيال جديدة لإنج حمو المرشدي", channel: 'sameh', category: 'clips', date: "2026-07-21", ratio: 1.7773, photo: pZ_xZ2YuXm1A },
+    { id: 'BLAgf0W9qjA', title: "بحبك مش كفايه بصوت شيرين عبدالوهاب تباعا تباعا SherineAbdelWahab", display: "بحبك مش كفايه بصوت شيرين عبدالوهاب تباعا تباعا SherineAbdelWahab", channel: 'sameh', category: 'clips', date: "2026-07-21", ratio: 1.7773, photo: pBLAgf0W9qjA },
+    { id: 'nyBncpQUq4M', title: "يسبح لله ما في السموات وما في الأرض الملك القدوس العزيز الحكيم تلاوة خاشعة تلاوة مؤثرة قران كريم", display: "يسبح لله ما في السموات وما في الأرض الملك القدوس العزيز الحكيم تلاوة خاشعة تلاوة مؤثرة قران كريم", channel: 'sameh', category: 'other', date: "2026-07-20", ratio: 1.7773, photo: pnyBncpQUq4M },
+    { id: 'CP7ZeoevfqQ', title: "كاسح الجدارة حمو المرشدي سيارات", display: "كاسح الجدارة حمو المرشدي سيارات", channel: 'sameh', category: 'clips', date: "2026-07-20", ratio: 1.7773, photo: pCP7ZeoevfqQ },
+    { id: 'oh8Rv9a9Irc', title: "﴿سبحان الله والحمد لله ولا إله إلا الله والله أكبر﴾ قران كريم قرآن القران الكريم تلاوة خاشعة تلاوات", display: "﴿سبحان الله والحمد لله ولا إله إلا الله والله أكبر﴾ قران كريم قرآن القران الكريم تلاوة خاشعة تلاوات", channel: 'sameh', category: 'other', date: "2026-07-19", ratio: 1.7773, photo: poh8Rv9a9Irc },
+    { id: 'ms752NiEfEQ', title: "مدينه العلمين بشكل يخطف القلب Let Me Be العلمين الجديدة sea diving", display: "مدينه العلمين بشكل يخطف القلب Let Me Be العلمين الجديدة sea diving", channel: 'sameh', category: 'clips', date: "2026-07-19", ratio: 1.7773, photo: pms752NiEfEQ },
+    { id: 'peufJLLBCvo', title: "على باب السيما مسلسل_ريفيو", display: "على باب السيما مسلسل_ريفيو", channel: 'sameh', category: 'clips', date: "2026-07-18", ratio: 1.7773, photo: ppeufJLLBCvo },
+    { id: 'Qq0JKZe6l-w', title: "إسمك أحلى الأسامى تباعاً تباعاً شرين عبدالوهاب شرين عبد الوهاب YouTubeShorts", display: "إسمك أحلى الأسامى تباعاً تباعاً شرين عبدالوهاب شرين عبد الوهاب YouTubeShorts", channel: 'sameh', category: 'clips', date: "2026-07-18", ratio: 1.7773, photo: pQq0JKZe6l_w },
+    { id: 'WTiI_Y2Gtss', title: "Egypt EgyptNT محمد صلاح عمر مرموش زيزو منتخب مصر Football WorldCup makeup", display: "Egypt EgyptNT محمد صلاح عمر مرموش زيزو منتخب مصر Football WorldCup makeup", channel: 'sameh', category: 'clips', date: "2026-07-17", ratio: 1.7773, photo: pWTiI_Y2Gtss },
+    { id: '76OCZUzU_zg', title: "COMING SOON | Shine Tonight | My First Original Pop Song | Sameh Montaser popularsong popsong", display: "COMING SOON | Shine Tonight | My First Original Pop Song | Sameh Montaser popularsong popsong", channel: 'sameh', category: 'clips', date: "2026-07-17", ratio: 1.7773, photo: p76OCZUzU_zg },
+    { id: 'UIDeGX6kHu4', title: "لقطة سينمائية من بورتوفيق السويس Seven محمد رمضان", display: "لقطة سينمائية من بورتوفيق السويس Seven محمد رمضان", channel: 'sameh', category: 'clips', date: "2026-07-16", ratio: 1.7773, photo: pUIDeGX6kHu4 },
+    { id: 'aqlVmMqBADA', title: "رب اجعلني مقيم الصلاة بصوت المنشاوي", display: "رب اجعلني مقيم الصلاة بصوت المنشاوي", channel: 'sameh', category: 'clips', date: "2026-07-15", ratio: 1.7773, photo: paqlVmMqBADA },
+    { id: '10fEowQGrYs', title: "أنا مش شايفك حمو المرشدي", display: "أنا مش شايفك حمو المرشدي", channel: 'sameh', category: 'clips', date: "2026-07-14", ratio: 1.7773, photo: p10fEowQGrYs },
+    { id: 'nIZ8YL3Gnts', title: "كوبري ستانلي كما لم تره من قبل... والإسكندرية تحكي أجمل الذكريات الإسكندرية ستانلي عمرو دياب", display: "كوبري ستانلي كما لم تره من قبل... والإسكندرية تحكي أجمل الذكريات الإسكندرية ستانلي عمرو دياب", channel: 'sameh', category: 'clips', date: "2026-07-13", ratio: 1.7773, photo: pnIZ8YL3Gnts },
+    { id: 'QDuJrW33hTI', title: "هدف محمد صلاح يقود منتخب مصر للتألق أمام نيوزيلندا! محمد صلاح منتخب مصر", display: "هدف محمد صلاح يقود منتخب مصر للتألق أمام نيوزيلندا! محمد صلاح منتخب مصر", channel: 'sameh', category: 'clips', date: "2026-07-13", ratio: 1.7773, photo: pQDuJrW33hTI },
+    { id: 'N8QD-8aGy2M', title: "يا مصر بتعمليها إزاي؟ علم مصر", display: "يا مصر بتعمليها إزاي؟ علم مصر", channel: 'sameh', category: 'clips', date: "2026-07-13", ratio: 1.7773, photo: pN8QD_8aGy2M },
+    { id: 'MlnySsxT1SY', title: "هدف رائع من محمود صابر لاعب منتخب مصر فى إيران مبارة مصر كرة القدم FIFAWorldCup", display: "هدف رائع من محمود صابر لاعب منتخب مصر فى إيران مبارة مصر كرة القدم FIFAWorldCup", channel: 'sameh', category: 'clips', date: "2026-07-13", ratio: 1.7773, photo: pMlnySsxT1SY },
+    { id: 'HCPHPAetpYc', title: "احتفالات منتخب مصر في استاد القاهرة", display: "احتفالات منتخب مصر في استاد القاهرة", channel: 'sameh', category: 'clips', date: "2026-07-13", ratio: 1.7773, photo: pHCPHPAetpYc },
+    { id: 'CS6lWnvrXiU', title: "احتفال منتخب مصر فى استاد القاهرة حسام حسن مو صلاح حازم امام منتخبنا الوطني FIFAWorldCup", display: "احتفال منتخب مصر فى استاد القاهرة حسام حسن مو صلاح حازم امام منتخبنا الوطني FIFAWorldCup", channel: 'sameh', category: 'clips', date: "2026-07-13", ratio: 1.7773, photo: pCS6lWnvrXiU },
+    { id: 'tL9JQhdiIqU', title: "صورة مع فخر مصر كابتن محمد صلاح", display: "صورة مع فخر مصر كابتن محمد صلاح", channel: 'sameh', category: 'clips', date: "2026-07-11", ratio: 1.7773, photo: ptL9JQhdiIqU },
+    { id: 'XpEasRuth5w', title: "كل الدعم لنجوم الفراعنة في الطريق إلى إنجازات تليق باسم مصر. منتخب مصر WorldCup MoSalah", display: "كل الدعم لنجوم الفراعنة في الطريق إلى إنجازات تليق باسم مصر. منتخب مصر WorldCup MoSalah", channel: 'sameh', category: 'clips', date: "2026-07-11", ratio: 1.7773, photo: pXpEasRuth5w },
+    { id: '2eZ3ZQajlNc', title: "إعلان DOSCOPE السينمائي | DOSCOPE Cinematic Ad DOSCOPE ads", display: "إعلان DOSCOPE السينمائي | DOSCOPE Cinematic Ad DOSCOPE ads", channel: 'sameh', category: 'ads', date: "2026-07-11", ratio: 1.7773, photo: p2eZ3ZQajlNc },
+    { id: 'Rgvm5Gc9j74', title: "كل الطرق تؤدي ألي تشجيع المنتخب في العلمين العلمين الجديدة منتخب مصر العلمين الجديدة", display: "كل الطرق تؤدي ألي تشجيع المنتخب في العلمين العلمين الجديدة منتخب مصر العلمين الجديدة", channel: 'sameh', category: 'clips', date: "2026-07-10", ratio: 1.7773, photo: pRgvm5Gc9j74 },
+    { id: 'J05O-H99wmw', title: "عودة منتخب مصر إلى أرض الوطن منتخب مصر", display: "عودة منتخب مصر إلى أرض الوطن منتخب مصر", channel: 'sameh', category: 'clips', date: "2026-07-10", ratio: 1.7773, photo: pJ05O_H99wmw },
+    { id: 'lWP_hlGZAZ4', title: "وأفوض أمري إلى الله راحة لا توصف Shortsلما تسلم أمرك لله… قلبك يرتاح وافوض امرى الى الله", display: "وأفوض أمري إلى الله راحة لا توصف Shortsلما تسلم أمرك لله… قلبك يرتاح وافوض امرى الى الله", channel: 'sameh', category: 'clips', date: "2026-07-09", ratio: 1.7773, photo: plWP_hlGZAZ4 },
+    { id: 'nyoybSevBlI', title: "أنا ما طلبت من البشر مساندًا مكتفيا", display: "أنا ما طلبت من البشر مساندًا مكتفيا", channel: 'sameh', category: 'clips', date: "2026-07-08", ratio: 1.7773, photo: pnyoybSevBlI },
+    { id: 'bDBLQ0RODFg', title: "قدر الله وما شاء فعل منتخب مصر الحمد لله على كل حال يا منتخب مصر", display: "قدر الله وما شاء فعل منتخب مصر الحمد لله على كل حال يا منتخب مصر", channel: 'sameh', category: 'clips', date: "2026-07-07", ratio: 1.7773, photo: pbDBLQ0RODFg },
+    { id: 'zzd7a6mZWkU', title: "دعاء يطمئن القلب من فوق مسجد حمزة بالسويس", display: "دعاء يطمئن القلب من فوق مسجد حمزة بالسويس", channel: 'sameh', category: 'other', date: "2026-07-06", ratio: 1.7773, photo: pzzd7a6mZWkU },
+    { id: 'tnw_8c-jZh4', title: "شجع مصر في كأس العالم 2026 شجع مصر", display: "شجع مصر في كأس العالم 2026 شجع مصر", channel: 'sameh', category: 'clips', date: "2026-07-06", ratio: 1.7773, photo: ptnw_8c_jZh4 },
+    { id: '3KPfhGoWKQE', title: "الولاة حمو راح والولا حمو جى إمام عاشور منتخب مصر شجع مصر FIFAWorldCup Football fifaworldcup20", display: "الولاة حمو راح والولا حمو جى إمام عاشور منتخب مصر شجع مصر FIFAWorldCup Football fifaworldcup20", channel: 'sameh', category: 'clips', date: "2026-07-04", ratio: 1.7773, photo: p3KPfhGoWKQE },
+    { id: 'yJTKRMDr8hE', title: "كلنا ورا منتخب مصر في كأس العالم يلا يا رجالة، منتخب مصر WorldCup2026 FIFAWorldCup", display: "كلنا ورا منتخب مصر في كأس العالم يلا يا رجالة، منتخب مصر WorldCup2026 FIFAWorldCup", channel: 'sameh', category: 'clips', date: "2026-07-03", ratio: 1.7773, photo: pyJTKRMDr8hE },
+    { id: 'j7a7VhdBX8A', title: "كلنا ورا منتخب مصر يلا يا مصر إخراج: سامح منتصر منتخب مصر كأس العالم WorldCup2026 شجع مصر", display: "كلنا ورا منتخب مصر يلا يا مصر إخراج: سامح منتصر منتخب مصر كأس العالم WorldCup2026 شجع مصر", channel: 'sameh', category: 'clips', date: "2026-07-03", ratio: 1.7773, photo: pj7a7VhdBX8A },
+    { id: '16sbHqrVeUE', title: "الحمد لله مصر كسبت أستراليا واتأهلنا لدور الـ16 مصر منتخب مصر شجع مصر Egypt FIFAWorldCup", display: "الحمد لله مصر كسبت أستراليا واتأهلنا لدور الـ16 مصر منتخب مصر شجع مصر Egypt FIFAWorldCup", channel: 'sameh', category: 'clips', date: "2026-07-03", ratio: 1.7773, photo: p16sbHqrVeUE },
+    { id: 'ygRmwmykkfk', title: "فإذا رأيت الناس قد تاهو فى بحر غروورهم فاعلم انى فى السماء كما الجبال مجلالا حسان ثابت", display: "فإذا رأيت الناس قد تاهو فى بحر غروورهم فاعلم انى فى السماء كما الجبال مجلالا حسان ثابت", channel: 'sameh', category: 'clips', date: "2026-07-02", ratio: 1.7773, photo: pygRmwmykkfk },
+    { id: '4lLsjIT2OKE', title: "Don’t Tell Your Dreams Motivation", display: "Don’t Tell Your Dreams Motivation", channel: 'sameh', category: 'clips', date: "2026-07-02", ratio: 1.7773, photo: p4lLsjIT2OKE },
+    { id: 'Tzp-rn96yG0', title: "الحمدلله دائما الحمدلله عدد خلقه ورضى نفسه وزنة عرشه ومداد كلماته الحمدلله على كل حال", display: "الحمدلله دائما الحمدلله عدد خلقه ورضى نفسه وزنة عرشه ومداد كلماته الحمدلله على كل حال", channel: 'sameh', category: 'clips', date: "2026-07-01", ratio: 1.7773, photo: pTzp_rn96yG0 },
+    { id: '9hSwTtATZqQ', title: "كأس العالم الأرجنتين اهداف المباريات ميسي ميسي رونالدو football", display: "كأس العالم الأرجنتين اهداف المباريات ميسي ميسي رونالدو football", channel: 'sameh', category: 'clips', date: "2026-06-29", ratio: 1.7773, photo: p9hSwTtATZqQ },
+    { id: 'mK2cCDROlbE', title: "dont tell your dreams to everybody motivation تحفيزى fypシ أجنبي", display: "dont tell your dreams to everybody motivation تحفيزى fypシ أجنبي", channel: 'sameh', category: 'clips', date: "2026-06-28", ratio: 1.7773, photo: pmK2cCDROlbE },
+    { id: '-U8DNQDPxlE', title: "برّ الوالدين طريقك للجنة بر الوالدين قران كريم", display: "برّ الوالدين طريقك للجنة بر الوالدين قران كريم", channel: 'sameh', category: 'other', date: "2026-06-27", ratio: 1.7773, photo: p_U8DNQDPxlE },
+    { id: 'sZ8SMSulLII', title: "الولاه حمو جيه حمو المرشدي كاس العالم 2026 الأرجنتين worldcup منتخب الارجنتين", display: "الولاه حمو جيه حمو المرشدي كاس العالم 2026 الأرجنتين worldcup منتخب الارجنتين", channel: 'sameh', category: 'clips', date: "2026-06-26", ratio: 1.7773, photo: psZ8SMSulLII },
+    { id: 'zSig-RTsbVI', title: "الصلاة في وقتها نور وراحة للقلب الصلاة الصلاة نور", display: "الصلاة في وقتها نور وراحة للقلب الصلاة الصلاة نور", channel: 'sameh', category: 'clips', date: "2026-06-25", ratio: 1.7773, photo: pzSig_RTsbVI },
+    { id: 'PcBycBuE5QQ', title: "استعدادات منتخب مصر لمبارة إيران منتخب الفراعنة منتخبنا الوطني كأس العالم 2026 كأس العالم", display: "استعدادات منتخب مصر لمبارة إيران منتخب الفراعنة منتخبنا الوطني كأس العالم 2026 كأس العالم", channel: 'sameh', category: 'clips', date: "2026-06-25", ratio: 1.7773, photo: pPcBycBuE5QQ },
+    { id: 'GzPAJCfViFg', title: "قصص من القراءن مؤثرة تلاوة خاشعة محمد صديق المنشاوي قران كريم quran تلاوة هادئة", display: "قصص من القراءن مؤثرة تلاوة خاشعة محمد صديق المنشاوي قران كريم quran تلاوة هادئة", channel: 'sameh', category: 'other', date: "2026-06-25", ratio: 1.7773, photo: pGzPAJCfViFg },
+    { id: 'etvHVm9_7xk', title: "يامصر بتعمليها ازاى مصر الجمال تعالى مصر زور مصر Egypt egyptian اعلانات", display: "يامصر بتعمليها ازاى مصر الجمال تعالى مصر زور مصر Egypt egyptian اعلانات", channel: 'sameh', category: 'ads', date: "2026-06-24", ratio: 1.7773, photo: petvHVm9_7xk },
+    { id: 'tWxP8KHcShA', title: "الصلاة نور حافظ على صلاتك اسلاميات ذكر الله تذكير اللهم صل وسلم على نبينا محمد", display: "الصلاة نور حافظ على صلاتك اسلاميات ذكر الله تذكير اللهم صل وسلم على نبينا محمد", channel: 'sameh', category: 'other', date: "2026-06-23", ratio: 1.7773, photo: ptWxP8KHcShA },
+    { id: 'UT0YcXp1HcE', title: "الطريق ليس سلة قمامة.حافظ على نظافة شوارعنا حافظ على النظافة ممنوع إلقاء القمامة بيئة نظيفة", display: "الطريق ليس سلة قمامة.حافظ على نظافة شوارعنا حافظ على النظافة ممنوع إلقاء القمامة بيئة نظيفة", channel: 'sameh', category: 'aware', date: "2026-06-23", ratio: 1.7773, photo: pUT0YcXp1HcE },
+    { id: '7bKpYLHfl1w', title: "CristianoRonaldo CR7 FIFA WorldCup Football Soccer كريستيانو رونالدو رونالدو كأس العالم", display: "CristianoRonaldo CR7 FIFA WorldCup Football Soccer كريستيانو رونالدو رونالدو كأس العالم", channel: 'sameh', category: 'clips', date: "2026-06-23", ratio: 1.7773, photo: p7bKpYLHfl1w },
+    { id: 'zc5Kjb7LS-Y', title: "قطرة دم منك... قد تنقذ حياة إنسان إعلان 2026 للمخرج سامح منتصر", display: "قطرة دم منك... قد تنقذ حياة إنسان إعلان 2026 للمخرج سامح منتصر", channel: 'sameh', category: 'ads', date: "2026-06-22", ratio: 1.7773, photo: pzc5Kjb7LS_Y },
+    { id: 'kAYMLaHHjGk', title: "هاى كوبى الوحش جيه حمو المرشدى افلام اكشن رعب actionmovies motivation", display: "هاى كوبى الوحش جيه حمو المرشدى افلام اكشن رعب actionmovies motivation", channel: 'sameh', category: 'clips', date: "2026-06-21", ratio: 1.7773, photo: pkAYMLaHHjGk },
+    { id: 'KSBqfiNcdI4', title: "شجع بلادك شجع مصر منتخب مصر كرة القدم كأس العالم حسام حسن امام عاشور adshoot", display: "شجع بلادك شجع مصر منتخب مصر كرة القدم كأس العالم حسام حسن امام عاشور adshoot", channel: 'sameh', category: 'clips', date: "2026-06-21", ratio: 1.7773, photo: pKSBqfiNcdI4 },
+    { id: 'A9i9zTdsANY', title: "شجع مصر... لأن الحلم يبدأ بصوت الجماهير! منتخب مصر شجع مصر FIFAWorldCup EgyptNT", display: "شجع مصر... لأن الحلم يبدأ بصوت الجماهير! منتخب مصر شجع مصر FIFAWorldCup EgyptNT", channel: 'sameh', category: 'clips', date: "2026-06-21", ratio: 1.7773, photo: pA9i9zTdsANY },
+    { id: '0VbawvS0xUY', title: "التدخين بيقتلك ببطئ ممنوع التدخين مقاطعه السجائر إعلان myads no smoking", display: "التدخين بيقتلك ببطئ ممنوع التدخين مقاطعه السجائر إعلان myads no smoking", channel: 'sameh', category: 'ads', date: "2026-06-21", ratio: 1.7773, photo: p0VbawvS0xUY },
+    { id: 'OTFt7RpUMCc', title: "بسم الله الذى لايضر مع اسمه شىء فى الأرض ولا فى السماء وهو السميع العليم دعاء الصباح قيادة fypシ", display: "بسم الله الذى لايضر مع اسمه شىء فى الأرض ولا فى السماء وهو السميع العليم دعاء الصباح قيادة fypシ", channel: 'sameh', category: 'other', date: "2026-06-20", ratio: 1.7773, photo: pOTFt7RpUMCc },
+    { id: '-_LnRlR-HPc', title: "الوله حمو راح الوله حمو جيه متحيرمعاه متجيش عليه حمو المرشدي شعبي مهرجان مهرجانات", display: "الوله حمو راح الوله حمو جيه متحيرمعاه متجيش عليه حمو المرشدي شعبي مهرجان مهرجانات", channel: 'sameh', category: 'clips', date: "2026-06-20", ratio: 1.7773, photo: p__LnRlR_HPc },
+    { id: 'az3yGZlEggo', title: "وما انا حسان ثابت انغامي clips CarPhotography photography", display: "وما انا حسان ثابت انغامي clips CarPhotography photography", channel: 'sameh', category: 'clips', date: "2026-06-19", ratio: 1.7773, photo: paz3yGZlEggo },
+    { id: '60oQLZ4AxyU', title: "السرعة مش مهارة، التزم بالسرعة المحددة حوادث الطرق القيادة الآمنة خليك مسؤول سلامتك تهمنا اعلانى", display: "السرعة مش مهارة، التزم بالسرعة المحددة حوادث الطرق القيادة الآمنة خليك مسؤول سلامتك تهمنا اعلانى", channel: 'sameh', category: 'ads', date: "2026-06-19", ratio: 1.7773, photo: p60oQLZ4AxyU },
+    { id: '9gqaI7GSLvs', title: "الله الذى خلقكم ثم رزقكم ثم يميتكم ثم يحييكم قران كريم تلاوة خاشعة ترتيل تدبر تدبر القرآن", display: "الله الذى خلقكم ثم رزقكم ثم يميتكم ثم يحييكم قران كريم تلاوة خاشعة ترتيل تدبر تدبر القرآن", channel: 'sameh', category: 'other', date: "2026-06-18", ratio: 1.7773, photo: p9gqaI7GSLvs },
+    { id: 'aJSYEIDp5fo', title: "العلاقات الاجتماعية والفورترين حكم fypシ", display: "العلاقات الاجتماعية والفورترين حكم fypシ", channel: 'sameh', category: 'clips', date: "2026-06-17", ratio: 1.7773, photo: paJSYEIDp5fo },
+    { id: 'ab_FI_mZ9sQ', title: "كل عام وانتم بخير عام هجري جديد دعاء مستجاب دعاء الرزق دعاء الصباح عام هجري سعيد", display: "كل عام وانتم بخير عام هجري جديد دعاء مستجاب دعاء الرزق دعاء الصباح عام هجري سعيد", channel: 'sameh', category: 'other', date: "2026-06-16", ratio: 1.7773, photo: pab_FI_mZ9sQ },
+    { id: 'KZZHiDM6IRM', title: "الوحش جيه الشعب الصينى ماله حل حمو المرشدي افلام اكشن خيال علمي fypシ", display: "الوحش جيه الشعب الصينى ماله حل حمو المرشدي افلام اكشن خيال علمي fypシ", channel: 'sameh', category: 'clips', date: "2026-06-15", ratio: 1.7773, photo: pKZZHiDM6IRM },
+    { id: 'KX6pRGtTtMQ', title: "الحمدلله رب العالمين سورة النمل سعد الغامدي قران كريم quran تلاوة القرآن تلاوة خاشعة", display: "الحمدلله رب العالمين سورة النمل سعد الغامدي قران كريم quran تلاوة القرآن تلاوة خاشعة", channel: 'sameh', category: 'other', date: "2026-06-15", ratio: 1.7773, photo: pKX6pRGtTtMQ },
+    { id: '36zcEXKEf2U', title: "كاسح الجدارة مش مجرد أغنية… دي حالة حمو المرشدى", display: "كاسح الجدارة مش مجرد أغنية… دي حالة حمو المرشدى", channel: 'sameh', category: 'clips', date: "2026-06-13", ratio: 1.7773, photo: p36zcEXKEf2U },
+    { id: 'ce0_IygVtYY', title: "استمتع بحياتك تحفيز تحفيز الذات اسامة منير motivation", display: "استمتع بحياتك تحفيز تحفيز الذات اسامة منير motivation", channel: 'sameh', category: 'clips', date: "2026-06-12", ratio: 1.7773, photo: pce0_IygVtYY },
+    { id: '7pIMk7Uqh9M', title: "ومن يتق الله يجعل له مخرجا ويرزقه من حيث لا يحتسب سورة الطلاق عبدالباسط عبدالصمد قران كريم quran", display: "ومن يتق الله يجعل له مخرجا ويرزقه من حيث لا يحتسب سورة الطلاق عبدالباسط عبدالصمد قران كريم quran", channel: 'sameh', category: 'other', date: "2026-06-12", ratio: 1.7773, photo: p7pIMk7Uqh9M },
+    { id: '7jEjNRQcq44', title: "القاهرة... مدينة لا تُشبه إلا نفسها", display: "القاهرة... مدينة لا تُشبه إلا نفسها", channel: 'sameh', category: 'clips', date: "2026-06-12", ratio: 1.7773, photo: p7jEjNRQcq44 },
+    { id: '6-NVixkQmVs', title: "انا فيف استار علي كوكبي حمو المرشدي سينمائى مخرج إعلانات fypシ", display: "انا فيف استار علي كوكبي حمو المرشدي سينمائى مخرج إعلانات fypシ", channel: 'sameh', category: 'ads', date: "2026-06-12", ratio: 1.7773, photo: p6_NVixkQmVs },
+    { id: 'CmUMzScGjdU', title: "يابحر يابعيد محبين أفلام خيال علمي theking", display: "يابحر يابعيد محبين أفلام خيال علمي theking", channel: 'sameh', category: 'clips', date: "2026-06-11", ratio: 1.7773, photo: pCmUMzScGjdU },
+    { id: 'A5hBbFa8wg0', title: "نادى فى الظلمات ان لااله الا انت سبحانك اني كنت من ظالمين سورة الانبياء سعد الغامدي قران كريم", display: "نادى فى الظلمات ان لااله الا انت سبحانك اني كنت من ظالمين سورة الانبياء سعد الغامدي قران كريم", channel: 'sameh', category: 'other', date: "2026-06-11", ratio: 1.7773, photo: pA5hBbFa8wg0 },
+    { id: '5C8P9ngTy0I', title: "وان يمسسك الله بضر فلا كاشف له الا هو سعد الغامدي قران كريم آيات قرآنية quran اذاعه القران", display: "وان يمسسك الله بضر فلا كاشف له الا هو سعد الغامدي قران كريم آيات قرآنية quran اذاعه القران", channel: 'sameh', category: 'other', date: "2026-06-11", ratio: 1.7773, photo: p5C8P9ngTy0I },
+    { id: '4TjoHauT4EE', title: "مصممين فيديوهات creative Director fypシ", display: "مصممين فيديوهات creative Director fypシ", channel: 'sameh', category: 'clips', date: "2026-06-10", ratio: 1.7773, photo: p4TjoHauT4EE },
+    { id: 'vuedtIgjpSM', title: "Ana eltop mohamed ramadan محمد رمضان اغاني مصرية", display: "Ana eltop mohamed ramadan محمد رمضان اغاني مصرية", channel: 'sameh', category: 'clips', date: "2026-06-06", ratio: 1.7773, photo: pvuedtIgjpSM },
+    { id: '4RFt4PDJyDM', title: "ملخص مباراة مصر والبرازيل اليوم | أداء مشرف للفراعنة رغم النتيجة مصر والبرازيل منتخب مصر", display: "ملخص مباراة مصر والبرازيل اليوم | أداء مشرف للفراعنة رغم النتيجة مصر والبرازيل منتخب مصر", channel: 'sameh', category: 'clips', date: "2026-06-06", ratio: 1.7773, photo: p4RFt4PDJyDM },
+    { id: 'qeA80JfZMSw', title: "كينج اللعبة حاضر", display: "كينج اللعبة حاضر", channel: 'sameh', category: 'clips', date: "2026-05-29", ratio: 1.7773, photo: pqeA80JfZMSw },
+    { id: 'DQectPl4J0g', title: "وعنده مفاتحُ الغيب... آية تهز القلوب وتملؤها يقينًا قرآن كريم تدبر", display: "وعنده مفاتحُ الغيب... آية تهز القلوب وتملؤها يقينًا قرآن كريم تدبر", channel: 'sameh', category: 'other', date: "2026-05-29", ratio: 1.7773, photo: pDQectPl4J0g },
+    { id: 'W5GMSEGKRTg', title: "كل عام وانتم بخير عيدكم مبارك عيد الاضحى اللهم صل على محمد وال محمد تهنئة عيد الاضحى", display: "كل عام وانتم بخير عيدكم مبارك عيد الاضحى اللهم صل على محمد وال محمد تهنئة عيد الاضحى", channel: 'sameh', category: 'other', date: "2026-05-26", ratio: 1.7773, photo: pW5GMSEGKRTg },
+    { id: 'O1x8M6AQlBk', title: "لبيك اللهم لبيك لبيك لا شريك لك اللهم صل على محمد وال محمد عيد الاضحى كل عام وانتم بخير", display: "لبيك اللهم لبيك لبيك لا شريك لك اللهم صل على محمد وال محمد عيد الاضحى كل عام وانتم بخير", channel: 'sameh', category: 'other', date: "2026-05-26", ratio: 1.7773, photo: pO1x8M6AQlBk },
+    { id: 'BWpblNv4jzo', title: "تهنئة عيد الاضحى كل عام وانتم بخير عيد الاضحى دعاء الصباح دعاء مستجاب", display: "تهنئة عيد الاضحى كل عام وانتم بخير عيد الاضحى دعاء الصباح دعاء مستجاب", channel: 'sameh', category: 'other', date: "2026-05-26", ratio: 1.7773, photo: pBWpblNv4jzo },
+    { id: 'Wc2MHJynQIA', title: "الحمدلله رب العالمين دعاء مستجاب دعاء الحمد اللهم صل وسلم على نبينا محمد الحمدلله دائماً وابداً", display: "الحمدلله رب العالمين دعاء مستجاب دعاء الحمد اللهم صل وسلم على نبينا محمد الحمدلله دائماً وابداً", channel: 'sameh', category: 'other', date: "2026-05-19", ratio: 1.7773, photo: pWc2MHJynQIA },
+    { id: 'W6l20r19VYQ', title: "كل عام وانتم بخير ذو الحجة العشر الاواخر يارب فوضت امري اليك يارب رحمتك", display: "كل عام وانتم بخير ذو الحجة العشر الاواخر يارب فوضت امري اليك يارب رحمتك", channel: 'sameh', category: 'motion', date: "2026-05-18", ratio: 1.7773, photo: pW6l20r19VYQ },
+    { id: 'gTEc2eTl-F4', title: "قلبى كتير مبسوط", display: "قلبى كتير مبسوط", channel: 'sameh', category: 'clips', date: "2026-05-16", ratio: 1.7773, photo: pgTEc2eTl_F4 },
+    { id: 'oq54kWidPgU', title: "قربى ليا سامو زين", display: "قربى ليا سامو زين", channel: 'sameh', category: 'clips', date: "2026-05-14", ratio: 1.7773, photo: poq54kWidPgU },
+    { id: '0w8wMtqkCWA', title: "May 13, 2026", display: "May 13, 2026", channel: 'sameh', category: 'clips', date: "2026-05-13", ratio: 1.7773, photo: p0w8wMtqkCWA },
+    { id: 'lhjqH3Car7s', title: "May 11, 2026", display: "May 11, 2026", channel: 'sameh', category: 'clips', date: "2026-05-11", ratio: 1.7773, photo: plhjqH3Car7s },
+    { id: '59DIsEXQdQ8', title: "BluetoothHeadphones WirelessEarbuds Earbuds Headphones TechReview GamingHeadset Unboxing YouTube", display: "BluetoothHeadphones WirelessEarbuds Earbuds Headphones TechReview GamingHeadset Unboxing YouTube", channel: 'sameh', category: 'clips', date: "2026-05-11", ratio: 1.7773, photo: p59DIsEXQdQ8 },
+    { id: 'i8CRP83H0-g', title: "Her E Gul strane kurdi kurdi", display: "Her E Gul strane kurdi kurdi", channel: 'sameh', category: 'clips', date: "2026-05-06", ratio: 1.7773, photo: pi8CRP83H0_g },
+    { id: 'ZgXiLcWjFQ4', title: "اللهم ارحم أمي رحمةً واسعه صدقة جارية قران كريم تلاوة خاشعة سورة الفاتحة quran", display: "اللهم ارحم أمي رحمةً واسعه صدقة جارية قران كريم تلاوة خاشعة سورة الفاتحة quran", channel: 'sameh', category: 'other', date: "2026-05-03", ratio: 1.7773, photo: pZgXiLcWjFQ4 },
+    { id: 'sckN1p40lvo', title: "Dubai… where vision becomes reality Dubai DubaiVibes MyDubai TravelDubai دبي دبي الامارات", display: "Dubai… where vision becomes reality Dubai DubaiVibes MyDubai TravelDubai دبي دبي الامارات", channel: 'sameh', category: 'clips', date: "2026-05-02", ratio: 1.7773, photo: psckN1p40lvo },
+    { id: 'kPJVLIxLysk', title: "جامد زي ما أنا، كل الناس حاسدانا محمد رمضان mohamedramdan مافيا mafia fypシ", display: "جامد زي ما أنا، كل الناس حاسدانا محمد رمضان mohamedramdan مافيا mafia fypシ", channel: 'sameh', category: 'clips', date: "2026-04-30", ratio: 1.7773, photo: pkPJVLIxLysk },
+    { id: '3JVUNa7nXco', title: "مصر الحضارة والمستقبل سياحة مصر مصر الحضارة تاريخ مصر Egypt AncientEgypt", display: "مصر الحضارة والمستقبل سياحة مصر مصر الحضارة تاريخ مصر Egypt AncientEgypt", channel: 'sameh', category: 'clips', date: "2026-04-29", ratio: 1.7773, photo: p3JVUNa7nXco },
+    { id: 'HDLqL-mJmNQ', title: "الذئب لا يخسر حين يكون وحيدًا… بل يتقن الصيد في صمت YouTubeShorts Motivation حكم ذئب", display: "الذئب لا يخسر حين يكون وحيدًا… بل يتقن الصيد في صمت YouTubeShorts Motivation حكم ذئب", channel: 'sameh', category: 'clips', date: "2026-04-28", ratio: 1.7773, photo: pHDLqL_mJmNQ },
+    { id: 'ij1cns5YEfw', title: "لو أنزلنا هذا القرآن على جبل لرايته متصدعا من خشية الله الكهف قرآن قران كريم تلاوة خاشعة quran", display: "لو أنزلنا هذا القرآن على جبل لرايته متصدعا من خشية الله الكهف قرآن قران كريم تلاوة خاشعة quran", channel: 'sameh', category: 'other', date: "2026-04-26", ratio: 1.7773, photo: pij1cns5YEfw },
+    { id: 'sdPWKR-KuPE', title: "الذين إذا ذكر الله وجلت قلوبهم قران كريم تلاوة خاشعة المنشاوي محمد صديق المنشاوي تلاوة هادئة", display: "الذين إذا ذكر الله وجلت قلوبهم قران كريم تلاوة خاشعة المنشاوي محمد صديق المنشاوي تلاوة هادئة", channel: 'sameh', category: 'other', date: "2026-04-25", ratio: 1.7773, photo: psdPWKR_KuPE },
+    { id: 'rCIoKmOkc_Q', title: "اللهم صلى على سيدنا محمد وعلى آله وصحبه وسلم صلى الله عليه وسلم صلي علي رسول الله صلى ع النبى", display: "اللهم صلى على سيدنا محمد وعلى آله وصحبه وسلم صلى الله عليه وسلم صلي علي رسول الله صلى ع النبى", channel: 'sameh', category: 'other', date: "2026-04-25", ratio: 1.7773, photo: prCIoKmOkc_Q },
+    { id: 'vLJadQIJ0eY', title: "مازال البحث جارى عن منافس فى مجالى انا التوب محمد رمضان المحاربين mohamed ramadan رمضان fypシ", display: "مازال البحث جارى عن منافس فى مجالى انا التوب محمد رمضان المحاربين mohamed ramadan رمضان fypシ", channel: 'sameh', category: 'clips', date: "2026-04-23", ratio: 1.7773, photo: pvLJadQIJ0eY },
+    { id: 'yvNKHGz74l0', title: "أرأيت إن كذب وتولى القرآن الكريم راحه نفسيه القرآن الكريم تلاوات نادرة المنشاوي محمد المنشاوي", display: "أرأيت إن كذب وتولى القرآن الكريم راحه نفسيه القرآن الكريم تلاوات نادرة المنشاوي محمد المنشاوي", channel: 'sameh', category: 'other', date: "2026-04-21", ratio: 1.7773, photo: pyvNKHGz74l0 },
+    { id: 'rtM4ZVEHBcc', title: "رايحين لفين دا انا محمد رمضان أغنية الملك TheKing MohamedRamadan الملك", display: "رايحين لفين دا انا محمد رمضان أغنية الملك TheKing MohamedRamadan الملك", channel: 'sameh', category: 'clips', date: "2026-04-21", ratio: 1.7773, photo: prtM4ZVEHBcc },
+    { id: 'N2ZZ4gdIkDQ', title: "فقلت استغفروا ربكم انه كان غفار استغفر الله قران كريم تلاوة خاشعة ترتيل المنشاوي تلاوة هادئة", display: "فقلت استغفروا ربكم انه كان غفار استغفر الله قران كريم تلاوة خاشعة ترتيل المنشاوي تلاوة هادئة", channel: 'sameh', category: 'other', date: "2026-04-21", ratio: 1.7773, photo: pN2ZZ4gdIkDQ },
+    { id: 'wpTVX72LeFI', title: "اسمع دوام الحال من المحال احمد مكى ahmed mekky طرقت بابك اغانى احمد مكى اكشن", display: "اسمع دوام الحال من المحال احمد مكى ahmed mekky طرقت بابك اغانى احمد مكى اكشن", channel: 'sameh', category: 'clips', date: "2026-04-20", ratio: 1.7773, photo: pwpTVX72LeFI },
+    { id: '_jGfsD_5T8A', title: "Not just a career… it’s a vision. CreativeDirector OhLaLaAmour JulioIglesias fypシ", display: "Not just a career… it’s a vision. CreativeDirector OhLaLaAmour JulioIglesias fypシ", channel: 'sameh', category: 'clips', date: "2026-04-18", ratio: 1.5227, photo: p_jGfsD_5T8A },
+    { id: 'F52McmwlIpg', title: "كان على عيني حميد الشاعري ليجي سي اغاني music summer صيف", display: "كان على عيني حميد الشاعري ليجي سي اغاني music summer صيف", channel: 'sameh', category: 'clips', date: "2026-04-17", ratio: 1.5227, photo: pF52McmwlIpg },
+    { id: 'E1Is_a2iAnw', title: "حاجات لو عملتها مش هتروح لدكتور نفسى مسلسلات رمضان محمد رمضان ضحك ضربة قاضية fypシ", display: "حاجات لو عملتها مش هتروح لدكتور نفسى مسلسلات رمضان محمد رمضان ضحك ضربة قاضية fypシ", channel: 'sameh', category: 'clips', date: "2026-04-17", ratio: 1.7773, photo: pE1Is_a2iAnw },
+    { id: 'KdkQ3Izqwlg', title: "انا فيف استار علي كوكبي حمو المرشدى اغاني مصرية شعبي تصوير محترف كانون تحت الماء", display: "انا فيف استار علي كوكبي حمو المرشدى اغاني مصرية شعبي تصوير محترف كانون تحت الماء", channel: 'sameh', category: 'shoot', date: "2026-04-16", ratio: 1.7773, photo: pKdkQ3Izqwlg },
+    { id: '5ReCD_fHeU8', title: "واتاكم من كل ماسالتموه الحمدلله قران كريم تلاوة خاشعة الحمدلله على كل حال الحمدلله كثيرا قران", display: "واتاكم من كل ماسالتموه الحمدلله قران كريم تلاوة خاشعة الحمدلله على كل حال الحمدلله كثيرا قران", channel: 'sameh', category: 'other', date: "2026-04-16", ratio: 1.7773, photo: p5ReCD_fHeU8 },
+    { id: 'koE7Qr_u9RM', title: "سبحان الله الحمد لله لا إله إلا الله الله أكبر الباقيات الصالحات ذكر الله اذكار اذكر الله", display: "سبحان الله الحمد لله لا إله إلا الله الله أكبر الباقيات الصالحات ذكر الله اذكار اذكر الله", channel: 'sameh', category: 'other', date: "2026-04-15", ratio: 1.7773, photo: pkoE7Qr_u9RM },
+    { id: 'idp8qWjD-TE', title: "عاجبها الأداء عاجبها الشقاوة زياد ظاظا عاجبها عاجبها الاداء عاجبها الشقاوة", display: "عاجبها الأداء عاجبها الشقاوة زياد ظاظا عاجبها عاجبها الاداء عاجبها الشقاوة", channel: 'sameh', category: 'clips', date: "2026-04-15", ratio: 1.7773, photo: pidp8qWjD_TE },
+    { id: 'SCvjQDLLFeY', title: "عاجبها الأداء عاجبها الشقاوة زياد ظاظا عاجبها عاجبها الاداء عاجبها الشقاوة", display: "عاجبها الأداء عاجبها الشقاوة زياد ظاظا عاجبها عاجبها الاداء عاجبها الشقاوة", channel: 'sameh', category: 'clips', date: "2026-04-15", ratio: 1.7773, photo: pSCvjQDLLFeY },
+    { id: 'qhOKBA4BHyY', title: "اللهم إن نسألك صباحا مبشرآ دعاء دعاء مستجاب دعاء الصباح دعاء الرزق تصميمي ادعية شير", display: "اللهم إن نسألك صباحا مبشرآ دعاء دعاء مستجاب دعاء الصباح دعاء الرزق تصميمي ادعية شير", channel: 'sameh', category: 'other', date: "2026-04-14", ratio: 1.7773, photo: pqhOKBA4BHyY },
+    { id: 'CFAvoo0GLik', title: "حسّيني، حسّي بكلامي واسمعيني حسينى توليت heseeny تووليت حسينى توليت اغانى توليت", display: "حسّيني، حسّي بكلامي واسمعيني حسينى توليت heseeny تووليت حسينى توليت اغانى توليت", channel: 'sameh', category: 'clips', date: "2026-04-14", ratio: 1.3341, photo: pCFAvoo0GLik },
+    { id: '11sdGxiSqeY', title: "الاسطورة فيلم قصير comingsoon soon قريباً ثقة في الله نجاح", display: "الاسطورة فيلم قصير comingsoon soon قريباً ثقة في الله نجاح", channel: 'sameh', category: 'clips', date: "2026-04-14", ratio: 1.7773, photo: p11sdGxiSqeY },
+    { id: 'Pni2IAn6M3c', title: "أللى تعبكم انى حراق رجلى فى وش التخين بطل عنبة اغانى عنبه كرة القدم football", display: "أللى تعبكم انى حراق رجلى فى وش التخين بطل عنبة اغانى عنبه كرة القدم football", channel: 'sameh', category: 'clips', date: "2026-04-13", ratio: 1.7773, photo: pPni2IAn6M3c },
+    { id: 'vtt9J06OwpQ', title: "انا كاادارة عندى كله فى السيطرة مروان موسى فقرة الروقان العسيلي محمود العسيلي fypシ", display: "انا كاادارة عندى كله فى السيطرة مروان موسى فقرة الروقان العسيلي محمود العسيلي fypシ", channel: 'sameh', category: 'clips', date: "2026-04-12", ratio: 1.7773, photo: pvtt9J06OwpQ },
+    { id: 'tDirDaxd_3Y', title: "استغفروا ربكم يرسل السماء عليكم مدرارًا استغفار ذكر islam استغفر الله استغفرالله", display: "استغفروا ربكم يرسل السماء عليكم مدرارًا استغفار ذكر islam استغفر الله استغفرالله", channel: 'sameh', category: 'other', date: "2026-04-12", ratio: 1.7773, photo: ptDirDaxd_3Y },
+    { id: 'JbF0K-rMzMg', title: "والموج عالى بس سباح وهاعوم ويجز wegz hdvideo", display: "والموج عالى بس سباح وهاعوم ويجز wegz hdvideo", channel: 'sameh', category: 'clips', date: "2026-04-11", ratio: 1.7773, photo: pJbF0K_rMzMg },
+    { id: 'Fo_RXc8p91k', title: "وقفة ناصية زمان ahmed mekky", display: "وقفة ناصية زمان ahmed mekky", channel: 'sameh', category: 'clips', date: "2026-04-10", ratio: 1.7773, photo: pFo_RXc8p91k },
+    { id: 'T-MdyLxdaAQ', title: "Hercules Cerberus GreekMythology EpicBattle CinematicScene MythicalCreatures WarriorSpirit", display: "Hercules Cerberus GreekMythology EpicBattle CinematicScene MythicalCreatures WarriorSpirit", channel: 'sameh', category: 'clips', date: "2026-04-09", ratio: 1.7773, photo: pT_MdyLxdaAQ },
+    { id: 'V_JVwf8LKcY', title: "جري تنافسنا هتشوف تنفيذنا الجاى بتاعى حوده بندق elgaibeta3i كليبات fypシ", display: "جري تنافسنا هتشوف تنفيذنا الجاى بتاعى حوده بندق elgaibeta3i كليبات fypシ", channel: 'sameh', category: 'clips', date: "2026-04-08", ratio: 1.7773, photo: pV_JVwf8LKcY },
+    { id: 'z7M4apd5EMg', title: "مايلفت انتباه الجميع لا يلفت انتباهى ويجز البخت حكمة اليوم امثال و حِكَم افلام", display: "مايلفت انتباه الجميع لا يلفت انتباهى ويجز البخت حكمة اليوم امثال و حِكَم افلام", channel: 'sameh', category: 'clips', date: "2026-04-07", ratio: 1.7773, photo: pz7M4apd5EMg },
+    { id: '96wpaL_JLHk', title: "معقول انساك معقول فضل شاكر fadel chaker معقول انساك كليبات videogames أفلام كارتون", display: "معقول انساك معقول فضل شاكر fadel chaker معقول انساك كليبات videogames أفلام كارتون", channel: 'sameh', category: 'clips', date: "2026-04-07", ratio: 1.3341, photo: p96wpaL_JLHk },
+    { id: '_Kiko9pGfUA', title: "فتبسم ضاحكا من قولها وقال ربى اوزعنى ان اشكر نعمتك سورة النمل تلاوة خاشعة قران كريم quran", display: "فتبسم ضاحكا من قولها وقال ربى اوزعنى ان اشكر نعمتك سورة النمل تلاوة خاشعة قران كريم quran", channel: 'sameh', category: 'other', date: "2026-04-06", ratio: 1.7773, photo: p_Kiko9pGfUA },
+    { id: '5Lt2-PRSfTc', title: "حياتك هى قصتك كواليس تحفيز قوة العقل سيطرة الذات نجاح تطوير الذات رحلة نجاح حصان", display: "حياتك هى قصتك كواليس تحفيز قوة العقل سيطرة الذات نجاح تطوير الذات رحلة نجاح حصان", channel: 'sameh', category: 'clips', date: "2026-04-06", ratio: 1.7773, photo: p5Lt2_PRSfTc },
+    { id: 'zXaQiVGG3L8', title: "من شغله ذكرى عن مسألتى أعطيته اضعاف مااعطى السائلين دعاء مستجاب دعاء حديث قدسي fypシ", display: "من شغله ذكرى عن مسألتى أعطيته اضعاف مااعطى السائلين دعاء مستجاب دعاء حديث قدسي fypシ", channel: 'sameh', category: 'other', date: "2026-04-05", ratio: 1.0, photo: pzXaQiVGG3L8 },
+    { id: '07Kk6UU6oFs', title: "وما الحياه الدنيا إلا لعب ولهو تلاوة خاشعة قران كريم تدبر تدبر القرآن استمع للقرآن نور القرآن", display: "وما الحياه الدنيا إلا لعب ولهو تلاوة خاشعة قران كريم تدبر تدبر القرآن استمع للقرآن نور القرآن", channel: 'sameh', category: 'other', date: "2026-04-05", ratio: 1.7773, photo: p07Kk6UU6oFs },
+    { id: 'LRmbVnCnVf4', title: "كينج اللعبه معاكم الاسد كينج اللعبة عنبة كواليس الافلام افلام نتفلكس افلام خيال علمي افلام", display: "كينج اللعبه معاكم الاسد كينج اللعبة عنبة كواليس الافلام افلام نتفلكس افلام خيال علمي افلام", channel: 'sameh', category: 'clips', date: "2026-04-04", ratio: 1.7773, photo: pLRmbVnCnVf4 },
+    { id: '53Oe2gm9IP0', title: "ربى اجعلنى مقيم الصلاه ومن ذريتى ربنا وتقبل دعاء تلاوة خاشعة قران كريم quran السويس بورتوفيق", display: "ربى اجعلنى مقيم الصلاه ومن ذريتى ربنا وتقبل دعاء تلاوة خاشعة قران كريم quran السويس بورتوفيق", channel: 'sameh', category: 'other', date: "2026-04-04", ratio: 1.7773, photo: p53Oe2gm9IP0 },
+    { id: 'oJjMbLrKdQ0', title: "ضحك البكى طبطب عليا غار القمر رامى صبرى مسلسل وننسى اللي كان وننسى اللي كان", display: "ضحك البكى طبطب عليا غار القمر رامى صبرى مسلسل وننسى اللي كان وننسى اللي كان", channel: 'sameh', category: 'clips', date: "2026-04-03", ratio: 1.7773, photo: poJjMbLrKdQ0 },
+    { id: 'bnij0IUpESQ', title: "صلو على سيدنا محمد اللهم صل على محمد اللهم صل على محمد وال محمد الصلاة على النبي محمد رسول الله", display: "صلو على سيدنا محمد اللهم صل على محمد اللهم صل على محمد وال محمد الصلاة على النبي محمد رسول الله", channel: 'sameh', category: 'other', date: "2026-04-02", ratio: 1.7773, photo: pbnij0IUpESQ },
+    { id: 'SlrruSg7pW8', title: "أنا لا أبحث عن طرق سهلة… أنا أصنع الحلول تطوير الذات نجاح تحفيز ريادة الأعمال fypシ", display: "أنا لا أبحث عن طرق سهلة… أنا أصنع الحلول تطوير الذات نجاح تحفيز ريادة الأعمال fypシ", channel: 'sameh', category: 'clips', date: "2026-04-02", ratio: 1.7773, photo: pSlrruSg7pW8 },
+    { id: 'Dz9iiepcaXc', title: "فدعا ربه انى مغلوب فانتصر سورة القمر عبدالباسط عبدالصمد قران كريم اروع التلاوات إذاعة القرآن", display: "فدعا ربه انى مغلوب فانتصر سورة القمر عبدالباسط عبدالصمد قران كريم اروع التلاوات إذاعة القرآن", channel: 'sameh', category: 'other', date: "2026-04-02", ratio: 1.7773, photo: pDz9iiepcaXc },
+    { id: '3vBsGYDNU5c', title: "الله الذى خلق السموات والأرض ومابينهم فى سته ايام ثم استوى على العرش قران كريم تلاوة خاشعة", display: "الله الذى خلق السموات والأرض ومابينهم فى سته ايام ثم استوى على العرش قران كريم تلاوة خاشعة", channel: 'sameh', category: 'other', date: "2026-04-02", ratio: 1.7773, photo: p3vBsGYDNU5c },
+    { id: 'tzG16KNvsLE', title: "أجمل تصوير على كورنيش السويس العسيلي محمود العسيلي السويس كورنيش بحر قبل بعد beforeafter", display: "أجمل تصوير على كورنيش السويس العسيلي محمود العسيلي السويس كورنيش بحر قبل بعد beforeafter", channel: 'sameh', category: 'shoot', date: "2026-04-01", ratio: 1.7773, photo: ptzG16KNvsLE },
+    { id: 'W9uS7M6Ppfo', title: "تذكرتى رايح جيه حمزه نمره حمزة نمرة كليبات حمزة نمرة HamzaNamira نمرة اغاني مزيكا موسيقى طرب فن", display: "تذكرتى رايح جيه حمزه نمره حمزة نمرة كليبات حمزة نمرة HamzaNamira نمرة اغاني مزيكا موسيقى طرب فن", channel: 'sameh', category: 'clips', date: "2026-04-01", ratio: 1.7773, photo: pW9uS7M6Ppfo },
+    { id: 'EB4WRK6gqp8', title: "رامى صبرى الحب عيبنا اغاني مصرية ramy sabry تصوير محترف مونتاج تصوير جوال غروب الشمس", display: "رامى صبرى الحب عيبنا اغاني مصرية ramy sabry تصوير محترف مونتاج تصوير جوال غروب الشمس", channel: 'sameh', category: 'shoot', date: "2026-04-01", ratio: 1.7773, photo: pEB4WRK6gqp8 },
+    { id: 'tqPlQp4dQlo', title: "ياويلى و ينارى من فيلم السلم والتعبان أسماء أبو اليزيد فيلم 2026 فيلم السلم والثعبان اليسا", display: "ياويلى و ينارى من فيلم السلم والتعبان أسماء أبو اليزيد فيلم 2026 فيلم السلم والثعبان اليسا", channel: 'sameh', category: 'clips', date: "2026-03-31", ratio: 1.3227, photo: ptqPlQp4dQlo },
+    { id: 'oI3XWe-w-8o', title: "فى حتة لوحدى منير الكينج محمد منير ثقة في الله نجاح fypシ", display: "فى حتة لوحدى منير الكينج محمد منير ثقة في الله نجاح fypシ", channel: 'sameh', category: 'clips', date: "2026-03-31", ratio: 1.7773, photo: poI3XWe_w_8o },
+    { id: 'lHuaCPXw1Js', title: "لحظات الشروق من مسجد المختار الصباح السويس السويس بلادنا غروب الشمس شروق الشمس مساجد مصر", display: "لحظات الشروق من مسجد المختار الصباح السويس السويس بلادنا غروب الشمس شروق الشمس مساجد مصر", channel: 'sameh', category: 'clips', date: "2026-03-31", ratio: 1.4886, photo: plHuaCPXw1Js },
+    { id: 'jof2--3G6J4', title: "كورنيش السويس أخدني معك فى الجو الحلو فضل شاكر السويس السويس بلادنا fadel chaker suez fypシ", display: "كورنيش السويس أخدني معك فى الجو الحلو فضل شاكر السويس السويس بلادنا fadel chaker suez fypシ", channel: 'sameh', category: 'clips', date: "2026-03-31", ratio: 1.7773, photo: pjof2__3G6J4 },
+    { id: '_k4HU67J8tM', title: "القاضية فى التايكندوtaekwondo taekwondolife taekwondotraining martialarts sport fight kick taek", display: "القاضية فى التايكندوtaekwondo taekwondolife taekwondotraining martialarts sport fight kick taek", channel: 'sameh', category: 'clips', date: "2026-03-31", ratio: 1.7773, photo: p_k4HU67J8tM },
+    { id: 'UAEOZt9Etx4', title: "قبل ما تشوفك عنيا ام كلثوم الف ليلة وليلة كواليس أم كلثوم", display: "قبل ما تشوفك عنيا ام كلثوم الف ليلة وليلة كواليس أم كلثوم", channel: 'sameh', category: 'clips', date: "2026-03-31", ratio: 1.7773, photo: pUAEOZt9Etx4 },
+    { id: '1K4lJjQv4gg', title: "لحظات الغروب من بورتو السخنة porto sokhna بورتو تصويري drone غروب الشمس", display: "لحظات الغروب من بورتو السخنة porto sokhna بورتو تصويري drone غروب الشمس", channel: 'sameh', category: 'shoot', date: "2026-03-31", ratio: 1.7773, photo: p1K4lJjQv4gg },
+    { id: '-ytGHkvydSA', title: "البطل معاذ ابطال التايكندو التايكندو قتال الشوارع كاراتيه حزام رياضة تحفيز اطفال", display: "البطل معاذ ابطال التايكندو التايكندو قتال الشوارع كاراتيه حزام رياضة تحفيز اطفال", channel: 'sameh', category: 'clips', date: "2026-03-31", ratio: 1.0, photo: p_ytGHkvydSA },
+    { id: '-bZaLk1JY5E', title: "لحظات جمبلة من بورتوفيق فيلل بورتوفيق السويس السويس بلادنا شروق الشمس suez تصوير محترف تصوير", display: "لحظات جمبلة من بورتوفيق فيلل بورتوفيق السويس السويس بلادنا شروق الشمس suez تصوير محترف تصوير", channel: 'sameh', category: 'shoot', date: "2026-03-31", ratio: 1.7773, photo: p_bZaLk1JY5E },
+    { id: 'qCDDjJVbhQw', title: "ولا واحد ولا ميه حكيم مبارة اليوم مبارة مصر والسعودية منتخب مصر شجع مصر منتخب الفراعنة fypシ", display: "ولا واحد ولا ميه حكيم مبارة اليوم مبارة مصر والسعودية منتخب مصر شجع مصر منتخب الفراعنة fypシ", channel: 'sameh', category: 'clips', date: "2026-03-29", ratio: 1.7773, photo: pqCDDjJVbhQw },
+    { id: 'pEI5sDZsIa4', title: "لا خد ياولا خد مبارة اليوم مصر والسعوديه منتخب مصر شجع مصر منتخب الفراعنة السعودية", display: "لا خد ياولا خد مبارة اليوم مصر والسعوديه منتخب مصر شجع مصر منتخب الفراعنة السعودية", channel: 'sameh', category: 'clips', date: "2026-03-28", ratio: 1.7773, photo: ppEI5sDZsIa4 },
+    { id: '1zgQg_qhZYc', title: "دا مش ماتش كورة دى مزيكا يا مصر مبارة اليوم مصر والسعوديه منتخب مصر شجع مصر منتخب الفراعنة", display: "دا مش ماتش كورة دى مزيكا يا مصر مبارة اليوم مصر والسعوديه منتخب مصر شجع مصر منتخب الفراعنة", channel: 'sameh', category: 'clips', date: "2026-03-28", ratio: 1.7773, photo: p1zgQg_qhZYc },
+    { id: '0e3FOiTgGvU', title: "الله نور السماوات والأرض نور على نور قران كريم تلاوة خاشعة quran اللهم عجل لوليك الفرج يارب", display: "الله نور السماوات والأرض نور على نور قران كريم تلاوة خاشعة quran اللهم عجل لوليك الفرج يارب", channel: 'sameh', category: 'other', date: "2026-03-25", ratio: 1.7773, photo: p0e3FOiTgGvU },
+    { id: 'RgBhhGmRQO8', title: "وتوكل على العزيز الرحيم قران كريم ورتل القران ترتيلا ورتل القرآن ترتيلا تلاوة خاشعة ترتيل تدبر", display: "وتوكل على العزيز الرحيم قران كريم ورتل القران ترتيلا ورتل القرآن ترتيلا تلاوة خاشعة ترتيل تدبر", channel: 'sameh', category: 'other', date: "2026-03-24", ratio: 1.7773, photo: pRgBhhGmRQO8 },
+    { id: 'J4uh0XEQSOo', title: "عنبه هنا القاهرة اغاني مهرجانات مزيكا شعبى EgyptianMusic TrendingMusic كمال اجسام gym gymlife", display: "عنبه هنا القاهرة اغاني مهرجانات مزيكا شعبى EgyptianMusic TrendingMusic كمال اجسام gym gymlife", channel: 'sameh', category: 'clips', date: "2026-03-24", ratio: 1.7773, photo: pJ4uh0XEQSOo },
+    { id: 'OekRfjlVsuQ', title: "مخرج إعلانات إنتاج إعلاني Com mercialDirector AdProduction", display: "مخرج إعلانات إنتاج إعلاني Com mercialDirector AdProduction", channel: 'sameh', category: 'ads', date: "2026-03-23", ratio: 1.7773, photo: pOekRfjlVsuQ },
+    { id: 'dQTcg37c0RI', title: "العيد فرحه جانا العيد صفاء ابوالسعود جانا العيد اهو جانا العيد اغانى اطفال عيد الفطر", display: "العيد فرحه جانا العيد صفاء ابوالسعود جانا العيد اهو جانا العيد اغانى اطفال عيد الفطر", channel: 'sameh', category: 'clips', date: "2026-03-21", ratio: 1.7773, photo: pdQTcg37c0RI },
+    { id: 'swVXySMryho', title: "أغنية موزا ياببجى المارد الشجاع ببجي ببجي موبايل PUBG PUBGMobile GamerLife BattleRoyale GamingCo", display: "أغنية موزا ياببجى المارد الشجاع ببجي ببجي موبايل PUBG PUBGMobile GamerLife BattleRoyale GamingCo", channel: 'sameh', category: 'clips', date: "2026-03-20", ratio: 1.7773, photo: pswVXySMryho },
+    { id: 'ahPA8sr9eRM', title: "حبيب آه حيآتى مصطفى قمر أغاني أطفال نجوم العرب ذكريات الطفولة فن مصري أطفال سعيده طفل", display: "حبيب آه حيآتى مصطفى قمر أغاني أطفال نجوم العرب ذكريات الطفولة فن مصري أطفال سعيده طفل", channel: 'sameh', category: 'clips', date: "2026-03-20", ratio: 1.7773, photo: pahPA8sr9eRM },
+    { id: 'Rc9xJb-Z6Es', title: "عيدكم مبارك الليل وسماه ام كلثوم كل عام وانتم بخير عيد فطر مبارك عيد فطر سعيد", display: "عيدكم مبارك الليل وسماه ام كلثوم كل عام وانتم بخير عيد فطر مبارك عيد فطر سعيد", channel: 'sameh', category: 'motion', date: "2026-03-20", ratio: 1.7773, photo: pRc9xJb_Z6Es },
+    { id: 'TbXqQd1_gAk', title: "كل عام وانتم بخير بمناسبه عيد الفطر المبارك كل عام وانتم بخير عيد فطر مبارك عيد فطر سعيد", display: "كل عام وانتم بخير بمناسبه عيد الفطر المبارك كل عام وانتم بخير عيد فطر مبارك عيد فطر سعيد", channel: 'sameh', category: 'motion', date: "2026-03-19", ratio: 1.7773, photo: pTbXqQd1_gAk },
+    { id: 'SISDD0U4rDQ', title: "تكبيرات العيد العيد يجمعنا العيد فرحه عيد الفطر عيد سعيد فرحة العيد كل عام وانتم بخير", display: "تكبيرات العيد العيد يجمعنا العيد فرحه عيد الفطر عيد سعيد فرحة العيد كل عام وانتم بخير", channel: 'sameh', category: 'motion', date: "2026-03-19", ratio: 1.7773, photo: pSISDD0U4rDQ },
+    { id: 'GxZfdN69Vv4', title: "سورة الاخلاص قران كريم شهر رمضان شهر الخير رمضان مبارك سعود الشريم qurankareem", display: "سورة الاخلاص قران كريم شهر رمضان شهر الخير رمضان مبارك سعود الشريم qurankareem", channel: 'sameh', category: 'other', date: "2026-03-18", ratio: 1.7773, photo: pGxZfdN69Vv4 },
+    { id: 'Qx_BAn7hUBA', title: "سورة المسد سعود الشريم قران كريم تلاوة القرآن تلاوة خاشعة ترتيل تدبر", display: "سورة المسد سعود الشريم قران كريم تلاوة القرآن تلاوة خاشعة ترتيل تدبر", channel: 'sameh', category: 'other', date: "2026-03-17", ratio: 1.7773, photo: pQx_BAn7hUBA },
+    { id: 'm8ueAQb4yt4', title: "“This is Sparta!” ArnoldSchwarzenegger Schwarzenegger ArnoldClassic TeamArnold fypage", display: "“This is Sparta!” ArnoldSchwarzenegger Schwarzenegger ArnoldClassic TeamArnold fypage", channel: 'sameh', category: 'clips', date: "2026-03-16", ratio: 1.7773, photo: pm8ueAQb4yt4 },
+    { id: 'K1aLRGXFWTo', title: "سورة النصر قران كريم شهر رمضان شهر الخير رمضان مبارك رمضان يجمعنا quran سعود الشريم fypシ", display: "سورة النصر قران كريم شهر رمضان شهر الخير رمضان مبارك رمضان يجمعنا quran سعود الشريم fypシ", channel: 'sameh', category: 'other', date: "2026-03-16", ratio: 1.7773, photo: pK1aLRGXFWTo },
+    { id: 'hrxcsoqPMO4', title: "معايا ولنا فى الخيال حب بهاء سلطان جت سكي sea أجازة مفتوحة بحر", display: "معايا ولنا فى الخيال حب بهاء سلطان جت سكي sea أجازة مفتوحة بحر", channel: 'sameh', category: 'clips', date: "2026-03-15", ratio: 1.7773, photo: phrxcsoqPMO4 },
+    { id: 'QgUHCHvs2gA', title: "أَلۡهَىٰكُمُ ٱلتَّكَاثُرُ سورة التكاثر قران كريم ramdan2026 قران كريم راحة نفسية تلاوة خاشعة", display: "أَلۡهَىٰكُمُ ٱلتَّكَاثُرُ سورة التكاثر قران كريم ramdan2026 قران كريم راحة نفسية تلاوة خاشعة", channel: 'sameh', category: 'other', date: "2026-03-15", ratio: 1.7773, photo: pQgUHCHvs2gA },
+    { id: 'zak1nf8RSVw', title: "سورة الزلزلة قران كريم سعود الشريم ramdan2026 قران كريم راحة نفسية تلاوة خاشعة ترتيل آيات", display: "سورة الزلزلة قران كريم سعود الشريم ramdan2026 قران كريم راحة نفسية تلاوة خاشعة ترتيل آيات", channel: 'sameh', category: 'other', date: "2026-03-14", ratio: 1.7773, photo: pzak1nf8RSVw },
+    { id: 'oKyjoEJ09T4', title: "سورة الفيل قران كريم شهر رمضان شهر الخير رمضان مبارك سعود الشريم quran qurankareem fypシ", display: "سورة الفيل قران كريم شهر رمضان شهر الخير رمضان مبارك سعود الشريم quran qurankareem fypシ", channel: 'sameh', category: 'other', date: "2026-03-14", ratio: 1.7773, photo: poKyjoEJ09T4 },
+    { id: 'ffdVqrVi3s0', title: "مسجد الغريب السويس السويس بلادنا suez سويس مسجد مسجد سيدى الغريب quran مصر السويس مصر", display: "مسجد الغريب السويس السويس بلادنا suez سويس مسجد مسجد سيدى الغريب quran مصر السويس مصر", channel: 'sameh', category: 'other', date: "2026-03-14", ratio: 1.7773, photo: pffdVqrVi3s0 },
+    { id: 'x-_QZNjgZ2E', title: "سورة قريش الجزء الثلاثون قران كريم شهر رمضان شهر الخير رمضان مبارك qurankareem quran", display: "سورة قريش الجزء الثلاثون قران كريم شهر رمضان شهر الخير رمضان مبارك qurankareem quran", channel: 'sameh', category: 'other', date: "2026-03-13", ratio: 1.7773, photo: px__QZNjgZ2E },
+    { id: 'C7QLQ9PiWbM', title: "زيّ كلّ مرّة أجيلك أمشي حبّة وأشتكيلك همّي بنك مصر مصر هنا مصر بهاء سلطان العسيلي fypシ", display: "زيّ كلّ مرّة أجيلك أمشي حبّة وأشتكيلك همّي بنك مصر مصر هنا مصر بهاء سلطان العسيلي fypシ", channel: 'sameh', category: 'clips', date: "2026-03-13", ratio: 1.7773, photo: pC7QLQ9PiWbM },
+    { id: 'PRwrq4RG_XM', title: "اللهم إنك عفو كريم تحب العفو فاعفو عنا اللهم إني فوضت أمري إليك رمضان كريم ليله القدر", display: "اللهم إنك عفو كريم تحب العفو فاعفو عنا اللهم إني فوضت أمري إليك رمضان كريم ليله القدر", channel: 'sameh', category: 'other', date: "2026-03-12", ratio: 1.7773, photo: pPRwrq4RG_XM },
+    { id: 'jjauWgb1nGk', title: "اللهم كما بلغتنا رمضان فبلغنا بفضلك ورحمتك ليله القدر وارزقنا بها وبارك لنا فيها ليله القدر دعاء", display: "اللهم كما بلغتنا رمضان فبلغنا بفضلك ورحمتك ليله القدر وارزقنا بها وبارك لنا فيها ليله القدر دعاء", channel: 'sameh', category: 'other', date: "2026-03-11", ratio: 1.7773, photo: pjjauWgb1nGk },
+    { id: 'KOoSb5_5vfo', title: "أَلَمْ نَشْرَحْ لَكَ صدرك سورة الشرح قران كريم شهر رمضان شهر الخير رمضان مبارك سعود الشريم", display: "أَلَمْ نَشْرَحْ لَكَ صدرك سورة الشرح قران كريم شهر رمضان شهر الخير رمضان مبارك سعود الشريم", channel: 'sameh', category: 'other', date: "2026-03-11", ratio: 1.7773, photo: pKOoSb5_5vfo },
+    { id: 'e_2zT7CPaV8', title: "سورة القدر سعود الشريم قران كريم شهر رمضان شهر الخير رمضان مبارك رمضان يجمعنا رمضان ٢٠٢٦", display: "سورة القدر سعود الشريم قران كريم شهر رمضان شهر الخير رمضان مبارك رمضان يجمعنا رمضان ٢٠٢٦", channel: 'sameh', category: 'other', date: "2026-03-10", ratio: 1.7773, photo: pe_2zT7CPaV8 },
+    { id: 'bG4T8cyF4Bc', title: "تعالى جرب، جرب إنتَ تنسيني جرب إنتَ وريني، ليجي سي مش اول مره غالية", display: "تعالى جرب، جرب إنتَ تنسيني جرب إنتَ وريني، ليجي سي مش اول مره غالية", channel: 'sameh', category: 'clips', date: "2026-03-10", ratio: 1.7773, photo: pbG4T8cyF4Bc },
+    { id: 'LLOWfcUSGpk', title: "ياآل بيت النبى انا بيكم طمعان فى نظرة رضا فيا العشم فيكم اللهم صل على محمد وال محمد", display: "ياآل بيت النبى انا بيكم طمعان فى نظرة رضا فيا العشم فيكم اللهم صل على محمد وال محمد", channel: 'sameh', category: 'other', date: "2026-03-10", ratio: 1.7773, photo: pLLOWfcUSGpk },
+    { id: 'DNXMHfqnUMk', title: "الَّذِينَ تَتَوَفَّاهُمُ الْمَلَائِكَةُ طَيِّبِينَ ۙ يَقُولُونَ سَلَامٌ عَلَيْكُمُ قران كريم quran", display: "الَّذِينَ تَتَوَفَّاهُمُ الْمَلَائِكَةُ طَيِّبِينَ ۙ يَقُولُونَ سَلَامٌ عَلَيْكُمُ قران كريم quran", channel: 'sameh', category: 'other', date: "2026-03-09", ratio: 1.7773, photo: pDNXMHfqnUMk },
+    { id: 'C39qAuZbMv0', title: "ق ۚ وَالْقُرْآنِ الْمَجِيدِ (1) قران كريم ramdan2026 قران كريم راحة نفسية تلاوة خاشعة", display: "ق ۚ وَالْقُرْآنِ الْمَجِيدِ (1) قران كريم ramdan2026 قران كريم راحة نفسية تلاوة خاشعة", channel: 'sameh', category: 'other', date: "2026-03-08", ratio: 1.7773, photo: pC39qAuZbMv0 },
+    { id: 'gN58U1PuCE4', title: "وَإِنَّ يُونُسَ لَمِنَ الْمُرْسَلِينَ ۝ إِذْ أَبَقَ إِلَى الْفُلْكِ الْمَشْحُونِ سورة الصافات", display: "وَإِنَّ يُونُسَ لَمِنَ الْمُرْسَلِينَ ۝ إِذْ أَبَقَ إِلَى الْفُلْكِ الْمَشْحُونِ سورة الصافات", channel: 'sameh', category: 'other', date: "2026-03-07", ratio: 1.7773, photo: pgN58U1PuCE4 },
+    { id: 'ts7f3tn3FJQ', title: "وَأَيُّوبَ إِذْ نَادَىٰ رَبَّهُ أَنِّي مَسَّنِيَ الضُّرُّ وَأَنتَ أَرْحَمُ الرَّاحِمِينَ quran", display: "وَأَيُّوبَ إِذْ نَادَىٰ رَبَّهُ أَنِّي مَسَّنِيَ الضُّرُّ وَأَنتَ أَرْحَمُ الرَّاحِمِينَ quran", channel: 'sameh', category: 'other', date: "2026-03-06", ratio: 1.7773, photo: pts7f3tn3FJQ },
+    { id: 'qKd8xUFG0GY', title: "قران كريم quran رمضان كريم تلاوة خاشعة سعود الشريم رمضان 2026 ramdan2026 قران كريم مباشر", display: "قران كريم quran رمضان كريم تلاوة خاشعة سعود الشريم رمضان 2026 ramdan2026 قران كريم مباشر", channel: 'sameh', category: 'other', date: "2026-03-05", ratio: 1.7773, photo: pqKd8xUFG0GY },
+    { id: 'vt5lVJZuOeY', title: "وفى السماء رزقكم وماتوعودن فورب السماء والأرض إنه لحق مثل ما انكم تنطقون قران كريم سورة الذاريات", display: "وفى السماء رزقكم وماتوعودن فورب السماء والأرض إنه لحق مثل ما انكم تنطقون قران كريم سورة الذاريات", channel: 'sameh', category: 'other', date: "2026-03-04", ratio: 1.7773, photo: pvt5lVJZuOeY },
+    { id: 'SkPppIm9UdI', title: "يسٓ (1) وَٱلۡقُرۡءَانِ ٱلۡحَكِيمِ سورة يس قران كريم ramdan2026 قران كريم راحة نفسية تلاوة خاشعة", display: "يسٓ (1) وَٱلۡقُرۡءَانِ ٱلۡحَكِيمِ سورة يس قران كريم ramdan2026 قران كريم راحة نفسية تلاوة خاشعة", channel: 'sameh', category: 'other', date: "2026-03-03", ratio: 1.7773, photo: pSkPppIm9UdI },
+    { id: 'SGek8y8VqNk', title: "رَبَّنَآ ءَاتِنَا مِن لَّدُنكَ رَحۡمَةٗ وَهَيِّئۡ لَنَا مِنۡ أَمۡرِنَا رَشَدٗا قران كريم", display: "رَبَّنَآ ءَاتِنَا مِن لَّدُنكَ رَحۡمَةٗ وَهَيِّئۡ لَنَا مِنۡ أَمۡرِنَا رَشَدٗا قران كريم", channel: 'sameh', category: 'other', date: "2026-03-02", ratio: 1.7773, photo: pSGek8y8VqNk },
+    { id: 'l_UANRVkGws', title: "شوارع مصر قبل الفطار وبعد الفطار رمضان كريم رمضان يجمعنا رمضان ٢٠٢٦ ramdanmubarak drone", display: "شوارع مصر قبل الفطار وبعد الفطار رمضان كريم رمضان يجمعنا رمضان ٢٠٢٦ ramdanmubarak drone", channel: 'sameh', category: 'shoot', date: "2026-03-01", ratio: 1.7773, photo: pl_UANRVkGws },
+    { id: 'WsSrM_PkWvo', title: "كل نفس ذائقة الموت ثم إلينا ترجعون صدقة جارية قران كريم كل نفس ذائقة الموت تلاوة خاشعة quran", display: "كل نفس ذائقة الموت ثم إلينا ترجعون صدقة جارية قران كريم كل نفس ذائقة الموت تلاوة خاشعة quran", channel: 'sameh', category: 'other', date: "2026-03-01", ratio: 1.7773, photo: pWsSrM_PkWvo },
+    { id: '2Kw_S21AqmU', title: "أَمَّن يُجِيبُ ٱلۡمُضۡطَرَّ إِذَا دَعَاهُ وَيَكۡشِفُ ٱلسُّوٓءَ قران كريم تلاوة خاشعة سعود الشريم", display: "أَمَّن يُجِيبُ ٱلۡمُضۡطَرَّ إِذَا دَعَاهُ وَيَكۡشِفُ ٱلسُّوٓءَ قران كريم تلاوة خاشعة سعود الشريم", channel: 'sameh', category: 'other', date: "2026-03-01", ratio: 1.7773, photo: p2Kw_S21AqmU },
+    { id: 'e7n6Vz09jNk', title: "رايحين لفين دا انا الملك محمد رمضان mohamed ramadan الملك رمضان اغاني محمد رمضان", display: "رايحين لفين دا انا الملك محمد رمضان mohamed ramadan الملك رمضان اغاني محمد رمضان", channel: 'sameh', category: 'clips', date: "2026-02-28", ratio: 1.7773, photo: pe7n6Vz09jNk },
+    { id: '7a4Q_4B3Wls', title: "ٱرۡجِعۡ إِلَيۡهِمۡ فَلَنَأۡتِيَنَّهُم بِجُنُودٖ لَّا قِبَلَ لَهُم بها سورة النمل قران كريم", display: "ٱرۡجِعۡ إِلَيۡهِمۡ فَلَنَأۡتِيَنَّهُم بِجُنُودٖ لَّا قِبَلَ لَهُم بها سورة النمل قران كريم", channel: 'sameh', category: 'other', date: "2026-02-28", ratio: 1.7773, photo: p7a4Q_4B3Wls },
+    { id: 'XQLc3Mk9khY', title: "ٱذۡهَب بِّكِتَٰبِي هَٰذَا فَأَلۡقِهۡ إِلَيۡهِمۡ ثُمَّ تَوَلَّ عَنۡهُمۡ فَٱنظُرۡ مَاذَا يَرۡجِعُونَ", display: "ٱذۡهَب بِّكِتَٰبِي هَٰذَا فَأَلۡقِهۡ إِلَيۡهِمۡ ثُمَّ تَوَلَّ عَنۡهُمۡ فَٱنظُرۡ مَاذَا يَرۡجِعُونَ", channel: 'sameh', category: 'clips', date: "2026-02-27", ratio: 1.7773, photo: pXQLc3Mk9khY },
+    { id: 'tDdfXtaOUYs', title: "مش أول مرة أتوه في سنين، أنا أرجع تاني حاسه مش أكيد، ليجي سي فن الحرب غالية fypシ", display: "مش أول مرة أتوه في سنين، أنا أرجع تاني حاسه مش أكيد، ليجي سي فن الحرب غالية fypシ", channel: 'sameh', category: 'clips', date: "2026-02-26", ratio: 1.7773, photo: ptDdfXtaOUYs },
+    { id: 'q2Jrji53Aj8', title: "انا فتحنا لك فتحا مبينا سورة الفتح قران كريم شهر رمضان قران كريم راحة نفسية تلاوة خاشعة", display: "انا فتحنا لك فتحا مبينا سورة الفتح قران كريم شهر رمضان قران كريم راحة نفسية تلاوة خاشعة", channel: 'sameh', category: 'other', date: "2026-02-26", ratio: 1.7773, photo: pq2Jrji53Aj8 },
+    { id: 'LI7fCA7oA24', title: "وَجَاءَتْ كُلُّ نَفْسٍ مَّعَهَا سَائِقٌ وَشَهِيدٌ قران كريم قرآن كريم تلاوة هادئة سعود الشريم", display: "وَجَاءَتْ كُلُّ نَفْسٍ مَّعَهَا سَائِقٌ وَشَهِيدٌ قران كريم قرآن كريم تلاوة هادئة سعود الشريم", channel: 'sameh', category: 'other', date: "2026-02-25", ratio: 1.7773, photo: pLI7fCA7oA24 },
+    { id: '-VlrZpIMYMI', title: "أنا لسه ما انتهيتش ولما جيت انت ماجيتش رحمه محسن احمد العوضي علي كلاي رمضان ٢٠٢٦", display: "أنا لسه ما انتهيتش ولما جيت انت ماجيتش رحمه محسن احمد العوضي علي كلاي رمضان ٢٠٢٦", channel: 'sameh', category: 'clips', date: "2026-02-25", ratio: 1.7773, photo: p_VlrZpIMYMI },
+    { id: 'uBYzuvmYdVc', title: "تَبَارَكَ الَّذِي جَعَلَ فِي السَّمَاءِ بُرُوجًا قران كريم شهر رمضان قرآن الصباح سعود الشريم", display: "تَبَارَكَ الَّذِي جَعَلَ فِي السَّمَاءِ بُرُوجًا قران كريم شهر رمضان قرآن الصباح سعود الشريم", channel: 'sameh', category: 'other', date: "2026-02-24", ratio: 1.7773, photo: puBYzuvmYdVc },
+    { id: 'NHvyofH5c0s', title: "my name is JamesBond 007 Agent007 Bond BondJamesBond JamesBond007 007Agent BondFans fypシ", display: "my name is JamesBond 007 Agent007 Bond BondJamesBond JamesBond007 007Agent BondFans fypシ", channel: 'sameh', category: 'clips', date: "2026-02-24", ratio: 1.7773, photo: pNHvyofH5c0s },
+    { id: 'DcDCIOJUURI', title: "إِنَّ اللَّهَ وَمَلَائِكَتَهُ يُصَلُّونَ عَلَى النَّبِيِّ قران كريم شهر رمضان سعود الشريم", display: "إِنَّ اللَّهَ وَمَلَائِكَتَهُ يُصَلُّونَ عَلَى النَّبِيِّ قران كريم شهر رمضان سعود الشريم", channel: 'sameh', category: 'other', date: "2026-02-23", ratio: 1.7773, photo: pDcDCIOJUURI },
+    { id: 'hvqEtVBeGq0', title: "المداح المداح اسطورة العودة المداح اسطورة العهد المداح كواليس كواليس التصوير", display: "المداح المداح اسطورة العودة المداح اسطورة العهد المداح كواليس كواليس التصوير", channel: 'sameh', category: 'shoot', date: "2026-02-22", ratio: 1.7773, photo: phvqEtVBeGq0 },
+    { id: 'ZhqJq7aSIVU', title: "الَّذِينَ آمَنُوا وَتَطْمَئِنُّ قُلُوبُهُم بِذِكْرِ اللَّهِ قران كريم شهر رمضان qurankareem", display: "الَّذِينَ آمَنُوا وَتَطْمَئِنُّ قُلُوبُهُم بِذِكْرِ اللَّهِ قران كريم شهر رمضان qurankareem", channel: 'sameh', category: 'other', date: "2026-02-22", ratio: 1.7773, photo: pZhqJq7aSIVU },
+    { id: '_CH43TAAdNc', title: "أما تبكي الليلة كلميني قل لي إنت اللي بحبه ومش قادرة تسيبيني ويجز wegz عين سحرية عصام عمر clip", display: "أما تبكي الليلة كلميني قل لي إنت اللي بحبه ومش قادرة تسيبيني ويجز wegz عين سحرية عصام عمر clip", channel: 'sameh', category: 'clips', date: "2026-02-21", ratio: 1.7773, photo: p_CH43TAAdNc },
+    { id: 'XibP384n_0g', title: "اللَّهُ الَّذِي خَلَقَكُمْ ثُمَّ رَزَقَكُمْ ثُمَّ يُمِيتُكُمْ ثُمَّ يُحْيِيكُمْ قران كريم quran", display: "اللَّهُ الَّذِي خَلَقَكُمْ ثُمَّ رَزَقَكُمْ ثُمَّ يُمِيتُكُمْ ثُمَّ يُحْيِيكُمْ قران كريم quran", channel: 'sameh', category: 'other', date: "2026-02-21", ratio: 1.7773, photo: pXibP384n_0g },
+    { id: '5UHLbd0eh8g', title: "دى مصر ودا رمضان فودافون ياواحشني رمضان كريم رمضان ٢٠٢٦ القاهرة كواليس", display: "دى مصر ودا رمضان فودافون ياواحشني رمضان كريم رمضان ٢٠٢٦ القاهرة كواليس", channel: 'sameh', category: 'clips', date: "2026-02-21", ratio: 1.7773, photo: p5UHLbd0eh8g },
+    { id: 'zDsXqKWiPVA', title: "قل اللهم مالك الملك تؤتي الملك من تشاء وتنزع الملك ممن تشاء قران كريم شهر رمضان شهر الخير quran", display: "قل اللهم مالك الملك تؤتي الملك من تشاء وتنزع الملك ممن تشاء قران كريم شهر رمضان شهر الخير quran", channel: 'sameh', category: 'other', date: "2026-02-20", ratio: 1.7773, photo: pzDsXqKWiPVA },
+    { id: 'Jl6sF2PGi8k', title: "الحمدلله الذى أنزل على عبده الكتاب ولم يجعل له عوجآ سورة الكهف سعود الشريم رمضان كريم رمضان ٢٠٢٦", display: "الحمدلله الذى أنزل على عبده الكتاب ولم يجعل له عوجآ سورة الكهف سعود الشريم رمضان كريم رمضان ٢٠٢٦", channel: 'sameh', category: 'other', date: "2026-02-20", ratio: 1.7773, photo: pJl6sF2PGi8k },
+    { id: 'tK5_haeTA5k', title: "يامصر بتعمليها إزاى هنا مصر وهنا قلبي هنا مصر العسيلي محمود العسيلي بهاء سلطان بنك مصر ramdan", display: "يامصر بتعمليها إزاى هنا مصر وهنا قلبي هنا مصر العسيلي محمود العسيلي بهاء سلطان بنك مصر ramdan", channel: 'sameh', category: 'clips', date: "2026-02-19", ratio: 1.7773, photo: ptK5_haeTA5k },
+    { id: 'd7zs3JT-hPs', title: "فى كل حته بنتمشى فوانيس وزينه فى الشارع ونصلى تروايح فى الجامع حسين الجسمي الجسمي رمضان كريم", display: "فى كل حته بنتمشى فوانيس وزينه فى الشارع ونصلى تروايح فى الجامع حسين الجسمي الجسمي رمضان كريم", channel: 'sameh', category: 'clips', date: "2026-02-19", ratio: 1.7773, photo: pd7zs3JT_hPs },
+    { id: 'UaZlFWtddoM', title: "شهر رمضان ألذى انزل فيه القرآن هدى للناس وبينات من الهدى والفرقان شهر رمضان سعود الشريم رمضان كريم", display: "شهر رمضان ألذى انزل فيه القرآن هدى للناس وبينات من الهدى والفرقان شهر رمضان سعود الشريم رمضان كريم", channel: 'sameh', category: 'other', date: "2026-02-19", ratio: 1.7773, photo: pUaZlFWtddoM },
+    { id: 'HYlvyQiCyqM', title: "رمضان كريم شهر الخير رمضان مبارك رمضان يجمعنا رمضان ٢٠٢٦ RamadanKareem ramdanmubarak ramdan", display: "رمضان كريم شهر الخير رمضان مبارك رمضان يجمعنا رمضان ٢٠٢٦ RamadanKareem ramdanmubarak ramdan", channel: 'sameh', category: 'clips', date: "2026-02-18", ratio: 1.7773, photo: pHYlvyQiCyqM },
+    { id: 'EzgucfBeDn4', title: "مرحب مرحب ياهلال رمضان كريم شهر الخير رمضان مبارك رمضان يجمعنا رمضان ٢٠٢٦ RamadanKareem", display: "مرحب مرحب ياهلال رمضان كريم شهر الخير رمضان مبارك رمضان يجمعنا رمضان ٢٠٢٦ RamadanKareem", channel: 'sameh', category: 'clips', date: "2026-02-18", ratio: 1.7773, photo: pEzgucfBeDn4 },
+    { id: 'xZ3q1q_FzQc', title: "طيبة تاني لا احمد سعد أطفال طفولة لولي cute aibaby kids babycute حب براءة تصوير أطفال", display: "طيبة تاني لا احمد سعد أطفال طفولة لولي cute aibaby kids babycute حب براءة تصوير أطفال", channel: 'sameh', category: 'shoot', date: "2026-02-15", ratio: 1.7773, photo: pxZ3q1q_FzQc },
+    { id: 'eWyByIRr9KA', title: "دا إنتي حتة مني، وأنا حتة منك طبق الأصل، مصر محمود العسيلي بهاء سلطان بنك مصر رمضان 2026 اعلان", display: "دا إنتي حتة مني، وأنا حتة منك طبق الأصل، مصر محمود العسيلي بهاء سلطان بنك مصر رمضان 2026 اعلان", channel: 'sameh', category: 'ads', date: "2026-02-13", ratio: 1.7773, photo: peWyByIRr9KA },
+    { id: 'TbVaM30Z6Cg', title: "وفى السماء رزقكم وماتوعدون قرآن كريم قران quran تلاوات نادرة تلاوة هادئة تلاوة خاشعة تلاوة", display: "وفى السماء رزقكم وماتوعدون قرآن كريم قران quran تلاوات نادرة تلاوة هادئة تلاوة خاشعة تلاوة", channel: 'sameh', category: 'other', date: "2026-02-04", ratio: 1.7773, photo: pTbVaM30Z6Cg },
+    { id: 'QM91VzHeuqA', title: "اللهم لاتدع فى هذه الليله المباركه ليلة النصف من شعبان ذنبا الا غفرته دعاء مستجاب دعاء شعبان", display: "اللهم لاتدع فى هذه الليله المباركه ليلة النصف من شعبان ذنبا الا غفرته دعاء مستجاب دعاء شعبان", channel: 'sameh', category: 'other', date: "2026-02-02", ratio: 1.7773, photo: pQM91VzHeuqA },
+    { id: 'LYXrElJIOYc', title: "حط شطة كتيرواوجع الكلاب قابل علي البشوات بيصارعو علي الحياة زياد ظاظا عجبها ZiadZaza كليبات fypシ", display: "حط شطة كتيرواوجع الكلاب قابل علي البشوات بيصارعو علي الحياة زياد ظاظا عجبها ZiadZaza كليبات fypシ", channel: 'sameh', category: 'clips', date: "2026-02-02", ratio: 1.7773, photo: pLYXrElJIOYc },
+    { id: 'K33URatsUqY', title: "توليت من مسلسل بطل العالم عصام عمر جيهان الشماشرجى مسلسل بطل العالم يانجو بلاي", display: "توليت من مسلسل بطل العالم عصام عمر جيهان الشماشرجى مسلسل بطل العالم يانجو بلاي", channel: 'sameh', category: 'clips', date: "2026-01-30", ratio: 1.7773, photo: pK33URatsUqY },
+    { id: '94YfWC4Q1k8', title: "هدف ليفربول محمد صلاح مو صلاح football ليفر بول mosalah footballskills شفت معاه الهنا", display: "هدف ليفربول محمد صلاح مو صلاح football ليفر بول mosalah footballskills شفت معاه الهنا", channel: 'sameh', category: 'clips', date: "2026-01-30", ratio: 1.7773, photo: p94YfWC4Q1k8 },
+    { id: 'uvxJk6wyxjY', title: "انه من سليمان وإنه بسم الله الرحمن الرحيم قران كريم quran تلاوة خاشعة تلاوة هادئة قرآن", display: "انه من سليمان وإنه بسم الله الرحمن الرحيم قران كريم quran تلاوة خاشعة تلاوة هادئة قرآن", channel: 'sameh', category: 'other', date: "2026-01-28", ratio: 1.7773, photo: puvxJk6wyxjY },
+    { id: 'm3TWCngKIro', title: "ان رضيت بما قسمته لك ارحت قلبك وبدنك الشعراوي الشيخ محمد متولي الشعراوي حديث قدسي", display: "ان رضيت بما قسمته لك ارحت قلبك وبدنك الشعراوي الشيخ محمد متولي الشعراوي حديث قدسي", channel: 'sameh', category: 'other', date: "2026-01-22", ratio: 1.7773, photo: pm3TWCngKIro },
+    { id: 'hKLUHRXFThA', title: "قريبا فيلم مصر الحضارة حضارة مصر egypt filmmaking film", display: "قريبا فيلم مصر الحضارة حضارة مصر egypt filmmaking film", channel: 'sameh', category: 'clips', date: "2026-01-19", ratio: 1.7773, photo: phKLUHRXFThA },
+    { id: 'ZLTVL5U_f6g', title: "مبروك منتخب السنغال Senegal SenegalFans SadioMane Mendy AFCON AfricanFootball CAF SenegalNT", display: "مبروك منتخب السنغال Senegal SenegalFans SadioMane Mendy AFCON AfricanFootball CAF SenegalNT", channel: 'sameh', category: 'clips', date: "2026-01-18", ratio: 1.7773, photo: pZLTVL5U_f6g },
+    { id: 'Xh-2XDlL_x0', title: "السنغال africa مبروك منتخب السنغال Senegal SenegalNT afcon afcon2025 football", display: "السنغال africa مبروك منتخب السنغال Senegal SenegalNT afcon afcon2025 football", channel: 'sameh', category: 'clips', date: "2026-01-18", ratio: 1.7773, photo: pXh_2XDlL_x0 },
+    { id: '9AAZnaxtrtM', title: "تجهيزات المنتخب المصري منتخب مصر شجع مصر منتخب الفراعنة afcon2025 مو صلاح امام عاشور", display: "تجهيزات المنتخب المصري منتخب مصر شجع مصر منتخب الفراعنة afcon2025 مو صلاح امام عاشور", channel: 'sameh', category: 'clips', date: "2026-01-12", ratio: 1.7773, photo: p9AAZnaxtrtM },
+    { id: 'uzkShMNyPKY', title: "الهدف الثالث فى مبارة مصر وكوت ديفوار مو صلاح منتخب_الفراعنه منتخب مصر شجع مصر afcon2025", display: "الهدف الثالث فى مبارة مصر وكوت ديفوار مو صلاح منتخب_الفراعنه منتخب مصر شجع مصر afcon2025", channel: 'sameh', category: 'clips', date: "2026-01-10", ratio: 1.7773, photo: puzkShMNyPKY },
+    { id: 'Ex9vtUDvUIs', title: "الحمدلله فوز ابطال مصر منتخب الفراعنه منتخب مصر مو صلاح شجع مصر أبطال إفريقيا كاس افريقيا", display: "الحمدلله فوز ابطال مصر منتخب الفراعنه منتخب مصر مو صلاح شجع مصر أبطال إفريقيا كاس افريقيا", channel: 'sameh', category: 'clips', date: "2026-01-10", ratio: 1.7773, photo: pEx9vtUDvUIs },
+    { id: '_bMTXaYwQLQ', title: "اللهم صل وسلم على نبينا محمد محمد رسول الله ﷺ صدقة جارية لي ولوالدي quran الصلاة على النبي", display: "اللهم صل وسلم على نبينا محمد محمد رسول الله ﷺ صدقة جارية لي ولوالدي quran الصلاة على النبي", channel: 'sameh', category: 'other', date: "2026-01-09", ratio: 1.7773, photo: p_bMTXaYwQLQ },
+    { id: 'A2oWaxAYues', title: "اتريد ان تكون النعم كلها عندك الشيخ الشعراوي الشعراوي quran خطبة مؤثرة النعمة الحمدلله", display: "اتريد ان تكون النعم كلها عندك الشيخ الشعراوي الشعراوي quran خطبة مؤثرة النعمة الحمدلله", channel: 'sameh', category: 'other', date: "2026-01-08", ratio: 1.7773, photo: pA2oWaxAYues },
+    { id: 'Fs4-L2iPTOo', title: "وَوَرِثَ سُلَيْمَانُ دَاوُودَ من سورة سورة النمل قران كريم تلاوات نادرة قرآن الكريم quran", display: "وَوَرِثَ سُلَيْمَانُ دَاوُودَ من سورة سورة النمل قران كريم تلاوات نادرة قرآن الكريم quran", channel: 'sameh', category: 'other', date: "2026-01-07", ratio: 1.7773, photo: pFs4_L2iPTOo },
+    { id: '7hf0dezbBiY', title: "وما من دابة فى الأرض قران كريم قرآن quran المنشاوي إذاعة القرآن الكريم عبدالباسط عبدالصمد", display: "وما من دابة فى الأرض قران كريم قرآن quran المنشاوي إذاعة القرآن الكريم عبدالباسط عبدالصمد", channel: 'sameh', category: 'other', date: "2026-01-07", ratio: 1.7773, photo: p7hf0dezbBiY },
+    { id: 'pWCk7Zq_uQU', title: "من هما اجدع ناس هما Mohamed salah mosalah Soccer مو صلاح منتخب مصر ليفربول محمد صلاح", display: "من هما اجدع ناس هما Mohamed salah mosalah Soccer مو صلاح منتخب مصر ليفربول محمد صلاح", channel: 'sameh', category: 'clips', date: "2026-01-06", ratio: 1.7773, photo: ppWCk7Zq_uQU },
+    { id: 'mT-wXexZz2A', title: "وَلَوْ بَسَطَ اللَّهُ الرَّزْقَ لِعِبَادِهِ عبدالباسط عبدالصمد القرآن الكريم تلاوات نادرة quran", display: "وَلَوْ بَسَطَ اللَّهُ الرَّزْقَ لِعِبَادِهِ عبدالباسط عبدالصمد القرآن الكريم تلاوات نادرة quran", channel: 'sameh', category: 'other', date: "2026-01-06", ratio: 1.7773, photo: pmT_wXexZz2A },
+    { id: 'ZgcXxrnElMg', title: "قال ربى اشرح لى صدرى ويسر لى أمرى واحلل عقدة من لسانى يفقهوا قولى قران كريم القرآن الكريم quran", display: "قال ربى اشرح لى صدرى ويسر لى أمرى واحلل عقدة من لسانى يفقهوا قولى قران كريم القرآن الكريم quran", channel: 'sameh', category: 'other', date: "2026-01-06", ratio: 1.7773, photo: pZgcXxrnElMg },
+    { id: 'AtIW-vCxL3k', title: "قال إِنِّي لَيَحْزُنُنِي أَنْ تَذْهَبُوا بِهِ سورة يوسف قران كريم سيد سعيد quran القرآن الكريم", display: "قال إِنِّي لَيَحْزُنُنِي أَنْ تَذْهَبُوا بِهِ سورة يوسف قران كريم سيد سعيد quran القرآن الكريم", channel: 'sameh', category: 'other', date: "2026-01-06", ratio: 1.7773, photo: pAtIW_vCxL3k },
+    { id: '0GDXsSl-Wx0', title: "The legend Mohamed salah footballfrance mosalah Soccer مو صلاح منتخب مصر ليفربول محمد صلاح", display: "The legend Mohamed salah footballfrance mosalah Soccer مو صلاح منتخب مصر ليفربول محمد صلاح", channel: 'sameh', category: 'clips', date: "2026-01-06", ratio: 1.7773, photo: p0GDXsSl_Wx0 },
+    { id: 'rkjAUjXa0ZY', title: "أجمل لحظات من البث المباشر مع القارئ محمد أحمد حسن القرآن الكريم تلاوة خاشعة quran قرآن كريم", display: "أجمل لحظات من البث المباشر مع القارئ محمد أحمد حسن القرآن الكريم تلاوة خاشعة quran قرآن كريم", channel: 'sameh', category: 'other', date: "2026-01-05", ratio: 1.7773, photo: prkjAUjXa0ZY },
+    { id: 'fAlYN0UivQo', title: "ان شاء الله الفوز بكأس أفريقيا مصر منتخب مصر منتخب الفراعنه AFCON2025 مو صلاح football", display: "ان شاء الله الفوز بكأس أفريقيا مصر منتخب مصر منتخب الفراعنه AFCON2025 مو صلاح football", channel: 'sameh', category: 'clips', date: "2026-01-05", ratio: 1.7773, photo: pfAlYN0UivQo },
+    { id: 'eW4JwZiZJHg', title: "فرحين بما اتاهم الله من فضله quran المنشاوي قران كريم القرآن الكريم تلاوة خاشعة تلاوة هادئة", display: "فرحين بما اتاهم الله من فضله quran المنشاوي قران كريم القرآن الكريم تلاوة خاشعة تلاوة هادئة", channel: 'sameh', category: 'other', date: "2026-01-05", ratio: 1.7773, photo: peW4JwZiZJHg },
+    { id: '3xr7JhTBdHs', title: "الله يبسط الرزق لمن يشاء من عباده ويقدر له ان الله بكل شئ عليم القرآن تلاوات نادرة Quran قران كريم", display: "الله يبسط الرزق لمن يشاء من عباده ويقدر له ان الله بكل شئ عليم القرآن تلاوات نادرة Quran قران كريم", channel: 'sameh', category: 'other', date: "2026-01-05", ratio: 1.7773, photo: p3xr7JhTBdHs },
+    { id: 'Ah5LGJtpI6o', title: "ونريد أن نمن على الذين استضعفوا في الأرض ونجعلهم أئمة ونجعلهم الوارثين قران كريم قرآن quran fypシ", display: "ونريد أن نمن على الذين استضعفوا في الأرض ونجعلهم أئمة ونجعلهم الوارثين قران كريم قرآن quran fypシ", channel: 'sameh', category: 'other', date: "2026-01-04", ratio: 1.7773, photo: pAh5LGJtpI6o },
+    { id: 'ya9ckoPm_3c', title: "يا مَرْيَمُ إِنَّ اللَّهَ اصْطَفَاكِ وَطَهَّرَكِ القرآن الكريم سيد سعيد الشيخ سيد سعيد قران كريم", display: "يا مَرْيَمُ إِنَّ اللَّهَ اصْطَفَاكِ وَطَهَّرَكِ القرآن الكريم سيد سعيد الشيخ سيد سعيد قران كريم", channel: 'sameh', category: 'other', date: "2026-01-03", ratio: 1.7773, photo: pya9ckoPm_3c },
+    { id: 'FfFWOOpO4gQ', title: "فبعث الله غرابًا يَبحثُ في الأرض ، سيد سعيد quran قرآن تلاوات نادرة قرآن كريم الشيخ سيد سعيد", display: "فبعث الله غرابًا يَبحثُ في الأرض ، سيد سعيد quran قرآن تلاوات نادرة قرآن كريم الشيخ سيد سعيد", channel: 'sameh', category: 'other', date: "2026-01-03", ratio: 1.7773, photo: pFfFWOOpO4gQ },
+    { id: 'DYUtDB2YWv0', title: "ربى اجعلنى مقيم الصلاه ومن ذريتى ربنا اغفر لى ولوالدى وللمؤمنين يوم يقوم الحساب دعاء قرآن كريم", display: "ربى اجعلنى مقيم الصلاه ومن ذريتى ربنا اغفر لى ولوالدى وللمؤمنين يوم يقوم الحساب دعاء قرآن كريم", channel: 'sameh', category: 'other', date: "2026-01-03", ratio: 1.7773, photo: pDYUtDB2YWv0 },
+    { id: 'LZKRpyP_BXg', title: "أنا بعشق البحر منير محمد منير الكينج الكينج منير البحر sea beach fypシ", display: "أنا بعشق البحر منير محمد منير الكينج الكينج منير البحر sea beach fypシ", channel: 'sameh', category: 'clips', date: "2026-01-02", ratio: 1.7773, photo: pLZKRpyP_BXg },
     { id: 'bTveThAQzM0', title: "THE LAST DISTRESS | OFFICIAL TEASER – COMING SOON!", display: "THE LAST DISTRESS | OFFICIAL TEASER – COMING SOON!", channel: 'sameh', category: 'clips', date: "2026-12-26", ratio: 0.5627, photo: pbTveThAQzM0 },
     { id: '9z_DWhrFSx8', title: "استعد قوتك… أنت تستحق أن تعود أقوى من أي وقت", display: "استعد قوتك… أنت تستحق أن تعود أقوى من أي وقت", channel: 'sameh', category: 'clips', date: "2026-12-24", ratio: 0.5627, photo: p9z_DWhrFSx8 },
     { id: 'tAWBajDnWDo', title: "في عالم الغموض والقوة", display: "في عالم الغموض والقوة", channel: 'sameh', category: 'clips', date: "2026-12-23", ratio: 0.5627, photo: ptAWBajDnWDo },
